@@ -1,0 +1,14 @@
+[
+ {"id":"P01","note":"58-year-old male with type 2 diabetes for 9 years on metformin 1000mg BID, stable dose. HbA1c 8.4%, BMI 32, eGFR 78. No history of pancreatitis. No family history of medullary thyroid carcinoma.","relevant":["NCT-T2D-001"],"ineligible":["NCT-OB-009","NCT-T2D-002"]},
+ {"id":"P02","note":"66-year-old woman, type 2 diabetes with chronic kidney disease stage 3b. eGFR 38, UACR 450 mg/g. On lisinopril (ACE inhibitor) and insulin. Not on dialysis.","relevant":["NCT-T2D-002","NCT-CKD-012"],"ineligible":["NCT-T2D-001"]},
+ {"id":"P03","note":"52-year-old female with metastatic hormone receptor positive, HER2 negative breast cancer, newly diagnosed with bone metastases. ECOG performance status 1. No brain metastases. No prior systemic therapy for advanced disease.","relevant":["NCT-BC-003"],"ineligible":["NCT-PC-010"]},
+ {"id":"P04","note":"71-year-old man with mild cognitive impairment, amyloid positive PET, MMSE 24. Wife is study partner. Takes apixaban for atrial fibrillation.","relevant":[],"ineligible":["NCT-ALZ-005"]},
+ {"id":"P05","note":"34-year-old woman with severe asthma, blood eosinophils 450, three exacerbations requiring oral steroids last year despite high-dose inhaled corticosteroid. Never smoker. No COPD.","relevant":["NCT-AST-006"],"ineligible":[]},
+ {"id":"P06","note":"29-year-old man with major depressive disorder, PHQ-9 score 15. Denies suicidal ideation. No bipolar disorder. Has a smartphone.","relevant":["NCT-DEP-008"],"ineligible":[]},
+ {"id":"P07","note":"45-year-old woman with obesity, BMI 36, several failed dieting attempts. No diabetes. No history of pancreatitis. Not pregnant.","relevant":["NCT-OB-009"],"ineligible":["NCT-T2D-001"]},
+ {"id":"P08","note":"74-year-old male with metastatic castration-resistant prostate cancer progressing on enzalutamide (prior androgen receptor pathway inhibitor). PSMA positive PET. eGFR 55.","relevant":["NCT-PC-010"],"ineligible":["NCT-BC-003"]},
+ {"id":"P09","note":"62-year-old man with heart failure with reduced ejection fraction, ejection fraction 30%. Uses a smartphone. No LVAD, no transplant.","relevant":["NCT-HF-007"],"ineligible":[]},
+ {"id":"P10","note":"48-year-old woman with rheumatoid arthritis, inadequate response to methotrexate, eight swollen joints. History of venous thromboembolism in 2021.","relevant":[],"ineligible":["NCT-RA-011"]},
+ {"id":"P11","note":"57-year-old man with chronic kidney disease stage 4, eGFR 22, not on dialysis, owns a smartphone. No diabetes.","relevant":["NCT-CKD-012"],"ineligible":["NCT-T2D-002"]},
+ {"id":"P12","note":"40-year-old woman with type 1 diabetes, HbA1c 7.9%, BMI 27.","relevant":[],"ineligible":["NCT-T2D-001","NCT-T2D-002"]}
+]

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "trialmatch"
+version = "0.1.0"
+description = "Clinical trial matching with hybrid retrieval (BM25 + dense, RRF) and LLM criterion-level reasoning"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Udit Mishra" }]
+requires-python = ">=3.11"
+dependencies = ["fastapi>=0.110", "uvicorn>=0.29", "pydantic>=2.6", "numpy>=1.26", "scikit-learn>=1.4", "anthropic>=0.70"]
+
+[project.urls]
+Homepage = "https://github.com/krishnakm143/clinical-trial-matcher"
+Repository = "https://github.com/krishnakm143/clinical-trial-matcher"
+Issues = "https://github.com/krishnakm143/clinical-trial-matcher/issues"
+
+[project.optional-dependencies]
+embeddings = ["sentence-transformers>=3.0"]
+dev = ["pytest>=8", "httpx>=0.27", "ruff>=0.5"]
+
+[project.scripts]
+trialmatch = "trialmatch.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/trialmatch"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
