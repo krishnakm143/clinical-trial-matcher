@@ -1,0 +1,46 @@
+patient	nct	elig	why
+H01	NCT04455867	unknown	inclusion truncated: prediabetes or recent diagnosis window unclear
+H01	NCT05028140	eligible	
+H01	NCT05975541	eligible	
+H01	NCT07479862	eligible	
+H02	NCT05028140	ineligible	requires failure of previous therapy; untreated new diagnosis
+H02	NCT06688903	eligible	
+H02	NCT07688278	ineligible	requires advanced periodontitis; diagnosed diabetes excluded
+H03	NCT05028140	eligible	
+H05	NCT04330729	ineligible	requires dialysis or CKD 5; patient CKD 3b
+H05	NCT06830629	unknown	APOL1 high-risk genotype not documented
+H07	NCT07626879	eligible	
+H08	NCT04602338	unknown	NT-proBNP and structural criteria not documented
+H09	NCT06072612	ineligible	requires metastatic/unresectable disease after failed therapy
+H09	NCT07106112	unknown	indication for neoadjuvant therapy not documented
+H09	NCT07731477	unknown	scheduled first-time chemotherapy regimen and BDI not documented
+H09	NCT07899892	unknown	planned neoadjuvant chemotherapy not documented
+H10	NCT05796973	ineligible	requires start of first-line therapy; already progressed on first line
+H11	NCT05478694	unknown	focal-ablation candidacy not documented; planned for radiotherapy
+H12	NCT05478694	ineligible	focal ablation population is localised or locally recurrent; metastatic CRPC
+H12	NCT05796973	unknown	starting first docetaxel course not documented
+H14	NCT06180005	eligible	
+H14	NCT06573073	ineligible	requires stage IIIB-IV EGFR-mutant disease
+H14	NCT07057102	ineligible	requires stage II-IV; patient stage IB
+H14	NCT07186699	unknown	alcohol or substance use disorder history (trial population) not documented
+H15	NCT04395937	unknown	ACQ score not documented
+H16	NCT06235502	ineligible	requires hospital admission for COPD exacerbation
+H16	NCT06474039	eligible	
+H17	NCT07269964	ineligible	requires maintenance after successful esketamine/rTMS/ECT
+H17	NCT07300969	eligible	
+H17	NCT07388004	eligible	
+H17	NCT07484217	unknown	excessive daytime sleepiness not documented
+H17	NCT07804459	unknown	PHQ-9 not documented
+H18	NCT06529744	eligible	
+H18	NCT07294885	unknown	tau PET/CSF biomarkers and disease duration not documented
+H18	NCT07717567	unknown	CSF biomarkers within 6 months not documented
+H19	NCT04576793	ineligible	requires CDR 0.5-1; severe dementia
+H19	NCT05655650	unknown	Chinese ethnicity not documented
+H19	NCT06529744	ineligible	requires MCI or early dementia; severe dementia
+H20	NCT00512239	ineligible	requires early recent-onset arthritis; RA for 9 years
+H20	NCT00748254	eligible	
+H20	NCT06769386	eligible	
+H20	NCT06838884	eligible	
+H20	NCT07230353	ineligible	requires moderately-severely active RA; in remission
+H20	NCT07660029	eligible	
+H20	NCT07914907	ineligible	requires newly diagnosed inpatients

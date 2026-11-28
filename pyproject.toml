@@ -4,13 +4,13 @@ build-backend = "hatchling.build"
 
 [project]
 name = "trialmatch"
-version = "0.1.0"
+version = "0.2.0"
 description = "Clinical trial matching with hybrid retrieval (BM25 + dense, RRF) and LLM criterion-level reasoning"
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Udit Mishra" }]
 requires-python = ">=3.11"
-dependencies = ["fastapi>=0.110", "uvicorn>=0.29", "pydantic>=2.6", "numpy>=1.26", "scikit-learn>=1.4", "anthropic>=0.70"]
+dependencies = ["fastapi>=0.110", "uvicorn>=0.29", "pydantic>=2.6", "numpy>=1.26", "scipy>=1.11", "scikit-learn>=1.4", "anthropic>=0.70"]
 
 [project.urls]
 Homepage = "https://github.com/krishnakm143/clinical-trial-matcher"

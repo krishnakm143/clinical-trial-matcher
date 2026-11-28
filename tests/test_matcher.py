@@ -14,7 +14,7 @@ from trialmatch.retrieval import BM25, HybridRetriever, tokenize
 
 @pytest.fixture(scope="module")
 def matcher():
-    return TrialMatcher()
+    return TrialMatcher(corpus="teaching")
 
 
 def test_tokenize_expands_clinical_abbreviations():
@@ -81,15 +81,17 @@ def test_strict_schema_closes_objects():
     assert json.dumps(schema).count('"additionalProperties": false') >= 2
 
 
-def test_api_roundtrip():
+def test_api_roundtrip_teaching_corpus():
     client = TestClient(app)
     assert client.get("/health").json()["status"] == "ok"
-    assert len(client.get("/trials").json()) == 12
+    assert len(client.get("/trials", params={"corpus": "teaching"}).json()) == 12
     assert client.get("/trials/NOPE").status_code == 404
-    r = client.post("/match", json={"note": "34-year-old woman with severe asthma, blood eosinophils 450, "
+    r = client.post("/match", json={"corpus": "teaching",
+                                    "note": "34-year-old woman with severe asthma, blood eosinophils 450, "
                                             "high-dose inhaled corticosteroid, two exacerbations last year. Never smoker."})
     assert r.status_code == 200
     body = r.json()
     assert body["mode"] == "offline-heuristic"
+    assert body["corpus"] == "teaching"
     assert body["matches"][0]["trial_id"] == "NCT-AST-006"
     assert client.post("/match", json={"note": "short"}).status_code == 422

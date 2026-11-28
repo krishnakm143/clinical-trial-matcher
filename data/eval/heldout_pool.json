@@ -1,0 +1,2669 @@
+[
+{
+"patient": "H01",
+"nct": "NCT06863532",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT06399835",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT07653477",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT07053319",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT07693036",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT06838416",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT07329231",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT07532863",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT07690163",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT04024631",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT00837122",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT06065930",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT07272343",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT04455867",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT06562907",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT03851627",
+"hard_filter": [
+"trial enrolls male participants only"
+]
+},
+{
+"patient": "H01",
+"nct": "NCT06814171",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT06906627",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT07817290",
+"hard_filter": [
+"age 55 outside 65-120"
+]
+},
+{
+"patient": "H01",
+"nct": "NCT07851454",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT05975541",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT07479862",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT07650318",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT05028140",
+"hard_filter": []
+},
+{
+"patient": "H01",
+"nct": "NCT05610865",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT04455867",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT07690163",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT06814171",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT07532863",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT06863532",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT00837122",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT06399835",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT07329231",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT04024631",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT07272343",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT06065930",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT07693036",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT03851627",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT07524205",
+"hard_filter": [
+"age 43 outside 55-120"
+]
+},
+{
+"patient": "H02",
+"nct": "NCT07817290",
+"hard_filter": [
+"age 43 outside 65-120"
+]
+},
+{
+"patient": "H02",
+"nct": "NCT07653477",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT07053319",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT07797335",
+"hard_filter": [
+"age 43 outside 45-120"
+]
+},
+{
+"patient": "H02",
+"nct": "NCT05028140",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT07688278",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT05947916",
+"hard_filter": [
+"age 43 outside 18-40",
+"trial enrolls female participants only"
+]
+},
+{
+"patient": "H02",
+"nct": "NCT06906627",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT06688903",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT06562907",
+"hard_filter": []
+},
+{
+"patient": "H02",
+"nct": "NCT06838416",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT06264427",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT06562907",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT07693036",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT07690163",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT05975541",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT07053319",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT07948928",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT06065930",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT04455867",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT04024631",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT06399835",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT06863532",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT07817290",
+"hard_filter": [
+"age 46 outside 65-120"
+]
+},
+{
+"patient": "H03",
+"nct": "NCT07272343",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT07479862",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT05663515",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT07329231",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT07653477",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT03851627",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT05028140",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT06814171",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT07532863",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT07614230",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT07901777",
+"hard_filter": []
+},
+{
+"patient": "H03",
+"nct": "NCT07732426",
+"hard_filter": []
+},
+{
+"patient": "H04",
+"nct": "NCT07081152",
+"hard_filter": [
+"age 15 outside 18-35"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT06065930",
+"hard_filter": [
+"age 15 outside 40-70"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT06983431",
+"hard_filter": [
+"age 15 outside 25-65"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT07209202",
+"hard_filter": [
+"age 15 outside 20-55"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT06745570",
+"hard_filter": []
+},
+{
+"patient": "H04",
+"nct": "NCT05028205",
+"hard_filter": [
+"age 15 outside 4-10"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT05703347",
+"hard_filter": [
+"age 15 outside 8-12"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT07732426",
+"hard_filter": [
+"age 15 outside 19-50"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT06153056",
+"hard_filter": [
+"age 15 outside 18-120"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT06578091",
+"hard_filter": [
+"age 15 outside 18-65"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT05933499",
+"hard_filter": [
+"age 15 outside 18-120"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT05364957",
+"hard_filter": [
+"age 15 outside 18-65"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT04422405",
+"hard_filter": [
+"age 15 outside 18-65"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT07749521",
+"hard_filter": [
+"age 15 outside 18-120"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT05674799",
+"hard_filter": [
+"age 15 outside 18-39"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT07237750",
+"hard_filter": [
+"age 15 outside 18-65"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT07027033",
+"hard_filter": [
+"age 15 outside 18-60"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT07582718",
+"hard_filter": [
+"age 15 outside 18-55"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT03851627",
+"hard_filter": [
+"age 15 outside 18-75",
+"trial enrolls male participants only"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT07097506",
+"hard_filter": [
+"age 15 outside 18-40"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT05975541",
+"hard_filter": [
+"age 15 outside 18-65"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT06562907",
+"hard_filter": [
+"age 15 outside 18-65"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT06137365",
+"hard_filter": [
+"age 15 outside 18-65"
+]
+},
+{
+"patient": "H04",
+"nct": "NCT07255274",
+"hard_filter": []
+},
+{
+"patient": "H04",
+"nct": "NCT05312892",
+"hard_filter": [
+"age 15 outside 18-65"
+]
+},
+{
+"patient": "H05",
+"nct": "NCT05942053",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT04819217",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT07851454",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT06923709",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT06927024",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT07312981",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT07835828",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT07572890",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT07487727",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT06194591",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT05510323",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT06838416",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT05249634",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT03979534",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT06940414",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT06430684",
+"hard_filter": [
+"age 60 outside 12-25"
+]
+},
+{
+"patient": "H05",
+"nct": "NCT07193056",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT06110130",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT05326399",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT06886282",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT06986265",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT06906627",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT07604922",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT04330729",
+"hard_filter": []
+},
+{
+"patient": "H05",
+"nct": "NCT06830629",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT07059962",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT03573089",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT06597201",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT07224763",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT06327750",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT06933472",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT07339709",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT05738330",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT04330729",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT07487727",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT06906627",
+"hard_filter": [
+"trial targets type 2 diabetes; note says type 1 diabetes"
+]
+},
+{
+"patient": "H06",
+"nct": "NCT06986265",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT06906874",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT05027906",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT06341452",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT05612022",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT03979534",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT05942053",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT04819217",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT07851454",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT06741072",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT07604922",
+"hard_filter": [
+"trial targets type 2 diabetes; note says type 1 diabetes"
+]
+},
+{
+"patient": "H06",
+"nct": "NCT06976177",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT06858280",
+"hard_filter": []
+},
+{
+"patient": "H06",
+"nct": "NCT07386340",
+"hard_filter": []
+},
+{
+"patient": "H07",
+"nct": "NCT07465653",
+"hard_filter": []
+},
+{
+"patient": "H07",
+"nct": "NCT03523416",
+"hard_filter": []
+},
+{
+"patient": "H07",
+"nct": "NCT07595809",
+"hard_filter": []
+},
+{
+"patient": "H07",
+"nct": "NCT06939985",
+"hard_filter": []
+},
+{
+"patient": "H07",
+"nct": "NCT07154758",
+"hard_filter": []
+},
+{
+"patient": "H07",
+"nct": "NCT07631156",
+"hard_filter": []
+},
+{
+"patient": "H07",
+"nct": "NCT03895541",
+"hard_filter": []
+},
+{
+"patient": "H07",
+"nct": "NCT07399587",
+"hard_filter": []
+},
+{
+"patient": "H07",
+"nct": "NCT04237701",
+"hard_filter": []
+},
+{
+"patient": "H07",
+"nct": "NCT05609097",
+"hard_filter": []
+},
+{
+"patient": "H07",
+"nct": "NCT06249932",
+"hard_filter": []
+},
+{
+"patient": "H07",
+"nct": "NCT06427343",
+"hard_filter": []
+},
+{
+"patient": "H07",
+"nct": "NCT06678841",
+"hard_filter": [
+"trial targets hfpef; note says hfref"
+]
+},
+{
+"patient": "H07",
+"nct": "NCT07320014",
+"hard_filter": []
+},
+{
+"patient": "H07",
+"nct": "NCT07626879",
+"hard_filter": []
+},
+{
+"patient": "H07",
+"nct": "NCT06078436",
+"hard_filter": []
+},
+{
+"patient": "H07",
+"nct": "NCT05971732",
+"hard_filter": []
+},
+{
+"patient": "H07",
+"nct": "NCT07530029",
+"hard_filter": [
+"age 72 outside 80-120"
+]
+},
+{
+"patient": "H07",
+"nct": "NCT07597512",
+"hard_filter": []
+},
+{
+"patient": "H07",
+"nct": "NCT05991128",
+"hard_filter": [
+"trial targets hfpef; note says hfref"
+]
+},
+{
+"patient": "H07",
+"nct": "NCT05564689",
+"hard_filter": []
+},
+{
+"patient": "H07",
+"nct": "NCT03142152",
+"hard_filter": []
+},
+{
+"patient": "H07",
+"nct": "NCT03876223",
+"hard_filter": [
+"trial targets hfpef; note says hfref"
+]
+},
+{
+"patient": "H07",
+"nct": "NCT05525663",
+"hard_filter": [
+"trial targets hfpef; note says hfref"
+]
+},
+{
+"patient": "H07",
+"nct": "NCT06203860",
+"hard_filter": []
+},
+{
+"patient": "H08",
+"nct": "NCT06678841",
+"hard_filter": []
+},
+{
+"patient": "H08",
+"nct": "NCT06939985",
+"hard_filter": []
+},
+{
+"patient": "H08",
+"nct": "NCT07465653",
+"hard_filter": [
+"trial targets hfref; note says hfpef"
+]
+},
+{
+"patient": "H08",
+"nct": "NCT07320014",
+"hard_filter": []
+},
+{
+"patient": "H08",
+"nct": "NCT04237701",
+"hard_filter": []
+},
+{
+"patient": "H08",
+"nct": "NCT03895541",
+"hard_filter": []
+},
+{
+"patient": "H08",
+"nct": "NCT07530029",
+"hard_filter": []
+},
+{
+"patient": "H08",
+"nct": "NCT03876223",
+"hard_filter": []
+},
+{
+"patient": "H08",
+"nct": "NCT07835828",
+"hard_filter": []
+},
+{
+"patient": "H08",
+"nct": "NCT04603404",
+"hard_filter": []
+},
+{
+"patient": "H08",
+"nct": "NCT04602338",
+"hard_filter": []
+},
+{
+"patient": "H08",
+"nct": "NCT05525663",
+"hard_filter": []
+},
+{
+"patient": "H08",
+"nct": "NCT05991128",
+"hard_filter": []
+},
+{
+"patient": "H08",
+"nct": "NCT06203860",
+"hard_filter": []
+},
+{
+"patient": "H08",
+"nct": "NCT07597512",
+"hard_filter": []
+},
+{
+"patient": "H08",
+"nct": "NCT03523416",
+"hard_filter": []
+},
+{
+"patient": "H08",
+"nct": "NCT05609097",
+"hard_filter": [
+"trial targets hfref; note says hfpef"
+]
+},
+{
+"patient": "H08",
+"nct": "NCT07595809",
+"hard_filter": [
+"trial targets hfref; note says hfpef"
+]
+},
+{
+"patient": "H08",
+"nct": "NCT06754475",
+"hard_filter": []
+},
+{
+"patient": "H08",
+"nct": "NCT06427343",
+"hard_filter": []
+},
+{
+"patient": "H08",
+"nct": "NCT07154758",
+"hard_filter": []
+},
+{
+"patient": "H08",
+"nct": "NCT07399587",
+"hard_filter": [
+"age 81 outside 18-80",
+"trial targets hfref; note says hfpef"
+]
+},
+{
+"patient": "H08",
+"nct": "NCT07626879",
+"hard_filter": [
+"trial targets hfref; note says hfpef"
+]
+},
+{
+"patient": "H08",
+"nct": "NCT07631156",
+"hard_filter": [
+"trial targets hfref; note says hfpef"
+]
+},
+{
+"patient": "H08",
+"nct": "NCT06078436",
+"hard_filter": [
+"trial targets hfref; note says hfpef"
+]
+},
+{
+"patient": "H09",
+"nct": "NCT06121557",
+"hard_filter": [
+"trial targets her2 negative; note says her2 positive"
+]
+},
+{
+"patient": "H09",
+"nct": "NCT06909604",
+"hard_filter": []
+},
+{
+"patient": "H09",
+"nct": "NCT06301438",
+"hard_filter": [
+"trial targets her2 negative; note says her2 positive"
+]
+},
+{
+"patient": "H09",
+"nct": "NCT07205822",
+"hard_filter": []
+},
+{
+"patient": "H09",
+"nct": "NCT05576389",
+"hard_filter": [
+"trial targets her2 negative; note says her2 positive"
+]
+},
+{
+"patient": "H09",
+"nct": "NCT07647016",
+"hard_filter": [
+"trial targets her2 negative; note says her2 positive"
+]
+},
+{
+"patient": "H09",
+"nct": "NCT06914440",
+"hard_filter": [
+"trial targets her2 negative; note says her2 positive"
+]
+},
+{
+"patient": "H09",
+"nct": "NCT05228951",
+"hard_filter": []
+},
+{
+"patient": "H09",
+"nct": "NCT06462092",
+"hard_filter": [
+"trial targets her2 negative; note says her2 positive"
+]
+},
+{
+"patient": "H09",
+"nct": "NCT07671092",
+"hard_filter": [
+"trial targets her2 negative; note says her2 positive"
+]
+},
+{
+"patient": "H09",
+"nct": "NCT06435351",
+"hard_filter": []
+},
+{
+"patient": "H09",
+"nct": "NCT07106112",
+"hard_filter": []
+},
+{
+"patient": "H09",
+"nct": "NCT06259929",
+"hard_filter": [
+"trial targets her2 negative; note says her2 positive"
+]
+},
+{
+"patient": "H09",
+"nct": "NCT06503783",
+"hard_filter": []
+},
+{
+"patient": "H09",
+"nct": "NCT06072612",
+"hard_filter": []
+},
+{
+"patient": "H09",
+"nct": "NCT07731477",
+"hard_filter": []
+},
+{
+"patient": "H09",
+"nct": "NCT07074106",
+"hard_filter": []
+},
+{
+"patient": "H09",
+"nct": "NCT06342037",
+"hard_filter": []
+},
+{
+"patient": "H09",
+"nct": "NCT01042548",
+"hard_filter": []
+},
+{
+"patient": "H09",
+"nct": "NCT07486089",
+"hard_filter": []
+},
+{
+"patient": "H09",
+"nct": "NCT07899892",
+"hard_filter": []
+},
+{
+"patient": "H09",
+"nct": "NCT07174336",
+"hard_filter": []
+},
+{
+"patient": "H09",
+"nct": "NCT07281833",
+"hard_filter": [
+"trial targets her2 negative; note says her2 positive"
+]
+},
+{
+"patient": "H09",
+"nct": "NCT07597993",
+"hard_filter": [
+"trial targets her2 negative; note says her2 positive"
+]
+},
+{
+"patient": "H09",
+"nct": "NCT06974604",
+"hard_filter": []
+},
+{
+"patient": "H10",
+"nct": "NCT06342037",
+"hard_filter": []
+},
+{
+"patient": "H10",
+"nct": "NCT07671092",
+"hard_filter": []
+},
+{
+"patient": "H10",
+"nct": "NCT06974604",
+"hard_filter": []
+},
+{
+"patient": "H10",
+"nct": "NCT05576389",
+"hard_filter": []
+},
+{
+"patient": "H10",
+"nct": "NCT06462092",
+"hard_filter": []
+},
+{
+"patient": "H10",
+"nct": "NCT06072612",
+"hard_filter": []
+},
+{
+"patient": "H10",
+"nct": "NCT06121557",
+"hard_filter": []
+},
+{
+"patient": "H10",
+"nct": "NCT07074106",
+"hard_filter": []
+},
+{
+"patient": "H10",
+"nct": "NCT07647016",
+"hard_filter": [
+"trial targets hormone receptor positive; note says triple negative"
+]
+},
+{
+"patient": "H10",
+"nct": "NCT06880029",
+"hard_filter": []
+},
+{
+"patient": "H10",
+"nct": "NCT05035745",
+"hard_filter": []
+},
+{
+"patient": "H10",
+"nct": "NCT07066189",
+"hard_filter": []
+},
+{
+"patient": "H10",
+"nct": "NCT05181033",
+"hard_filter": [
+"trial targets hormone receptor positive; note says triple negative"
+]
+},
+{
+"patient": "H10",
+"nct": "NCT07486089",
+"hard_filter": [
+"trial targets her2 positive; note says her2 negative"
+]
+},
+{
+"patient": "H10",
+"nct": "NCT06435351",
+"hard_filter": []
+},
+{
+"patient": "H10",
+"nct": "NCT06195709",
+"hard_filter": [
+"trial targets hormone receptor positive; note says triple negative"
+]
+},
+{
+"patient": "H10",
+"nct": "NCT06301438",
+"hard_filter": [
+"trial targets hormone receptor positive; note says triple negative"
+]
+},
+{
+"patient": "H10",
+"nct": "NCT07517198",
+"hard_filter": []
+},
+{
+"patient": "H10",
+"nct": "NCT07578571",
+"hard_filter": []
+},
+{
+"patient": "H10",
+"nct": "NCT06259929",
+"hard_filter": [
+"trial targets hormone receptor positive; note says triple negative"
+]
+},
+{
+"patient": "H10",
+"nct": "NCT06914440",
+"hard_filter": [
+"trial targets hormone receptor positive; note says triple negative"
+]
+},
+{
+"patient": "H10",
+"nct": "NCT06503783",
+"hard_filter": [
+"trial targets her2 positive; note says her2 negative"
+]
+},
+{
+"patient": "H10",
+"nct": "NCT06909604",
+"hard_filter": []
+},
+{
+"patient": "H10",
+"nct": "NCT05796973",
+"hard_filter": []
+},
+{
+"patient": "H10",
+"nct": "NCT07205822",
+"hard_filter": [
+"trial targets hormone receptor positive; note says triple negative"
+]
+},
+{
+"patient": "H11",
+"nct": "NCT04896801",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT06330805",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT06325995",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT06461793",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT07208240",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT06654336",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT03294889",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT06491056",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT07333066",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT07339943",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT00949819",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT06574880",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT07649122",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT07617272",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT04363164",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT06600802",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT07398690",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT07386496",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT05478694",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT06609005",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT06856694",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT06139575",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT07131956",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT06202248",
+"hard_filter": []
+},
+{
+"patient": "H11",
+"nct": "NCT07414940",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT06801236",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT07953049",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT06609005",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT06600802",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT06783127",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT07414940",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT07244393",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT04363164",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT06450548",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT05113537",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT07115446",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT06343038",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT06654336",
+"hard_filter": [
+"trial targets hormone-sensitive; note says castration-resistant"
+]
+},
+{
+"patient": "H12",
+"nct": "NCT07333066",
+"hard_filter": [
+"trial targets hormone-sensitive; note says castration-resistant"
+]
+},
+{
+"patient": "H12",
+"nct": "NCT06632977",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT05796973",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT07208240",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT06325995",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT07114601",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT06202248",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT07223372",
+"hard_filter": [
+"trial targets hormone-sensitive; note says castration-resistant"
+]
+},
+{
+"patient": "H12",
+"nct": "NCT05223803",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT05478694",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT06139575",
+"hard_filter": []
+},
+{
+"patient": "H12",
+"nct": "NCT03294889",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT06946927",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT06472245",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT06754644",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT01994057",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT05477979",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT06709859",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT04849481",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT05654454",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT07288034",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT06573073",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT06617416",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT00682032",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT04585477",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT06962865",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT07376512",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT07087223",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT05288205",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT07164170",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT05099172",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT07408635",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT07057102",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT07158489",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT06862869",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT05754203",
+"hard_filter": []
+},
+{
+"patient": "H13",
+"nct": "NCT07578571",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT06946927",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT06709859",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT06862869",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT07436598",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT06617416",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT01994057",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT06379087",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT06053099",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT06754644",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT00682032",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT06057766",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT06573073",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT07131163",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT07057102",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT06020430",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT06472245",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT05825443",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT07408635",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT06730295",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT07087223",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT05136846",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT04585477",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT04849481",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT06180005",
+"hard_filter": []
+},
+{
+"patient": "H14",
+"nct": "NCT07186699",
+"hard_filter": []
+},
+{
+"patient": "H15",
+"nct": "NCT06932263",
+"hard_filter": []
+},
+{
+"patient": "H15",
+"nct": "NCT07772921",
+"hard_filter": []
+},
+{
+"patient": "H15",
+"nct": "NCT07746687",
+"hard_filter": []
+},
+{
+"patient": "H15",
+"nct": "NCT07292805",
+"hard_filter": []
+},
+{
+"patient": "H15",
+"nct": "NCT06705764",
+"hard_filter": []
+},
+{
+"patient": "H15",
+"nct": "NCT07363642",
+"hard_filter": []
+},
+{
+"patient": "H15",
+"nct": "NCT05776927",
+"hard_filter": [
+"age 45 outside 12-17"
+]
+},
+{
+"patient": "H15",
+"nct": "NCT07489911",
+"hard_filter": []
+},
+{
+"patient": "H15",
+"nct": "NCT06441812",
+"hard_filter": []
+},
+{
+"patient": "H15",
+"nct": "NCT07768891",
+"hard_filter": []
+},
+{
+"patient": "H15",
+"nct": "NCT07030881",
+"hard_filter": [
+"age 45 outside 65-120"
+]
+},
+{
+"patient": "H15",
+"nct": "NCT03762395",
+"hard_filter": []
+},
+{
+"patient": "H15",
+"nct": "NCT07138027",
+"hard_filter": [
+"age 45 outside 5-18"
+]
+},
+{
+"patient": "H15",
+"nct": "NCT06961214",
+"hard_filter": []
+},
+{
+"patient": "H15",
+"nct": "NCT07874815",
+"hard_filter": []
+},
+{
+"patient": "H15",
+"nct": "NCT06472310",
+"hard_filter": []
+},
+{
+"patient": "H15",
+"nct": "NCT06429475",
+"hard_filter": [
+"age 45 outside 6-18"
+]
+},
+{
+"patient": "H15",
+"nct": "NCT07330778",
+"hard_filter": []
+},
+{
+"patient": "H15",
+"nct": "NCT05364957",
+"hard_filter": []
+},
+{
+"patient": "H15",
+"nct": "NCT02327897",
+"hard_filter": []
+},
+{
+"patient": "H15",
+"nct": "NCT04395937",
+"hard_filter": []
+},
+{
+"patient": "H15",
+"nct": "NCT05734261",
+"hard_filter": [
+"age 45 outside 6-16"
+]
+},
+{
+"patient": "H15",
+"nct": "NCT07059091",
+"hard_filter": []
+},
+{
+"patient": "H15",
+"nct": "NCT05831566",
+"hard_filter": []
+},
+{
+"patient": "H15",
+"nct": "NCT07500532",
+"hard_filter": [
+"age 45 outside 3-17"
+]
+},
+{
+"patient": "H16",
+"nct": "NCT06751537",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT05061368",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT03799354",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT04890938",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT06825013",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT06935825",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT05922202",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT05008081",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT07583849",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT07482475",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT07816835",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT06961214",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT06749262",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT07059091",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT07874815",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT03331302",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT07875036",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT06335992",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT07051707",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT07567872",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT05703919",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT05958563",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT06198309",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT06235502",
+"hard_filter": []
+},
+{
+"patient": "H16",
+"nct": "NCT06474039",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT07901179",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT07284667",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT04748276",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT03953014",
+"hard_filter": [
+"age 35 outside 6-17"
+]
+},
+{
+"patient": "H17",
+"nct": "NCT07633080",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT05813093",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT07572526",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT06633016",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT04581902",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT07324070",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT07269964",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT07212465",
+"hard_filter": [
+"age 35 outside 60-85"
+]
+},
+{
+"patient": "H17",
+"nct": "NCT07300969",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT07388004",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT06828887",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT05977439",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT07484217",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT07804459",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT06972368",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT07645157",
+"hard_filter": [
+"age 35 outside 12-18"
+]
+},
+{
+"patient": "H17",
+"nct": "NCT06820723",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT06076317",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT05895747",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT07785102",
+"hard_filter": []
+},
+{
+"patient": "H17",
+"nct": "NCT06668571",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT06618807",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT04360200",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT07721467",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT07083089",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT04906863",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT07636811",
+"hard_filter": [
+"age 68 outside 40-55"
+]
+},
+{
+"patient": "H18",
+"nct": "NCT04601038",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT06448403",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT07741071",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT06215274",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT06529744",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT07863011",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT04576793",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT07294885",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT07328451",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT07717567",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT06092125",
+"hard_filter": [
+"age 68 outside 18-60"
+]
+},
+{
+"patient": "H18",
+"nct": "NCT03761381",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT05534607",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT07402161",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT06780917",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT06597942",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT07758595",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT02302482",
+"hard_filter": []
+},
+{
+"patient": "H18",
+"nct": "NCT07457125",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT06803823",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT06862960",
+"hard_filter": [
+"age 84 outside 55-80"
+]
+},
+{
+"patient": "H19",
+"nct": "NCT05592366",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT07284472",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT06618807",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT00064870",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT03638583",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT03761381",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT07863011",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT07075770",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT05048966",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT07294885",
+"hard_filter": [
+"age 84 outside 50-80"
+]
+},
+{
+"patient": "H19",
+"nct": "NCT06597942",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT07741071",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT05655650",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT04906863",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT04576793",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT06529744",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT05509387",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT06535308",
+"hard_filter": [
+"age 84 outside 19-45"
+]
+},
+{
+"patient": "H19",
+"nct": "NCT07346183",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT04360200",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT06585384",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT07717567",
+"hard_filter": []
+},
+{
+"patient": "H19",
+"nct": "NCT05020106",
+"hard_filter": [
+"age 84 outside 55-75"
+]
+},
+{
+"patient": "H20",
+"nct": "NCT06841562",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT06998628",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT07632872",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT06977035",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT07381296",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT07571993",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT07401732",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT07438652",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT06003283",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT07463937",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT07730723",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT03192267",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT05062421",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT07230353",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT00512239",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT06016517",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT00748254",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT06965322",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT07607964",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT07660029",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT06503224",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT04692493",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT06769386",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT06838884",
+"hard_filter": []
+},
+{
+"patient": "H20",
+"nct": "NCT07914907",
+"hard_filter": []
+}
+]

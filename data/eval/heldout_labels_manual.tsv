@@ -1,0 +1,179 @@
+patient	nct	elig	why
+H01	NCT06863532	ineligible	metformin 2000 mg/day exceeds required 500-1000 mg/day
+H01	NCT06399835	ineligible	on empagliflozin; other oral agents excluded
+H01	NCT07653477	ineligible	on SGLT2 inhibitor; other antidiabetics within 3 months excluded
+H01	NCT07053319	ineligible	on empagliflozin; only SU/metformin/GLP-1/DPP-4 allowed
+H01	NCT07693036	unknown	C-peptide, GAD antibodies and intensive regimen not documented
+H01	NCT06838416	unknown	requires CKD with UACR >=30; no CKD or UACR in note
+H01	NCT07329231	ineligible	diabetes duration 6 years; requires <5 years
+H01	NCT07532863	ineligible	requires newly diagnosed T2D 2022-2023
+H01	NCT07690163	ineligible	requires diagnosis within 3 months
+H01	NCT04024631	ineligible	prior T2D diagnosis excluded
+H02	NCT04455867	unknown	inclusion truncated: prediabetes or recent diagnosis window unclear
+H02	NCT07690163	eligible	
+H02	NCT06814171	ineligible	requires stable medication >=3 months; on none
+H02	NCT07532863	ineligible	requires diagnosis and treatment start in 2022-2023
+H02	NCT06863532	ineligible	requires SGLT2i plus metformin background
+H02	NCT00837122	unknown	West African ancestry not documented
+H02	NCT06399835	ineligible	requires background metformin
+H02	NCT07329231	eligible	
+H02	NCT04024631	ineligible	prior T2D diagnosis excluded
+H02	NCT07272343	ineligible	HbA1c 9.2% above <=8.5% limit
+H03	NCT06264427	eligible	
+H03	NCT06562907	ineligible	diabetic with BMI 44: fits neither nondiabetic-obese nor non-obese T2DM cohort
+H03	NCT07693036	ineligible	BMI 44 above 35 limit
+H03	NCT07690163	unknown	diabetes duration not documented; requires <=3 months
+H03	NCT05975541	ineligible	BMI 44 above 30-40 range
+H03	NCT07053319	eligible	
+H03	NCT07948928	eligible	
+H03	NCT06065930	ineligible	T2D excluded
+H03	NCT04455867	unknown	inclusion truncated: prediabetes or recent diagnosis window unclear
+H03	NCT04024631	ineligible	prior T2D diagnosis excluded
+H04	NCT06745570	unknown	requires a documented sleep disturbance
+H05	NCT05942053	unknown	requires newly diagnosed hypertension; timing not documented
+H05	NCT04819217	eligible	
+H05	NCT07851454	unknown	requires BMI 25-40; BMI not documented
+H05	NCT06923709	eligible	
+H05	NCT06927024	eligible	
+H05	NCT07312981	ineligible	eGFR 38; requires <30
+H05	NCT07835828	unknown	requires established cardiovascular disease; not documented
+H05	NCT07572890	eligible	
+H05	NCT07487727	unknown	requires anemia of CKD; hemoglobin not documented
+H05	NCT06194591	unknown	requires hypertension with SBP >=135; BP not documented
+H06	NCT07059962	unknown	automated PD modality, remote platform and transplant timing not documented
+H06	NCT03573089	unknown	phosphate-lowering medication not documented
+H06	NCT06597201	unknown	CAPD modality, albumin range and HbA1c not documented
+H06	NCT07224763	ineligible	requires hemodialysis dependence; patient on peritoneal dialysis
+H06	NCT06327750	ineligible	requires HD/HDF; patient on peritoneal dialysis
+H06	NCT06933472	ineligible	planned kidney transplantation excluded; patient awaiting transplant
+H06	NCT07339709	ineligible	enrols healthcare professionals, not patients
+H06	NCT05738330	ineligible	requires hemodialysis; patient on peritoneal dialysis
+H06	NCT04330729	unknown	ESA indication and menopausal status not documented
+H06	NCT07487727	ineligible	requires non-dialysis CKD; patient on dialysis
+H07	NCT07465653	eligible	
+H07	NCT03523416	unknown	requires HF hospitalisation or escalation in past 12 months; 6MWT not documented
+H07	NCT07595809	eligible	
+H07	NCT06939985	eligible	
+H07	NCT07154758	unknown	SwedeHF registry registration not documented
+H07	NCT07631156	ineligible	requires recovered LVEF >=50%; LVEF 35%
+H07	NCT03895541	ineligible	requires current hospitalisation and LVEF >=40%
+H07	NCT07399587	ineligible	requires LVEF <35% (35%) and implanted CardioMEMS/BaroStim
+H07	NCT04237701	eligible	
+H07	NCT05609097	eligible	
+H08	NCT06678841	unknown	worsening-HF event or objective HFpEF criteria not documented
+H08	NCT06939985	unknown	objective structural/functional HFpEF evidence not documented
+H08	NCT07320014	ineligible	requires hospitalisation for decompensated HF
+H08	NCT04237701	eligible	
+H08	NCT03895541	ineligible	requires current cardiology hospitalisation
+H08	NCT07530029	ineligible	requires hospitalisation for acute HF
+H08	NCT03876223	unknown	requires invasive coronary angiography for suspected ischaemia
+H08	NCT07835828	unknown	requires established CKD; not documented
+H08	NCT04603404	unknown	NT-proBNP and structural criteria not documented
+H09	NCT06909604	unknown	neoadjuvant therapy plan not documented
+H09	NCT07205822	ineligible	requires inoperable/metastatic HR+ HER2 IHC 0 disease
+H09	NCT05228951	ineligible	requires postmenopausal status; patient premenopausal
+H10	NCT06342037	unknown	biopsy-accessible lesion and disease-free interval >1 year not documented
+H10	NCT07671092	eligible	
+H10	NCT06974604	unknown	planned Dato-DXd therapy and LVEF not documented
+H10	NCT05576389	ineligible	requires early disease and germline BRCA mutation; metastatic and BRCA negative
+H10	NCT06462092	ineligible	requires leptomeningeal metastases; no CNS disease
+H10	NCT06072612	eligible	
+H10	NCT06121557	unknown	surgically accessible tumour-draining lymph nodes not documented
+H10	NCT07074106	ineligible	requires stage I-II without distant metastases
+H10	NCT06880029	ineligible	requires stage II-III for neoadjuvant therapy
+H11	NCT04896801	eligible	
+H11	NCT06330805	ineligible	requires unfavourable intermediate risk; patient high risk
+H11	NCT06325995	ineligible	requires completed radical prostatectomy
+H11	NCT06461793	unknown	diagnosis within 6 months not documented
+H11	NCT07208240	unknown	PSMA expression grade and prostatectomy candidacy not documented
+H11	NCT06654336	ineligible	requires recurrent oligometastatic disease after definitive therapy
+H11	NCT03294889	ineligible	requires cT1c-2c, Gleason <=3+4, PSA <=15
+H11	NCT06491056	ineligible	PSA 24 above 15 and cT3a above T2c
+H11	NCT07333066	ineligible	requires metastatic hormone-sensitive disease
+H11	NCT07339943	ineligible	requires intermediate risk Gleason 7, PSA <15
+H12	NCT06801236	ineligible	requires prior taxane; patient docetaxel-naive
+H12	NCT07953049	unknown	PSMA PET status and chemotherapy suitability not documented
+H12	NCT06609005	ineligible	requires prior taxane chemotherapy
+H12	NCT06600802	ineligible	requires prior taxane line
+H12	NCT06783127	unknown	olaparib treatment not documented
+H12	NCT07414940	ineligible	requires prior 177Lu-PSMA therapy
+H12	NCT07244393	unknown	PSMA SUVmax >=20 not documented
+H12	NCT04363164	eligible	
+H12	NCT06450548	ineligible	requires prior taxane chemotherapy
+H12	NCT05113537	unknown	PSMA-positive PET not documented
+H13	NCT06946927	eligible	
+H13	NCT06472245	ineligible	requires secondary resistance to immune checkpoint inhibitors; treatment-naive
+H13	NCT06754644	eligible	
+H13	NCT01994057	ineligible	EGFR-TKI-treated population; EGFR negative
+H13	NCT05477979	unknown	planned PD-1/PD-L1 inhibitor therapy not documented
+H13	NCT06709859	ineligible	requires unresectable stage III EGFR-mutant disease
+H13	NCT04849481	eligible	
+H13	NCT05654454	eligible	
+H13	NCT07288034	unknown	scheduled PD-1/PD-L1 therapy and ROS1 status not documented
+H13	NCT06573073	ineligible	requires EGFR mutation
+H14	NCT06946927	ineligible	requires advanced KRAS G12C disease
+H14	NCT06709859	ineligible	requires unresectable stage III EGFR-mutant disease
+H14	NCT06862869	ineligible	requires resected stage II-IIIB ALK-positive on alectinib
+H14	NCT07436598	ineligible	requires upcoming VATS resection; already resected
+H14	NCT06617416	ineligible	requires unresectable stage III after chemoradiation
+H14	NCT01994057	ineligible	EGFR-TKI-treated population; EGFR wild-type
+H14	NCT06379087	ineligible	requires untreated resectable stage II-IIIA
+H14	NCT06053099	ineligible	requires common EGFR mutation; EGFR wild-type
+H14	NCT06754644	ineligible	requires metastatic stage IV disease
+H14	NCT00682032	ineligible	requires resectable treatment-naive disease; already resected
+H15	NCT06932263	unknown	ACQ-6 score not documented
+H15	NCT07772921	unknown	bronchodilator reversibility and asthma duration not documented
+H15	NCT07746687	unknown	ACQ-5 score and variable airflow not documented
+H15	NCT07292805	unknown	ACQ score and biologic history not documented
+H15	NCT06705764	unknown	emergency-room presentation (trial population) not documented
+H15	NCT07363642	unknown	tezepelumab treatment (trial population) not documented
+H15	NCT07489911	unknown	switch to Trimbow and asthma duration not documented
+H15	NCT06441812	eligible	
+H15	NCT07768891	ineligible	requires ICS monotherapy with as-needed SABA; on high-dose ICS/LABA
+H16	NCT06751537	eligible	
+H16	NCT05061368	eligible	
+H16	NCT03799354	ineligible	requires FEV1 <50% predicted; FEV1 60%
+H16	NCT04890938	ineligible	requires >=2 exacerbations in 12 months; none
+H16	NCT06825013	unknown	FVC reversibility, FRC and mMRC not documented
+H16	NCT06935825	ineligible	requires GOLD III-IV and lung-transplant listing
+H16	NCT05922202	eligible	
+H16	NCT05008081	ineligible	requires current hospitalisation for AECOPD
+H16	NCT07583849	unknown	inclusion text truncated (BMI range and further criteria)
+H16	NCT07482475	unknown	University of Michigan lung-cancer-screening CT not documented
+H17	NCT07901179	ineligible	adjunctive study requires current antidepressant with inadequate response
+H17	NCT07284667	ineligible	requires current antidepressant and >=2 failed antidepressants
+H17	NCT04748276	eligible	
+H17	NCT07633080	ineligible	requires current SSRI/SNRI monotherapy
+H17	NCT05813093	unknown	failed antidepressant trials (treatment resistance) not documented
+H17	NCT07572526	unknown	self-rated MADRS-S not documented
+H17	NCT06633016	ineligible	requires current SSRI/SNRI for >=6 weeks
+H17	NCT04581902	unknown	failed medication trials in current episode not documented
+H17	NCT07324070	unknown	treatment resistance (trial population) not documented
+H18	NCT06618807	unknown	MoCA 19-25 not documented
+H18	NCT04360200	eligible	
+H18	NCT07721467	eligible	
+H18	NCT07083089	eligible	
+H18	NCT04906863	eligible	
+H18	NCT04601038	unknown	BMI and smoking status not documented
+H18	NCT06448403	eligible	
+H18	NCT07741071	unknown	CSF biomarkers and diagnosis within 2 years not documented
+H18	NCT06215274	eligible	
+H19	NCT06803823	unknown	agitation not documented
+H19	NCT05592366	ineligible	enrols care partners, not patients
+H19	NCT07284472	unknown	agitation not documented
+H19	NCT06618807	ineligible	requires MCI; patient has severe dementia
+H19	NCT00064870	unknown	two affected living family members not documented
+H19	NCT03638583	ineligible	requires no dementia
+H19	NCT03761381	ineligible	requires mild dementia MMSE >=20; MMSE 9
+H19	NCT07863011	ineligible	requires mild dementia K-MMSE 20-26; MMSE 9
+H19	NCT07075770	ineligible	requires MMSE 20-28; MMSE 9
+H20	NCT06841562	ineligible	requires early active RA <=6 months off biologics
+H20	NCT06998628	ineligible	requires active RA; biologics excluded
+H20	NCT07632872	ineligible	requires DAS28 >2.6; biologics excluded
+H20	NCT06977035	ineligible	population on JAK inhibitors; patient on etanercept
+H20	NCT07381296	eligible	
+H20	NCT07571993	ineligible	no prior biologic DMARD allowed
+H20	NCT07401732	eligible	
+H20	NCT07438652	eligible	
+H20	NCT06003283	ineligible	requires current rituximab
+H20	NCT07463937	unknown	planned subcutaneous methotrexate start not documented

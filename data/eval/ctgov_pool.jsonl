@@ -1,0 +1,665 @@
+{"patient": "E01", "nct": "NCT07653477", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E01", "nct": "NCT06863532", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E01", "nct": "NCT06399835", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E01", "nct": "NCT07053319", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E01", "nct": "NCT07693036", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E01", "nct": "NCT06838416", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E01", "nct": "NCT03851627", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E01", "nct": "NCT07604922", "sources": ["bm25", "hybrid"]}
+{"patient": "E01", "nct": "NCT06065930", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E01", "nct": "NCT00837122", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E01", "nct": "NCT07690163", "sources": ["bm25", "hybrid", "system"]}
+{"patient": "E01", "nct": "NCT06526650", "sources": ["bm25"]}
+{"patient": "E01", "nct": "NCT06562907", "sources": ["bm25"]}
+{"patient": "E01", "nct": "NCT07851454", "sources": ["bm25"]}
+{"patient": "E01", "nct": "NCT07027033", "sources": ["bm25"]}
+{"patient": "E01", "nct": "NCT06814171", "sources": ["dense", "hybrid"]}
+{"patient": "E01", "nct": "NCT04024631", "sources": ["dense", "hybrid"]}
+{"patient": "E01", "nct": "NCT06906627", "sources": ["dense"]}
+{"patient": "E01", "nct": "NCT07329231", "sources": ["dense", "hybrid"]}
+{"patient": "E01", "nct": "NCT04455867", "sources": ["dense", "system"]}
+{"patient": "E01", "nct": "NCT07817290", "sources": ["dense"]}
+{"patient": "E01", "nct": "NCT07272343", "sources": ["hybrid"]}
+{"patient": "E01", "nct": "NCT05028140", "sources": ["system"]}
+{"patient": "E01", "nct": "NCT05975541", "sources": ["system"]}
+{"patient": "E02", "nct": "NCT06863532", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E02", "nct": "NCT07653477", "sources": ["bm25", "hybrid"]}
+{"patient": "E02", "nct": "NCT07053319", "sources": ["bm25", "hybrid"]}
+{"patient": "E02", "nct": "NCT07693036", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E02", "nct": "NCT06399835", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E02", "nct": "NCT06562907", "sources": ["bm25"]}
+{"patient": "E02", "nct": "NCT07817290", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E02", "nct": "NCT06838416", "sources": ["bm25"]}
+{"patient": "E02", "nct": "NCT07690163", "sources": ["bm25", "hybrid", "system"]}
+{"patient": "E02", "nct": "NCT03851627", "sources": ["bm25", "hybrid"]}
+{"patient": "E02", "nct": "NCT06065930", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E02", "nct": "NCT07329231", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E02", "nct": "NCT06481904", "sources": ["bm25"]}
+{"patient": "E02", "nct": "NCT07272343", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E02", "nct": "NCT07650318", "sources": ["bm25"]}
+{"patient": "E02", "nct": "NCT04455867", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E02", "nct": "NCT04024631", "sources": ["dense", "hybrid"]}
+{"patient": "E02", "nct": "NCT06814171", "sources": ["dense", "hybrid"]}
+{"patient": "E02", "nct": "NCT07524205", "sources": ["dense"]}
+{"patient": "E02", "nct": "NCT07532863", "sources": ["dense", "hybrid"]}
+{"patient": "E02", "nct": "NCT07375069", "sources": ["dense"]}
+{"patient": "E02", "nct": "NCT05309850", "sources": ["dense"]}
+{"patient": "E02", "nct": "NCT05028140", "sources": ["dense", "system"]}
+{"patient": "E02", "nct": "NCT05975541", "sources": ["system"]}
+{"patient": "E02", "nct": "NCT07688278", "sources": ["system"]}
+{"patient": "E03", "nct": "NCT07797335", "sources": ["bm25", "hybrid"]}
+{"patient": "E03", "nct": "NCT07693036", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E03", "nct": "NCT03851627", "sources": ["bm25", "hybrid"]}
+{"patient": "E03", "nct": "NCT06562907", "sources": ["bm25", "hybrid"]}
+{"patient": "E03", "nct": "NCT05921253", "sources": ["bm25"]}
+{"patient": "E03", "nct": "NCT07690163", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E03", "nct": "NCT06863532", "sources": ["bm25", "hybrid"]}
+{"patient": "E03", "nct": "NCT07329231", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E03", "nct": "NCT07243769", "sources": ["bm25"]}
+{"patient": "E03", "nct": "NCT05947916", "sources": ["bm25"]}
+{"patient": "E03", "nct": "NCT07053319", "sources": ["bm25"]}
+{"patient": "E03", "nct": "NCT06065930", "sources": ["bm25", "hybrid"]}
+{"patient": "E03", "nct": "NCT06399835", "sources": ["bm25", "hybrid"]}
+{"patient": "E03", "nct": "NCT07653477", "sources": ["bm25"]}
+{"patient": "E03", "nct": "NCT06734546", "sources": ["bm25", "hybrid"]}
+{"patient": "E03", "nct": "NCT06814171", "sources": ["dense", "hybrid"]}
+{"patient": "E03", "nct": "NCT04455867", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E03", "nct": "NCT04024631", "sources": ["dense", "hybrid"]}
+{"patient": "E03", "nct": "NCT07817290", "sources": ["dense", "hybrid"]}
+{"patient": "E03", "nct": "NCT07375069", "sources": ["dense", "system"]}
+{"patient": "E03", "nct": "NCT07532863", "sources": ["dense"]}
+{"patient": "E03", "nct": "NCT05028140", "sources": ["dense", "system"]}
+{"patient": "E03", "nct": "NCT07272343", "sources": ["dense", "hybrid"]}
+{"patient": "E03", "nct": "NCT07524205", "sources": ["dense", "system"]}
+{"patient": "E03", "nct": "NCT07614230", "sources": ["dense"]}
+{"patient": "E03", "nct": "NCT06906627", "sources": ["dense"]}
+{"patient": "E03", "nct": "NCT05309850", "sources": ["dense"]}
+{"patient": "E03", "nct": "NCT06068114", "sources": ["system"]}
+{"patient": "E04", "nct": "NCT05674799", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E04", "nct": "NCT05312892", "sources": ["bm25", "hybrid"]}
+{"patient": "E04", "nct": "NCT05933499", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E04", "nct": "NCT06138821", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E04", "nct": "NCT06374875", "sources": ["bm25", "hybrid"]}
+{"patient": "E04", "nct": "NCT06557005", "sources": ["bm25", "hybrid"]}
+{"patient": "E04", "nct": "NCT07732426", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E04", "nct": "NCT07081152", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E04", "nct": "NCT06153056", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E04", "nct": "NCT06623669", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E04", "nct": "NCT06065930", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E04", "nct": "NCT06561529", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E04", "nct": "NCT07097506", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E04", "nct": "NCT06562907", "sources": ["bm25"]}
+{"patient": "E04", "nct": "NCT06137365", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E04", "nct": "NCT07209202", "sources": ["dense"]}
+{"patient": "E04", "nct": "NCT07237750", "sources": ["dense", "hybrid"]}
+{"patient": "E04", "nct": "NCT07255274", "sources": ["dense"]}
+{"patient": "E04", "nct": "NCT07757087", "sources": ["dense"]}
+{"patient": "E04", "nct": "NCT04422405", "sources": ["system"]}
+{"patient": "E05", "nct": "NCT07732426", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E05", "nct": "NCT06153056", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E05", "nct": "NCT06264427", "sources": ["bm25", "hybrid"]}
+{"patient": "E05", "nct": "NCT03851627", "sources": ["bm25", "hybrid"]}
+{"patient": "E05", "nct": "NCT05933499", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E05", "nct": "NCT06745570", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E05", "nct": "NCT06138821", "sources": ["bm25", "hybrid"]}
+{"patient": "E05", "nct": "NCT06374875", "sources": ["bm25"]}
+{"patient": "E05", "nct": "NCT06623669", "sources": ["bm25", "hybrid"]}
+{"patient": "E05", "nct": "NCT07047092", "sources": ["bm25"]}
+{"patient": "E05", "nct": "NCT07081152", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E05", "nct": "NCT07097506", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E05", "nct": "NCT06582875", "sources": ["bm25"]}
+{"patient": "E05", "nct": "NCT04455867", "sources": ["bm25"]}
+{"patient": "E05", "nct": "NCT07571005", "sources": ["bm25"]}
+{"patient": "E05", "nct": "NCT07255274", "sources": ["dense", "hybrid"]}
+{"patient": "E05", "nct": "NCT07209202", "sources": ["dense"]}
+{"patient": "E05", "nct": "NCT07237750", "sources": ["dense", "hybrid"]}
+{"patient": "E05", "nct": "NCT07757087", "sources": ["dense", "system"]}
+{"patient": "E05", "nct": "NCT05775627", "sources": ["dense"]}
+{"patient": "E05", "nct": "NCT06065930", "sources": ["dense", "hybrid"]}
+{"patient": "E05", "nct": "NCT04494048", "sources": ["dense", "hybrid"]}
+{"patient": "E05", "nct": "NCT05703347", "sources": ["dense"]}
+{"patient": "E05", "nct": "NCT06137365", "sources": ["dense"]}
+{"patient": "E05", "nct": "NCT04422405", "sources": ["hybrid", "system"]}
+{"patient": "E05", "nct": "NCT07846033", "sources": ["system"]}
+{"patient": "E06", "nct": "NCT06838416", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E06", "nct": "NCT04819217", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E06", "nct": "NCT07851454", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E06", "nct": "NCT07835828", "sources": ["bm25", "hybrid", "system"]}
+{"patient": "E06", "nct": "NCT05942053", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E06", "nct": "NCT06906627", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E06", "nct": "NCT06110130", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E06", "nct": "NCT07604922", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E06", "nct": "NCT00837122", "sources": ["bm25", "hybrid"]}
+{"patient": "E06", "nct": "NCT07653477", "sources": ["bm25"]}
+{"patient": "E06", "nct": "NCT07053319", "sources": ["bm25"]}
+{"patient": "E06", "nct": "NCT06863532", "sources": ["bm25"]}
+{"patient": "E06", "nct": "NCT06923709", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E06", "nct": "NCT06933472", "sources": ["bm25"]}
+{"patient": "E06", "nct": "NCT06430684", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E06", "nct": "NCT07657286", "sources": ["dense", "hybrid"]}
+{"patient": "E06", "nct": "NCT06927024", "sources": ["dense"]}
+{"patient": "E06", "nct": "NCT07572890", "sources": ["dense"]}
+{"patient": "E06", "nct": "NCT06814171", "sources": ["dense", "hybrid"]}
+{"patient": "E06", "nct": "NCT06830629", "sources": ["dense"]}
+{"patient": "E06", "nct": "NCT07375069", "sources": ["dense"]}
+{"patient": "E06", "nct": "NCT07329231", "sources": ["hybrid"]}
+{"patient": "E06", "nct": "NCT06399835", "sources": ["hybrid"]}
+{"patient": "E06", "nct": "NCT03595267", "sources": ["system"]}
+{"patient": "E07", "nct": "NCT05510323", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E07", "nct": "NCT05942053", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E07", "nct": "NCT04819217", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E07", "nct": "NCT06923709", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E07", "nct": "NCT07312981", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E07", "nct": "NCT06194591", "sources": ["bm25", "hybrid"]}
+{"patient": "E07", "nct": "NCT07851454", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E07", "nct": "NCT07835828", "sources": ["bm25"]}
+{"patient": "E07", "nct": "NCT05326399", "sources": ["bm25", "hybrid"]}
+{"patient": "E07", "nct": "NCT07487727", "sources": ["bm25", "hybrid"]}
+{"patient": "E07", "nct": "NCT06927024", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E07", "nct": "NCT06327750", "sources": ["bm25"]}
+{"patient": "E07", "nct": "NCT06110130", "sources": ["bm25"]}
+{"patient": "E07", "nct": "NCT05249634", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E07", "nct": "NCT06430684", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E07", "nct": "NCT03979534", "sources": ["dense", "hybrid"]}
+{"patient": "E07", "nct": "NCT07572890", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E07", "nct": "NCT06830629", "sources": ["dense"]}
+{"patient": "E07", "nct": "NCT04330729", "sources": ["dense", "system"]}
+{"patient": "E07", "nct": "NCT06906627", "sources": ["dense"]}
+{"patient": "E07", "nct": "NCT07193056", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E08", "nct": "NCT06341452", "sources": ["bm25", "hybrid"]}
+{"patient": "E08", "nct": "NCT07604922", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E08", "nct": "NCT06906874", "sources": ["bm25", "hybrid"]}
+{"patient": "E08", "nct": "NCT06976177", "sources": ["bm25"]}
+{"patient": "E08", "nct": "NCT00837122", "sources": ["bm25", "hybrid"]}
+{"patient": "E08", "nct": "NCT06906627", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E08", "nct": "NCT06526650", "sources": ["bm25"]}
+{"patient": "E08", "nct": "NCT05738330", "sources": ["bm25", "hybrid"]}
+{"patient": "E08", "nct": "NCT06327750", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E08", "nct": "NCT07532863", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E08", "nct": "NCT06858280", "sources": ["bm25"]}
+{"patient": "E08", "nct": "NCT07657286", "sources": ["bm25"]}
+{"patient": "E08", "nct": "NCT07329231", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E08", "nct": "NCT07463209", "sources": ["bm25"]}
+{"patient": "E08", "nct": "NCT06249932", "sources": ["bm25"]}
+{"patient": "E08", "nct": "NCT07375069", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E08", "nct": "NCT04024631", "sources": ["dense", "hybrid"]}
+{"patient": "E08", "nct": "NCT07398495", "sources": ["dense", "system"]}
+{"patient": "E08", "nct": "NCT07524205", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E08", "nct": "NCT06814171", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E08", "nct": "NCT04455867", "sources": ["dense", "system"]}
+{"patient": "E08", "nct": "NCT05028140", "sources": ["dense"]}
+{"patient": "E08", "nct": "NCT06068114", "sources": ["dense", "hybrid"]}
+{"patient": "E08", "nct": "NCT06588894", "sources": ["dense"]}
+{"patient": "E08", "nct": "NCT05309850", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E08", "nct": "NCT06264427", "sources": ["system"]}
+{"patient": "E09", "nct": "NCT07465653", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E09", "nct": "NCT05991128", "sources": ["bm25", "hybrid"]}
+{"patient": "E09", "nct": "NCT07320014", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E09", "nct": "NCT06678841", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E09", "nct": "NCT06427343", "sources": ["bm25", "hybrid"]}
+{"patient": "E09", "nct": "NCT03895541", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E09", "nct": "NCT03523416", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E09", "nct": "NCT06939985", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E09", "nct": "NCT07597512", "sources": ["bm25"]}
+{"patient": "E09", "nct": "NCT04603404", "sources": ["bm25"]}
+{"patient": "E09", "nct": "NCT04602338", "sources": ["bm25"]}
+{"patient": "E09", "nct": "NCT07709208", "sources": ["bm25"]}
+{"patient": "E09", "nct": "NCT07631156", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E09", "nct": "NCT06078436", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E09", "nct": "NCT05971732", "sources": ["bm25"]}
+{"patient": "E09", "nct": "NCT04237701", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E09", "nct": "NCT05609097", "sources": ["dense", "hybrid"]}
+{"patient": "E09", "nct": "NCT07154758", "sources": ["dense", "hybrid"]}
+{"patient": "E09", "nct": "NCT07595809", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E09", "nct": "NCT07626879", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E09", "nct": "NCT07399587", "sources": ["dense"]}
+{"patient": "E09", "nct": "NCT06249932", "sources": ["dense"]}
+{"patient": "E10", "nct": "NCT06678841", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E10", "nct": "NCT07530029", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E10", "nct": "NCT06939985", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E10", "nct": "NCT04603404", "sources": ["bm25", "hybrid", "system"]}
+{"patient": "E10", "nct": "NCT04602338", "sources": ["bm25", "hybrid", "system"]}
+{"patient": "E10", "nct": "NCT06203860", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E10", "nct": "NCT03895541", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E10", "nct": "NCT05525663", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E10", "nct": "NCT05991128", "sources": ["bm25"]}
+{"patient": "E10", "nct": "NCT07626879", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E10", "nct": "NCT04237701", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E10", "nct": "NCT03876223", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E10", "nct": "NCT03523416", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E10", "nct": "NCT07465653", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E10", "nct": "NCT07835828", "sources": ["bm25", "system"]}
+{"patient": "E10", "nct": "NCT07320014", "sources": ["dense", "hybrid"]}
+{"patient": "E10", "nct": "NCT07154758", "sources": ["dense"]}
+{"patient": "E10", "nct": "NCT05609097", "sources": ["dense"]}
+{"patient": "E10", "nct": "NCT07595809", "sources": ["dense", "hybrid"]}
+{"patient": "E11", "nct": "NCT05677100", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E11", "nct": "NCT07320014", "sources": ["bm25", "hybrid"]}
+{"patient": "E11", "nct": "NCT06555757", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E11", "nct": "NCT07597512", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E11", "nct": "NCT05525663", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E11", "nct": "NCT07530029", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E11", "nct": "NCT05971732", "sources": ["bm25"]}
+{"patient": "E11", "nct": "NCT07626879", "sources": ["bm25", "hybrid", "system"]}
+{"patient": "E11", "nct": "NCT07835828", "sources": ["bm25"]}
+{"patient": "E11", "nct": "NCT03142152", "sources": ["bm25"]}
+{"patient": "E11", "nct": "NCT05991128", "sources": ["bm25"]}
+{"patient": "E11", "nct": "NCT03793257", "sources": ["bm25"]}
+{"patient": "E11", "nct": "NCT07399587", "sources": ["bm25"]}
+{"patient": "E11", "nct": "NCT06939985", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E11", "nct": "NCT07188805", "sources": ["bm25"]}
+{"patient": "E11", "nct": "NCT06737679", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E11", "nct": "NCT04237701", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E11", "nct": "NCT05417490", "sources": ["dense"]}
+{"patient": "E11", "nct": "NCT07345156", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E11", "nct": "NCT06118983", "sources": ["dense", "hybrid"]}
+{"patient": "E11", "nct": "NCT03523416", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E11", "nct": "NCT06444321", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E11", "nct": "NCT04962711", "sources": ["dense", "hybrid"]}
+{"patient": "E11", "nct": "NCT07809516", "sources": ["dense", "system"]}
+{"patient": "E12", "nct": "NCT06974604", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E12", "nct": "NCT07647016", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E12", "nct": "NCT07671092", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E12", "nct": "NCT05181033", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E12", "nct": "NCT06301438", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E12", "nct": "NCT07174336", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E12", "nct": "NCT07281833", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E12", "nct": "NCT07205822", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E12", "nct": "NCT06033287", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E12", "nct": "NCT06259929", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E12", "nct": "NCT06342037", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E12", "nct": "NCT07486089", "sources": ["bm25"]}
+{"patient": "E12", "nct": "NCT05228951", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E12", "nct": "NCT06914440", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E12", "nct": "NCT06072612", "sources": ["bm25", "hybrid", "system"]}
+{"patient": "E12", "nct": "NCT06462092", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E12", "nct": "NCT06121557", "sources": ["dense"]}
+{"patient": "E13", "nct": "NCT05576389", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E13", "nct": "NCT06121557", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E13", "nct": "NCT07074106", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E13", "nct": "NCT06342037", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E13", "nct": "NCT07671092", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E13", "nct": "NCT06435351", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E13", "nct": "NCT07486089", "sources": ["bm25", "hybrid"]}
+{"patient": "E13", "nct": "NCT06072612", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E13", "nct": "NCT06974604", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E13", "nct": "NCT06503783", "sources": ["bm25"]}
+{"patient": "E13", "nct": "NCT06259929", "sources": ["bm25"]}
+{"patient": "E13", "nct": "NCT07066189", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E13", "nct": "NCT06462092", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E13", "nct": "NCT05035745", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E13", "nct": "NCT06880029", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E13", "nct": "NCT06909604", "sources": ["dense", "hybrid"]}
+{"patient": "E13", "nct": "NCT06301438", "sources": ["dense", "hybrid"]}
+{"patient": "E13", "nct": "NCT07899892", "sources": ["dense", "system"]}
+{"patient": "E13", "nct": "NCT07731477", "sources": ["system"]}
+{"patient": "E14", "nct": "NCT06301438", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E14", "nct": "NCT07671092", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E14", "nct": "NCT07647016", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E14", "nct": "NCT07281833", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E14", "nct": "NCT06259929", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E14", "nct": "NCT06974604", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E14", "nct": "NCT05576389", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E14", "nct": "NCT07174336", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E14", "nct": "NCT06914440", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E14", "nct": "NCT07426822", "sources": ["bm25", "hybrid"]}
+{"patient": "E14", "nct": "NCT07205822", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E14", "nct": "NCT06033287", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E14", "nct": "NCT06072612", "sources": ["bm25", "system"]}
+{"patient": "E14", "nct": "NCT06121557", "sources": ["bm25"]}
+{"patient": "E14", "nct": "NCT05228951", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E14", "nct": "NCT06462092", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E14", "nct": "NCT06342037", "sources": ["dense", "hybrid"]}
+{"patient": "E14", "nct": "NCT06909604", "sources": ["dense"]}
+{"patient": "E15", "nct": "NCT07953049", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E15", "nct": "NCT06600802", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E15", "nct": "NCT06609005", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E15", "nct": "NCT04363164", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E15", "nct": "NCT07414940", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E15", "nct": "NCT06801236", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E15", "nct": "NCT07244393", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E15", "nct": "NCT05113537", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E15", "nct": "NCT06450548", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E15", "nct": "NCT06783127", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E15", "nct": "NCT07333066", "sources": ["bm25", "hybrid"]}
+{"patient": "E15", "nct": "NCT07115446", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E15", "nct": "NCT06654336", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E15", "nct": "NCT06343038", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E15", "nct": "NCT07649122", "sources": ["bm25"]}
+{"patient": "E15", "nct": "NCT06139575", "sources": ["dense"]}
+{"patient": "E15", "nct": "NCT05796973", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E16", "nct": "NCT04896801", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E16", "nct": "NCT06325995", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E16", "nct": "NCT06330805", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E16", "nct": "NCT07339943", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E16", "nct": "NCT07208240", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E16", "nct": "NCT07649122", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E16", "nct": "NCT06491056", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E16", "nct": "NCT03294889", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E16", "nct": "NCT07333066", "sources": ["bm25", "hybrid"]}
+{"patient": "E16", "nct": "NCT06856694", "sources": ["bm25", "hybrid"]}
+{"patient": "E16", "nct": "NCT06654336", "sources": ["bm25", "hybrid"]}
+{"patient": "E16", "nct": "NCT07615101", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E16", "nct": "NCT06600802", "sources": ["bm25"]}
+{"patient": "E16", "nct": "NCT06461793", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E16", "nct": "NCT00949819", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E16", "nct": "NCT05478694", "sources": ["dense", "system"]}
+{"patient": "E16", "nct": "NCT07617272", "sources": ["dense", "hybrid"]}
+{"patient": "E16", "nct": "NCT05767307", "sources": ["dense"]}
+{"patient": "E16", "nct": "NCT07131956", "sources": ["dense"]}
+{"patient": "E16", "nct": "NCT05045066", "sources": ["system"]}
+{"patient": "E17", "nct": "NCT06654336", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E17", "nct": "NCT07333066", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E17", "nct": "NCT06600802", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E17", "nct": "NCT07223372", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E17", "nct": "NCT06801236", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E17", "nct": "NCT07414940", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E17", "nct": "NCT06330805", "sources": ["bm25", "hybrid"]}
+{"patient": "E17", "nct": "NCT04363164", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E17", "nct": "NCT06609005", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E17", "nct": "NCT06461793", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E17", "nct": "NCT07649122", "sources": ["bm25", "hybrid"]}
+{"patient": "E17", "nct": "NCT05796973", "sources": ["bm25"]}
+{"patient": "E17", "nct": "NCT07244393", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E17", "nct": "NCT06450548", "sources": ["bm25"]}
+{"patient": "E17", "nct": "NCT05113537", "sources": ["bm25"]}
+{"patient": "E17", "nct": "NCT06325995", "sources": ["dense", "hybrid"]}
+{"patient": "E17", "nct": "NCT06139575", "sources": ["dense"]}
+{"patient": "E17", "nct": "NCT07953049", "sources": ["dense", "hybrid"]}
+{"patient": "E17", "nct": "NCT07131956", "sources": ["dense"]}
+{"patient": "E17", "nct": "NCT05767307", "sources": ["dense"]}
+{"patient": "E17", "nct": "NCT06202248", "sources": ["hybrid"]}
+{"patient": "E18", "nct": "NCT06962865", "sources": ["bm25", "hybrid"]}
+{"patient": "E18", "nct": "NCT06053099", "sources": ["bm25", "hybrid"]}
+{"patient": "E18", "nct": "NCT07087223", "sources": ["bm25", "hybrid"]}
+{"patient": "E18", "nct": "NCT06946927", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E18", "nct": "NCT04585477", "sources": ["bm25", "hybrid"]}
+{"patient": "E18", "nct": "NCT06975410", "sources": ["bm25", "hybrid"]}
+{"patient": "E18", "nct": "NCT01994057", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E18", "nct": "NCT04849481", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E18", "nct": "NCT06472245", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E18", "nct": "NCT07578571", "sources": ["bm25"]}
+{"patient": "E18", "nct": "NCT06754644", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E18", "nct": "NCT05099172", "sources": ["bm25"]}
+{"patient": "E18", "nct": "NCT07671092", "sources": ["bm25", "system"]}
+{"patient": "E18", "nct": "NCT06617416", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E18", "nct": "NCT05234307", "sources": ["bm25"]}
+{"patient": "E18", "nct": "NCT06709859", "sources": ["dense", "hybrid"]}
+{"patient": "E18", "nct": "NCT06573073", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E18", "nct": "NCT00682032", "sources": ["dense", "hybrid"]}
+{"patient": "E18", "nct": "NCT06020430", "sources": ["dense"]}
+{"patient": "E18", "nct": "NCT06180005", "sources": ["dense"]}
+{"patient": "E18", "nct": "NCT07057102", "sources": ["dense", "system"]}
+{"patient": "E18", "nct": "NCT06862869", "sources": ["dense", "system"]}
+{"patient": "E18", "nct": "NCT07186699", "sources": ["dense"]}
+{"patient": "E18", "nct": "NCT05477979", "sources": ["dense", "hybrid"]}
+{"patient": "E18", "nct": "NCT07376512", "sources": ["system"]}
+{"patient": "E19", "nct": "NCT06472245", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E19", "nct": "NCT06754644", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E19", "nct": "NCT05477979", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E19", "nct": "NCT07288034", "sources": ["bm25", "hybrid"]}
+{"patient": "E19", "nct": "NCT05654454", "sources": ["bm25", "hybrid"]}
+{"patient": "E19", "nct": "NCT07376512", "sources": ["bm25", "hybrid", "system"]}
+{"patient": "E19", "nct": "NCT05234307", "sources": ["bm25"]}
+{"patient": "E19", "nct": "NCT06975410", "sources": ["bm25"]}
+{"patient": "E19", "nct": "NCT04849481", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E19", "nct": "NCT00682032", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E19", "nct": "NCT07087223", "sources": ["bm25", "hybrid"]}
+{"patient": "E19", "nct": "NCT06962865", "sources": ["bm25"]}
+{"patient": "E19", "nct": "NCT07225036", "sources": ["bm25"]}
+{"patient": "E19", "nct": "NCT07408635", "sources": ["bm25"]}
+{"patient": "E19", "nct": "NCT04585477", "sources": ["bm25"]}
+{"patient": "E19", "nct": "NCT01994057", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E19", "nct": "NCT06573073", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E19", "nct": "NCT06709859", "sources": ["dense", "hybrid"]}
+{"patient": "E19", "nct": "NCT06617416", "sources": ["dense", "hybrid"]}
+{"patient": "E19", "nct": "NCT06946927", "sources": ["dense", "hybrid"]}
+{"patient": "E19", "nct": "NCT07057102", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E19", "nct": "NCT07186699", "sources": ["dense", "system"]}
+{"patient": "E19", "nct": "NCT06862869", "sources": ["dense", "system"]}
+{"patient": "E19", "nct": "NCT06020430", "sources": ["dense"]}
+{"patient": "E19", "nct": "NCT06180005", "sources": ["dense"]}
+{"patient": "E20", "nct": "NCT06617416", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E20", "nct": "NCT05136846", "sources": ["bm25", "hybrid"]}
+{"patient": "E20", "nct": "NCT06709859", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E20", "nct": "NCT06946927", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E20", "nct": "NCT07408635", "sources": ["bm25", "hybrid"]}
+{"patient": "E20", "nct": "NCT06810609", "sources": ["bm25", "hybrid"]}
+{"patient": "E20", "nct": "NCT05654454", "sources": ["bm25", "hybrid"]}
+{"patient": "E20", "nct": "NCT04585477", "sources": ["bm25", "hybrid"]}
+{"patient": "E20", "nct": "NCT05477979", "sources": ["bm25", "hybrid"]}
+{"patient": "E20", "nct": "NCT07057102", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E20", "nct": "NCT06020430", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E20", "nct": "NCT06379087", "sources": ["bm25", "hybrid"]}
+{"patient": "E20", "nct": "NCT00682032", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E20", "nct": "NCT06962865", "sources": ["bm25"]}
+{"patient": "E20", "nct": "NCT07131163", "sources": ["bm25"]}
+{"patient": "E20", "nct": "NCT01994057", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E20", "nct": "NCT06862869", "sources": ["dense", "hybrid"]}
+{"patient": "E20", "nct": "NCT06573073", "sources": ["dense", "system"]}
+{"patient": "E20", "nct": "NCT06180005", "sources": ["dense", "system"]}
+{"patient": "E20", "nct": "NCT07186699", "sources": ["dense", "system"]}
+{"patient": "E20", "nct": "NCT06754644", "sources": ["dense"]}
+{"patient": "E20", "nct": "NCT06057766", "sources": ["dense"]}
+{"patient": "E20", "nct": "NCT07436598", "sources": ["dense"]}
+{"patient": "E20", "nct": "NCT07538947", "sources": ["dense"]}
+{"patient": "E21", "nct": "NCT06932263", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E21", "nct": "NCT07489911", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E21", "nct": "NCT07292805", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E21", "nct": "NCT06441812", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E21", "nct": "NCT07746687", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E21", "nct": "NCT07030881", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E21", "nct": "NCT07772921", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E21", "nct": "NCT07363642", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E21", "nct": "NCT06705764", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E21", "nct": "NCT05776927", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E21", "nct": "NCT07138027", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E21", "nct": "NCT06961214", "sources": ["bm25", "hybrid"]}
+{"patient": "E21", "nct": "NCT02327897", "sources": ["bm25"]}
+{"patient": "E21", "nct": "NCT07768891", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E21", "nct": "NCT07874815", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E21", "nct": "NCT03762395", "sources": ["dense", "hybrid"]}
+{"patient": "E21", "nct": "NCT06472310", "sources": ["dense"]}
+{"patient": "E21", "nct": "NCT04395937", "sources": ["system"]}
+{"patient": "E22", "nct": "NCT06429475", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E22", "nct": "NCT07292805", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E22", "nct": "NCT05776927", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E22", "nct": "NCT06932263", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E22", "nct": "NCT07363642", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E22", "nct": "NCT07746687", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E22", "nct": "NCT07772921", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E22", "nct": "NCT06441812", "sources": ["bm25", "hybrid"]}
+{"patient": "E22", "nct": "NCT07330778", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E22", "nct": "NCT02327897", "sources": ["bm25", "hybrid"]}
+{"patient": "E22", "nct": "NCT07138027", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E22", "nct": "NCT06136091", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E22", "nct": "NCT03762395", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E22", "nct": "NCT07874815", "sources": ["bm25"]}
+{"patient": "E22", "nct": "NCT07500532", "sources": ["bm25"]}
+{"patient": "E22", "nct": "NCT07768891", "sources": ["dense", "hybrid"]}
+{"patient": "E22", "nct": "NCT05734261", "sources": ["dense"]}
+{"patient": "E22", "nct": "NCT07489911", "sources": ["dense", "hybrid"]}
+{"patient": "E22", "nct": "NCT06239844", "sources": ["dense"]}
+{"patient": "E23", "nct": "NCT07874815", "sources": ["bm25", "hybrid"]}
+{"patient": "E23", "nct": "NCT06751537", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E23", "nct": "NCT06961214", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E23", "nct": "NCT06825013", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E23", "nct": "NCT05061368", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E23", "nct": "NCT07051707", "sources": ["bm25", "hybrid"]}
+{"patient": "E23", "nct": "NCT05958563", "sources": ["bm25"]}
+{"patient": "E23", "nct": "NCT07567872", "sources": ["bm25"]}
+{"patient": "E23", "nct": "NCT07482475", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E23", "nct": "NCT04890938", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E23", "nct": "NCT07583849", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E23", "nct": "NCT07666841", "sources": ["bm25"]}
+{"patient": "E23", "nct": "NCT07059091", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E23", "nct": "NCT06335992", "sources": ["bm25"]}
+{"patient": "E23", "nct": "NCT06935825", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E23", "nct": "NCT05922202", "sources": ["dense", "hybrid"]}
+{"patient": "E23", "nct": "NCT05008081", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E23", "nct": "NCT03331302", "sources": ["dense"]}
+{"patient": "E23", "nct": "NCT03799354", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E23", "nct": "NCT07816835", "sources": ["dense", "hybrid"]}
+{"patient": "E23", "nct": "NCT06474039", "sources": ["dense", "system"]}
+{"patient": "E23", "nct": "NCT06198309", "sources": ["system"]}
+{"patient": "E24", "nct": "NCT07874815", "sources": ["bm25", "hybrid"]}
+{"patient": "E24", "nct": "NCT05703919", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E24", "nct": "NCT06751537", "sources": ["bm25", "hybrid"]}
+{"patient": "E24", "nct": "NCT05061368", "sources": ["bm25", "hybrid"]}
+{"patient": "E24", "nct": "NCT03890224", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E24", "nct": "NCT06198309", "sources": ["bm25", "hybrid"]}
+{"patient": "E24", "nct": "NCT07059091", "sources": ["bm25", "hybrid"]}
+{"patient": "E24", "nct": "NCT06235502", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E24", "nct": "NCT07065799", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E24", "nct": "NCT06961214", "sources": ["bm25"]}
+{"patient": "E24", "nct": "NCT04890938", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E24", "nct": "NCT05922202", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E24", "nct": "NCT03799354", "sources": ["bm25", "hybrid"]}
+{"patient": "E24", "nct": "NCT05008081", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E24", "nct": "NCT06825013", "sources": ["bm25"]}
+{"patient": "E24", "nct": "NCT06253013", "sources": ["dense"]}
+{"patient": "E24", "nct": "NCT03331302", "sources": ["dense"]}
+{"patient": "E24", "nct": "NCT06474039", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E24", "nct": "NCT07816835", "sources": ["dense", "hybrid"]}
+{"patient": "E24", "nct": "NCT07655011", "sources": ["dense"]}
+{"patient": "E24", "nct": "NCT07253883", "sources": ["dense"]}
+{"patient": "E24", "nct": "NCT07125053", "sources": ["dense"]}
+{"patient": "E24", "nct": "NCT07875036", "sources": ["dense"]}
+{"patient": "E25", "nct": "NCT07284667", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E25", "nct": "NCT06668571", "sources": ["bm25", "hybrid"]}
+{"patient": "E25", "nct": "NCT07645157", "sources": ["bm25", "hybrid"]}
+{"patient": "E25", "nct": "NCT07901179", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E25", "nct": "NCT07804459", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E25", "nct": "NCT04748276", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E25", "nct": "NCT06633016", "sources": ["bm25", "hybrid"]}
+{"patient": "E25", "nct": "NCT07785102", "sources": ["bm25"]}
+{"patient": "E25", "nct": "NCT05813093", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E25", "nct": "NCT07572526", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E25", "nct": "NCT04581902", "sources": ["bm25"]}
+{"patient": "E25", "nct": "NCT07388004", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E25", "nct": "NCT05051618", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E25", "nct": "NCT06820723", "sources": ["bm25"]}
+{"patient": "E25", "nct": "NCT07050355", "sources": ["bm25"]}
+{"patient": "E25", "nct": "NCT03953014", "sources": ["dense", "hybrid"]}
+{"patient": "E25", "nct": "NCT07484217", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E25", "nct": "NCT07324070", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E25", "nct": "NCT07462013", "sources": ["dense"]}
+{"patient": "E25", "nct": "NCT06076317", "sources": ["dense"]}
+{"patient": "E25", "nct": "NCT07633080", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E25", "nct": "NCT07300969", "sources": ["dense", "system"]}
+{"patient": "E25", "nct": "NCT07088380", "sources": ["system"]}
+{"patient": "E26", "nct": "NCT06835855", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E26", "nct": "NCT04581902", "sources": ["bm25", "hybrid"]}
+{"patient": "E26", "nct": "NCT07284667", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E26", "nct": "NCT06633016", "sources": ["bm25", "hybrid"]}
+{"patient": "E26", "nct": "NCT07572526", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E26", "nct": "NCT06828887", "sources": ["bm25"]}
+{"patient": "E26", "nct": "NCT07324070", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E26", "nct": "NCT04004169", "sources": ["bm25"]}
+{"patient": "E26", "nct": "NCT07901179", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E26", "nct": "NCT06820723", "sources": ["bm25"]}
+{"patient": "E26", "nct": "NCT07484217", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E26", "nct": "NCT07633080", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E26", "nct": "NCT06972368", "sources": ["bm25"]}
+{"patient": "E26", "nct": "NCT04576182", "sources": ["bm25", "system"]}
+{"patient": "E26", "nct": "NCT07804459", "sources": ["bm25"]}
+{"patient": "E26", "nct": "NCT03953014", "sources": ["dense", "hybrid"]}
+{"patient": "E26", "nct": "NCT07388004", "sources": ["dense", "hybrid"]}
+{"patient": "E26", "nct": "NCT07462013", "sources": ["dense", "hybrid"]}
+{"patient": "E26", "nct": "NCT06076317", "sources": ["dense", "hybrid"]}
+{"patient": "E26", "nct": "NCT07300969", "sources": ["dense"]}
+{"patient": "E26", "nct": "NCT05051618", "sources": ["dense", "hybrid"]}
+{"patient": "E26", "nct": "NCT04748276", "sources": ["dense", "hybrid"]}
+{"patient": "E26", "nct": "NCT05813093", "sources": ["dense"]}
+{"patient": "E27", "nct": "NCT06618807", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E27", "nct": "NCT07721467", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E27", "nct": "NCT07636811", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E27", "nct": "NCT07741071", "sources": ["bm25", "hybrid"]}
+{"patient": "E27", "nct": "NCT04360200", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E27", "nct": "NCT04601038", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E27", "nct": "NCT06448403", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E27", "nct": "NCT06529744", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E27", "nct": "NCT07083089", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E27", "nct": "NCT07863011", "sources": ["bm25"]}
+{"patient": "E27", "nct": "NCT07294885", "sources": ["bm25", "hybrid", "system"]}
+{"patient": "E27", "nct": "NCT07457125", "sources": ["bm25"]}
+{"patient": "E27", "nct": "NCT07758595", "sources": ["bm25"]}
+{"patient": "E27", "nct": "NCT05534607", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E27", "nct": "NCT03761381", "sources": ["bm25", "dense"]}
+{"patient": "E27", "nct": "NCT04906863", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E27", "nct": "NCT06215274", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E27", "nct": "NCT04576793", "sources": ["dense", "hybrid"]}
+{"patient": "E27", "nct": "NCT07717567", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E27", "nct": "NCT06092125", "sources": ["dense"]}
+{"patient": "E28", "nct": "NCT07863011", "sources": ["bm25", "hybrid"]}
+{"patient": "E28", "nct": "NCT06618807", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E28", "nct": "NCT05048966", "sources": ["bm25", "hybrid"]}
+{"patient": "E28", "nct": "NCT07717567", "sources": ["bm25", "hybrid", "system"]}
+{"patient": "E28", "nct": "NCT07294885", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E28", "nct": "NCT04906863", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E28", "nct": "NCT04360200", "sources": ["bm25", "hybrid", "system"]}
+{"patient": "E28", "nct": "NCT06597942", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E28", "nct": "NCT06529744", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E28", "nct": "NCT06803823", "sources": ["bm25", "hybrid"]}
+{"patient": "E28", "nct": "NCT03761381", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E28", "nct": "NCT05534607", "sources": ["bm25"]}
+{"patient": "E28", "nct": "NCT05020106", "sources": ["bm25"]}
+{"patient": "E28", "nct": "NCT07741071", "sources": ["bm25"]}
+{"patient": "E28", "nct": "NCT06775028", "sources": ["bm25"]}
+{"patient": "E28", "nct": "NCT06862960", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E28", "nct": "NCT03638583", "sources": ["dense", "hybrid"]}
+{"patient": "E28", "nct": "NCT07284472", "sources": ["dense", "hybrid"]}
+{"patient": "E28", "nct": "NCT00064870", "sources": ["dense", "hybrid"]}
+{"patient": "E28", "nct": "NCT04576793", "sources": ["dense", "system"]}
+{"patient": "E28", "nct": "NCT05655650", "sources": ["dense", "system"]}
+{"patient": "E28", "nct": "NCT05509387", "sources": ["dense"]}
+{"patient": "E28", "nct": "NCT04601038", "sources": ["dense"]}
+{"patient": "E28", "nct": "NCT06585384", "sources": ["dense"]}
+{"patient": "E29", "nct": "NCT07463937", "sources": ["bm25", "hybrid"]}
+{"patient": "E29", "nct": "NCT06003283", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E29", "nct": "NCT07438652", "sources": ["bm25", "hybrid", "system"]}
+{"patient": "E29", "nct": "NCT07607964", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E29", "nct": "NCT06841562", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E29", "nct": "NCT07245992", "sources": ["bm25", "hybrid"]}
+{"patient": "E29", "nct": "NCT06570798", "sources": ["bm25", "hybrid"]}
+{"patient": "E29", "nct": "NCT07230353", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E29", "nct": "NCT07632872", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E29", "nct": "NCT06503224", "sources": ["bm25"]}
+{"patient": "E29", "nct": "NCT06016517", "sources": ["bm25"]}
+{"patient": "E29", "nct": "NCT07052565", "sources": ["bm25"]}
+{"patient": "E29", "nct": "NCT04692493", "sources": ["bm25"]}
+{"patient": "E29", "nct": "NCT07381296", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E29", "nct": "NCT07660029", "sources": ["bm25", "system"]}
+{"patient": "E29", "nct": "NCT06977035", "sources": ["dense", "hybrid"]}
+{"patient": "E29", "nct": "NCT06998628", "sources": ["dense", "hybrid"]}
+{"patient": "E29", "nct": "NCT07401732", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E29", "nct": "NCT07730723", "sources": ["dense", "hybrid"]}
+{"patient": "E29", "nct": "NCT05062421", "sources": ["dense"]}
+{"patient": "E29", "nct": "NCT03192267", "sources": ["dense", "hybrid"]}
+{"patient": "E29", "nct": "NCT00512239", "sources": ["dense", "system"]}
+{"patient": "E29", "nct": "NCT00748254", "sources": ["dense", "system"]}
+{"patient": "E29", "nct": "NCT06965322", "sources": ["dense"]}
+{"patient": "E30", "nct": "NCT06841562", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E30", "nct": "NCT07571993", "sources": ["bm25", "hybrid"]}
+{"patient": "E30", "nct": "NCT07914907", "sources": ["bm25", "hybrid", "system"]}
+{"patient": "E30", "nct": "NCT07381296", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E30", "nct": "NCT04692493", "sources": ["bm25", "hybrid"]}
+{"patient": "E30", "nct": "NCT06977035", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E30", "nct": "NCT07438652", "sources": ["bm25", "hybrid"]}
+{"patient": "E30", "nct": "NCT07052565", "sources": ["bm25"]}
+{"patient": "E30", "nct": "NCT06003283", "sources": ["bm25", "hybrid"]}
+{"patient": "E30", "nct": "NCT00512239", "sources": ["bm25", "dense", "hybrid", "system"]}
+{"patient": "E30", "nct": "NCT03192267", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E30", "nct": "NCT07607964", "sources": ["bm25"]}
+{"patient": "E30", "nct": "NCT07463937", "sources": ["bm25"]}
+{"patient": "E30", "nct": "NCT07632872", "sources": ["bm25", "dense", "hybrid"]}
+{"patient": "E30", "nct": "NCT06838884", "sources": ["bm25", "dense", "system"]}
+{"patient": "E30", "nct": "NCT06998628", "sources": ["dense", "hybrid"]}
+{"patient": "E30", "nct": "NCT00748254", "sources": ["dense"]}
+{"patient": "E30", "nct": "NCT07230353", "sources": ["dense", "hybrid", "system"]}
+{"patient": "E30", "nct": "NCT07401732", "sources": ["dense", "hybrid"]}
+{"patient": "E30", "nct": "NCT05062421", "sources": ["dense"]}
+{"patient": "E30", "nct": "NCT06965322", "sources": ["dense", "hybrid"]}
+{"patient": "E30", "nct": "NCT07730723", "sources": ["dense"]}
+{"patient": "E30", "nct": "NCT05657847", "sources": ["dense"]}
+{"patient": "E30", "nct": "NCT06769386", "sources": ["system"]}

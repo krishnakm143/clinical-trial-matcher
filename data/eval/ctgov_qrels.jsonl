@@ -1,0 +1,665 @@
+{"patient": "E01", "nct": "NCT00837122", "rel": 1, "elig": null, "why": ""}
+{"patient": "E01", "nct": "NCT03851627", "rel": 1, "elig": null, "why": ""}
+{"patient": "E01", "nct": "NCT04024631", "rel": 0, "elig": null, "why": ""}
+{"patient": "E01", "nct": "NCT04455867", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E01", "nct": "NCT05028140", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E01", "nct": "NCT05975541", "rel": 1, "elig": "eligible", "why": ""}
+{"patient": "E01", "nct": "NCT06065930", "rel": 1, "elig": null, "why": ""}
+{"patient": "E01", "nct": "NCT06399835", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E01", "nct": "NCT06526650", "rel": 1, "elig": null, "why": ""}
+{"patient": "E01", "nct": "NCT06562907", "rel": 1, "elig": null, "why": ""}
+{"patient": "E01", "nct": "NCT06814171", "rel": 2, "elig": null, "why": ""}
+{"patient": "E01", "nct": "NCT06838416", "rel": 1, "elig": null, "why": ""}
+{"patient": "E01", "nct": "NCT06863532", "rel": 1, "elig": null, "why": ""}
+{"patient": "E01", "nct": "NCT06906627", "rel": 1, "elig": null, "why": ""}
+{"patient": "E01", "nct": "NCT07027033", "rel": 1, "elig": null, "why": ""}
+{"patient": "E01", "nct": "NCT07053319", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E01", "nct": "NCT07272343", "rel": 1, "elig": null, "why": ""}
+{"patient": "E01", "nct": "NCT07329231", "rel": 1, "elig": null, "why": ""}
+{"patient": "E01", "nct": "NCT07604922", "rel": 1, "elig": null, "why": ""}
+{"patient": "E01", "nct": "NCT07653477", "rel": 2, "elig": "ineligible", "why": "background metformin+DPP-4 not allowed"}
+{"patient": "E01", "nct": "NCT07690163", "rel": 1, "elig": "ineligible", "why": "not newly diagnosed"}
+{"patient": "E01", "nct": "NCT07693036", "rel": 2, "elig": "unknown", "why": "C-peptide/regimen not stated"}
+{"patient": "E01", "nct": "NCT07817290", "rel": 0, "elig": null, "why": ""}
+{"patient": "E01", "nct": "NCT07851454", "rel": 0, "elig": null, "why": ""}
+{"patient": "E02", "nct": "NCT03851627", "rel": 1, "elig": null, "why": ""}
+{"patient": "E02", "nct": "NCT04024631", "rel": 0, "elig": null, "why": ""}
+{"patient": "E02", "nct": "NCT04455867", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E02", "nct": "NCT05028140", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E02", "nct": "NCT05309850", "rel": 2, "elig": null, "why": ""}
+{"patient": "E02", "nct": "NCT05975541", "rel": 1, "elig": "eligible", "why": ""}
+{"patient": "E02", "nct": "NCT06065930", "rel": 1, "elig": null, "why": ""}
+{"patient": "E02", "nct": "NCT06399835", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E02", "nct": "NCT06481904", "rel": 0, "elig": null, "why": ""}
+{"patient": "E02", "nct": "NCT06562907", "rel": 1, "elig": null, "why": ""}
+{"patient": "E02", "nct": "NCT06814171", "rel": 2, "elig": null, "why": ""}
+{"patient": "E02", "nct": "NCT06838416", "rel": 1, "elig": null, "why": ""}
+{"patient": "E02", "nct": "NCT06863532", "rel": 2, "elig": "ineligible", "why": "HbA1c 7.4 below 7.5-9.5, needs SGLT2i"}
+{"patient": "E02", "nct": "NCT07053319", "rel": 2, "elig": null, "why": ""}
+{"patient": "E02", "nct": "NCT07272343", "rel": 1, "elig": null, "why": ""}
+{"patient": "E02", "nct": "NCT07329231", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E02", "nct": "NCT07375069", "rel": 2, "elig": null, "why": ""}
+{"patient": "E02", "nct": "NCT07524205", "rel": 1, "elig": null, "why": ""}
+{"patient": "E02", "nct": "NCT07532863", "rel": 1, "elig": null, "why": ""}
+{"patient": "E02", "nct": "NCT07650318", "rel": 1, "elig": null, "why": ""}
+{"patient": "E02", "nct": "NCT07653477", "rel": 2, "elig": "unknown", "why": "metformin dose/HbA1c range"}
+{"patient": "E02", "nct": "NCT07688278", "rel": 0, "elig": "ineligible", "why": "previously diagnosed diabetes excluded"}
+{"patient": "E02", "nct": "NCT07690163", "rel": 1, "elig": "ineligible", "why": "not newly diagnosed"}
+{"patient": "E02", "nct": "NCT07693036", "rel": 2, "elig": "ineligible", "why": "T2D duration <5y"}
+{"patient": "E02", "nct": "NCT07817290", "rel": 0, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT03851627", "rel": 1, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT04024631", "rel": 0, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT04455867", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E03", "nct": "NCT05028140", "rel": 1, "elig": "eligible", "why": ""}
+{"patient": "E03", "nct": "NCT05309850", "rel": 1, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT05921253", "rel": 0, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT05947916", "rel": 0, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT06065930", "rel": 0, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT06068114", "rel": 1, "elig": "eligible", "why": ""}
+{"patient": "E03", "nct": "NCT06399835", "rel": 2, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT06562907", "rel": 0, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT06734546", "rel": 2, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT06814171", "rel": 2, "elig": "ineligible", "why": "insulin excluded"}
+{"patient": "E03", "nct": "NCT06863532", "rel": 1, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT06906627", "rel": 1, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT07053319", "rel": 2, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT07243769", "rel": 1, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT07272343", "rel": 1, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT07329231", "rel": 1, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT07375069", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E03", "nct": "NCT07524205", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E03", "nct": "NCT07532863", "rel": 1, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT07614230", "rel": 2, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT07653477", "rel": 2, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT07690163", "rel": 1, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT07693036", "rel": 1, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT07797335", "rel": 2, "elig": null, "why": ""}
+{"patient": "E03", "nct": "NCT07817290", "rel": 0, "elig": null, "why": ""}
+{"patient": "E04", "nct": "NCT04422405", "rel": 1, "elig": "unknown", "why": "2 years conservative treatment / scheduled OAGB not stated"}
+{"patient": "E04", "nct": "NCT05312892", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E04", "nct": "NCT05674799", "rel": 2, "elig": "unknown", "why": "site patient + pregnancy intention not stated"}
+{"patient": "E04", "nct": "NCT05933499", "rel": 2, "elig": "unknown", "why": "unsuccessful weight-loss attempt not stated"}
+{"patient": "E04", "nct": "NCT06065930", "rel": 1, "elig": null, "why": ""}
+{"patient": "E04", "nct": "NCT06137365", "rel": 2, "elig": null, "why": ""}
+{"patient": "E04", "nct": "NCT06138821", "rel": 1, "elig": null, "why": ""}
+{"patient": "E04", "nct": "NCT06153056", "rel": 1, "elig": null, "why": ""}
+{"patient": "E04", "nct": "NCT06374875", "rel": 1, "elig": null, "why": ""}
+{"patient": "E04", "nct": "NCT06557005", "rel": 0, "elig": null, "why": ""}
+{"patient": "E04", "nct": "NCT06561529", "rel": 1, "elig": null, "why": ""}
+{"patient": "E04", "nct": "NCT06562907", "rel": 2, "elig": null, "why": ""}
+{"patient": "E04", "nct": "NCT06623669", "rel": 0, "elig": null, "why": ""}
+{"patient": "E04", "nct": "NCT07081152", "rel": 1, "elig": null, "why": ""}
+{"patient": "E04", "nct": "NCT07097506", "rel": 1, "elig": null, "why": ""}
+{"patient": "E04", "nct": "NCT07209202", "rel": 1, "elig": null, "why": ""}
+{"patient": "E04", "nct": "NCT07237750", "rel": 2, "elig": null, "why": ""}
+{"patient": "E04", "nct": "NCT07255274", "rel": 1, "elig": null, "why": ""}
+{"patient": "E04", "nct": "NCT07732426", "rel": 1, "elig": null, "why": ""}
+{"patient": "E04", "nct": "NCT07757087", "rel": 2, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT03851627", "rel": 1, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT04422405", "rel": 1, "elig": "unknown", "why": "2 years conservative treatment / scheduled OAGB not stated"}
+{"patient": "E05", "nct": "NCT04455867", "rel": 2, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT04494048", "rel": 1, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT05703347", "rel": 0, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT05775627", "rel": 1, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT05933499", "rel": 2, "elig": "unknown", "why": "unsuccessful weight-loss attempt not stated"}
+{"patient": "E05", "nct": "NCT06065930", "rel": 1, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT06137365", "rel": 2, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT06138821", "rel": 1, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT06153056", "rel": 1, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT06264427", "rel": 1, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT06374875", "rel": 1, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT06582875", "rel": 0, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT06623669", "rel": 0, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT06745570", "rel": 1, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT07047092", "rel": 0, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT07081152", "rel": 1, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT07097506", "rel": 1, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT07209202", "rel": 1, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT07237750", "rel": 2, "elig": "unknown", "why": "Asian ethnicity required, not stated"}
+{"patient": "E05", "nct": "NCT07255274", "rel": 1, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT07571005", "rel": 2, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT07732426", "rel": 1, "elig": null, "why": ""}
+{"patient": "E05", "nct": "NCT07757087", "rel": 2, "elig": "unknown", "why": "prior weight-loss phase not stated"}
+{"patient": "E05", "nct": "NCT07846033", "rel": 1, "elig": "ineligible", "why": "has comorbidities (OSA, prediabetes)"}
+{"patient": "E06", "nct": "NCT00837122", "rel": 1, "elig": null, "why": ""}
+{"patient": "E06", "nct": "NCT03595267", "rel": 1, "elig": "unknown", "why": "community-based Indigenous screening population"}
+{"patient": "E06", "nct": "NCT04819217", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E06", "nct": "NCT05942053", "rel": 2, "elig": "unknown", "why": "requires newly diagnosed hypertension"}
+{"patient": "E06", "nct": "NCT06110130", "rel": 1, "elig": null, "why": ""}
+{"patient": "E06", "nct": "NCT06399835", "rel": 1, "elig": null, "why": ""}
+{"patient": "E06", "nct": "NCT06430684", "rel": 1, "elig": null, "why": ""}
+{"patient": "E06", "nct": "NCT06814171", "rel": 1, "elig": null, "why": ""}
+{"patient": "E06", "nct": "NCT06830629", "rel": 1, "elig": null, "why": ""}
+{"patient": "E06", "nct": "NCT06838416", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E06", "nct": "NCT06863532", "rel": 1, "elig": null, "why": ""}
+{"patient": "E06", "nct": "NCT06906627", "rel": 1, "elig": null, "why": ""}
+{"patient": "E06", "nct": "NCT06923709", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E06", "nct": "NCT06927024", "rel": 2, "elig": null, "why": ""}
+{"patient": "E06", "nct": "NCT06933472", "rel": 1, "elig": null, "why": ""}
+{"patient": "E06", "nct": "NCT07053319", "rel": 1, "elig": null, "why": ""}
+{"patient": "E06", "nct": "NCT07329231", "rel": 1, "elig": null, "why": ""}
+{"patient": "E06", "nct": "NCT07375069", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E06", "nct": "NCT07572890", "rel": 2, "elig": null, "why": ""}
+{"patient": "E06", "nct": "NCT07604922", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E06", "nct": "NCT07653477", "rel": 1, "elig": null, "why": ""}
+{"patient": "E06", "nct": "NCT07657286", "rel": 1, "elig": null, "why": ""}
+{"patient": "E06", "nct": "NCT07835828", "rel": 1, "elig": "unknown", "why": "established cardiovascular disease not stated"}
+{"patient": "E06", "nct": "NCT07851454", "rel": 2, "elig": "unknown", "why": "BMI not stated"}
+{"patient": "E07", "nct": "NCT03979534", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E07", "nct": "NCT04330729", "rel": 1, "elig": "ineligible", "why": "needs CKD5/dialysis and ESA indication"}
+{"patient": "E07", "nct": "NCT04819217", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E07", "nct": "NCT05249634", "rel": 1, "elig": null, "why": ""}
+{"patient": "E07", "nct": "NCT05326399", "rel": 0, "elig": null, "why": ""}
+{"patient": "E07", "nct": "NCT05510323", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E07", "nct": "NCT05942053", "rel": 2, "elig": "ineligible", "why": "eGFR 22 below range"}
+{"patient": "E07", "nct": "NCT06110130", "rel": 1, "elig": null, "why": ""}
+{"patient": "E07", "nct": "NCT06194591", "rel": 1, "elig": null, "why": ""}
+{"patient": "E07", "nct": "NCT06327750", "rel": 1, "elig": null, "why": ""}
+{"patient": "E07", "nct": "NCT06430684", "rel": 1, "elig": null, "why": ""}
+{"patient": "E07", "nct": "NCT06830629", "rel": 1, "elig": "unknown", "why": "APOL1 high-risk genotype not stated"}
+{"patient": "E07", "nct": "NCT06906627", "rel": 0, "elig": null, "why": ""}
+{"patient": "E07", "nct": "NCT06923709", "rel": 2, "elig": "ineligible", "why": "eGFR 22 < 25"}
+{"patient": "E07", "nct": "NCT06927024", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E07", "nct": "NCT07193056", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E07", "nct": "NCT07312981", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E07", "nct": "NCT07487727", "rel": 1, "elig": null, "why": ""}
+{"patient": "E07", "nct": "NCT07572890", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E07", "nct": "NCT07835828", "rel": 1, "elig": null, "why": ""}
+{"patient": "E07", "nct": "NCT07851454", "rel": 2, "elig": "ineligible", "why": "eGFR 22 is G4"}
+{"patient": "E08", "nct": "NCT00837122", "rel": 1, "elig": null, "why": ""}
+{"patient": "E08", "nct": "NCT04024631", "rel": 0, "elig": null, "why": ""}
+{"patient": "E08", "nct": "NCT04455867", "rel": 1, "elig": "eligible", "why": ""}
+{"patient": "E08", "nct": "NCT05028140", "rel": 1, "elig": null, "why": ""}
+{"patient": "E08", "nct": "NCT05309850", "rel": 1, "elig": "eligible", "why": ""}
+{"patient": "E08", "nct": "NCT05738330", "rel": 2, "elig": null, "why": ""}
+{"patient": "E08", "nct": "NCT06068114", "rel": 1, "elig": null, "why": ""}
+{"patient": "E08", "nct": "NCT06249932", "rel": 1, "elig": null, "why": ""}
+{"patient": "E08", "nct": "NCT06264427", "rel": 1, "elig": "unknown", "why": "Greenland population"}
+{"patient": "E08", "nct": "NCT06327750", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E08", "nct": "NCT06341452", "rel": 2, "elig": "unknown", "why": "one-of-four criteria and HbA1c not stated"}
+{"patient": "E08", "nct": "NCT06526650", "rel": 1, "elig": null, "why": ""}
+{"patient": "E08", "nct": "NCT06588894", "rel": 1, "elig": null, "why": ""}
+{"patient": "E08", "nct": "NCT06814171", "rel": 1, "elig": "unknown", "why": "medication/insulin status not stated"}
+{"patient": "E08", "nct": "NCT06858280", "rel": 1, "elig": null, "why": ""}
+{"patient": "E08", "nct": "NCT06906627", "rel": 0, "elig": null, "why": ""}
+{"patient": "E08", "nct": "NCT06906874", "rel": 1, "elig": null, "why": ""}
+{"patient": "E08", "nct": "NCT06976177", "rel": 1, "elig": null, "why": ""}
+{"patient": "E08", "nct": "NCT07329231", "rel": 1, "elig": null, "why": ""}
+{"patient": "E08", "nct": "NCT07375069", "rel": 1, "elig": "eligible", "why": ""}
+{"patient": "E08", "nct": "NCT07398495", "rel": 1, "elig": "unknown", "why": "sarcopenia not stated"}
+{"patient": "E08", "nct": "NCT07463209", "rel": 1, "elig": null, "why": ""}
+{"patient": "E08", "nct": "NCT07524205", "rel": 1, "elig": "unknown", "why": "T2D duration not stated"}
+{"patient": "E08", "nct": "NCT07532863", "rel": 1, "elig": null, "why": ""}
+{"patient": "E08", "nct": "NCT07604922", "rel": 1, "elig": null, "why": ""}
+{"patient": "E08", "nct": "NCT07657286", "rel": 1, "elig": null, "why": ""}
+{"patient": "E09", "nct": "NCT03523416", "rel": 1, "elig": "unknown", "why": "NYHA II requires recent worsening event"}
+{"patient": "E09", "nct": "NCT03895541", "rel": 0, "elig": null, "why": ""}
+{"patient": "E09", "nct": "NCT04237701", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E09", "nct": "NCT04602338", "rel": 1, "elig": null, "why": ""}
+{"patient": "E09", "nct": "NCT04603404", "rel": 1, "elig": null, "why": ""}
+{"patient": "E09", "nct": "NCT05609097", "rel": 2, "elig": null, "why": ""}
+{"patient": "E09", "nct": "NCT05971732", "rel": 1, "elig": null, "why": ""}
+{"patient": "E09", "nct": "NCT05991128", "rel": 1, "elig": null, "why": ""}
+{"patient": "E09", "nct": "NCT06078436", "rel": 1, "elig": null, "why": ""}
+{"patient": "E09", "nct": "NCT06249932", "rel": 1, "elig": null, "why": ""}
+{"patient": "E09", "nct": "NCT06427343", "rel": 1, "elig": null, "why": ""}
+{"patient": "E09", "nct": "NCT06678841", "rel": 1, "elig": null, "why": ""}
+{"patient": "E09", "nct": "NCT06939985", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E09", "nct": "NCT07154758", "rel": 2, "elig": "unknown", "why": "HF duration and SwedeHF registration not stated"}
+{"patient": "E09", "nct": "NCT07320014", "rel": 2, "elig": "ineligible", "why": "requires LVEF >= 40%"}
+{"patient": "E09", "nct": "NCT07399587", "rel": 1, "elig": null, "why": ""}
+{"patient": "E09", "nct": "NCT07465653", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E09", "nct": "NCT07595809", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E09", "nct": "NCT07597512", "rel": 1, "elig": null, "why": ""}
+{"patient": "E09", "nct": "NCT07626879", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E09", "nct": "NCT07631156", "rel": 1, "elig": null, "why": ""}
+{"patient": "E09", "nct": "NCT07709208", "rel": 1, "elig": null, "why": ""}
+{"patient": "E10", "nct": "NCT03523416", "rel": 1, "elig": null, "why": ""}
+{"patient": "E10", "nct": "NCT03876223", "rel": 1, "elig": "unknown", "why": "requires invasive angiography for suspected ischaemia"}
+{"patient": "E10", "nct": "NCT03895541", "rel": 2, "elig": "ineligible", "why": "requires current cardiology hospitalisation"}
+{"patient": "E10", "nct": "NCT04237701", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E10", "nct": "NCT04602338", "rel": 2, "elig": "unknown", "why": "NT-proBNP / structural criteria not stated"}
+{"patient": "E10", "nct": "NCT04603404", "rel": 2, "elig": "unknown", "why": "NT-proBNP / structural criteria not stated"}
+{"patient": "E10", "nct": "NCT05525663", "rel": 1, "elig": null, "why": ""}
+{"patient": "E10", "nct": "NCT05609097", "rel": 1, "elig": null, "why": ""}
+{"patient": "E10", "nct": "NCT05991128", "rel": 1, "elig": null, "why": ""}
+{"patient": "E10", "nct": "NCT06203860", "rel": 1, "elig": null, "why": ""}
+{"patient": "E10", "nct": "NCT06678841", "rel": 2, "elig": "unknown", "why": "stable GDMT duration / heart-rate criterion not stated"}
+{"patient": "E10", "nct": "NCT06939985", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E10", "nct": "NCT07154758", "rel": 2, "elig": null, "why": ""}
+{"patient": "E10", "nct": "NCT07320014", "rel": 2, "elig": null, "why": ""}
+{"patient": "E10", "nct": "NCT07465653", "rel": 1, "elig": null, "why": ""}
+{"patient": "E10", "nct": "NCT07530029", "rel": 1, "elig": null, "why": ""}
+{"patient": "E10", "nct": "NCT07595809", "rel": 1, "elig": null, "why": ""}
+{"patient": "E10", "nct": "NCT07626879", "rel": 1, "elig": null, "why": ""}
+{"patient": "E10", "nct": "NCT07835828", "rel": 1, "elig": "unknown", "why": "CKD not stated"}
+{"patient": "E11", "nct": "NCT03142152", "rel": 1, "elig": null, "why": ""}
+{"patient": "E11", "nct": "NCT03523416", "rel": 1, "elig": "ineligible", "why": "requires 6 months stable optimised GDMT"}
+{"patient": "E11", "nct": "NCT03793257", "rel": 1, "elig": null, "why": ""}
+{"patient": "E11", "nct": "NCT04237701", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E11", "nct": "NCT04962711", "rel": 0, "elig": null, "why": ""}
+{"patient": "E11", "nct": "NCT05417490", "rel": 2, "elig": null, "why": ""}
+{"patient": "E11", "nct": "NCT05525663", "rel": 1, "elig": null, "why": ""}
+{"patient": "E11", "nct": "NCT05677100", "rel": 1, "elig": null, "why": ""}
+{"patient": "E11", "nct": "NCT05971732", "rel": 1, "elig": null, "why": ""}
+{"patient": "E11", "nct": "NCT05991128", "rel": 1, "elig": null, "why": ""}
+{"patient": "E11", "nct": "NCT06118983", "rel": 2, "elig": "unknown", "why": "discharge to home health care not stated"}
+{"patient": "E11", "nct": "NCT06444321", "rel": 1, "elig": "unknown", "why": "frailty score not stated"}
+{"patient": "E11", "nct": "NCT06555757", "rel": 2, "elig": "ineligible", "why": "requires chronic stable NYHA III-IV, patient acutely decompensated"}
+{"patient": "E11", "nct": "NCT06737679", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E11", "nct": "NCT06939985", "rel": 2, "elig": null, "why": ""}
+{"patient": "E11", "nct": "NCT07188805", "rel": 1, "elig": null, "why": ""}
+{"patient": "E11", "nct": "NCT07320014", "rel": 2, "elig": "ineligible", "why": "requires LVEF >= 40%"}
+{"patient": "E11", "nct": "NCT07345156", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E11", "nct": "NCT07399587", "rel": 1, "elig": null, "why": ""}
+{"patient": "E11", "nct": "NCT07530029", "rel": 1, "elig": null, "why": ""}
+{"patient": "E11", "nct": "NCT07597512", "rel": 2, "elig": "unknown", "why": "NT-proBNP / congestion signs not stated"}
+{"patient": "E11", "nct": "NCT07626879", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E11", "nct": "NCT07809516", "rel": 0, "elig": "unknown", "why": "bilateral leg oedema not stated"}
+{"patient": "E11", "nct": "NCT07835828", "rel": 0, "elig": null, "why": ""}
+{"patient": "E12", "nct": "NCT05181033", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E12", "nct": "NCT05228951", "rel": 1, "elig": null, "why": ""}
+{"patient": "E12", "nct": "NCT06033287", "rel": 2, "elig": "ineligible", "why": "requires no prior advanced therapy or ongoing first-line CDK4/6i"}
+{"patient": "E12", "nct": "NCT06072612", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E12", "nct": "NCT06121557", "rel": 2, "elig": null, "why": ""}
+{"patient": "E12", "nct": "NCT06259929", "rel": 1, "elig": null, "why": ""}
+{"patient": "E12", "nct": "NCT06301438", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E12", "nct": "NCT06342037", "rel": 1, "elig": null, "why": ""}
+{"patient": "E12", "nct": "NCT06462092", "rel": 1, "elig": "ineligible", "why": "requires leptomeningeal metastases"}
+{"patient": "E12", "nct": "NCT06914440", "rel": 1, "elig": null, "why": ""}
+{"patient": "E12", "nct": "NCT06974604", "rel": 1, "elig": null, "why": ""}
+{"patient": "E12", "nct": "NCT07174336", "rel": 2, "elig": "unknown", "why": "PIK3CA mutation not stated"}
+{"patient": "E12", "nct": "NCT07205822", "rel": 2, "elig": "unknown", "why": "HER2 IHC 0 (vs HER2-low) not stated"}
+{"patient": "E12", "nct": "NCT07281833", "rel": 2, "elig": "unknown", "why": "PIK3CA/AKT1/PTEN biomarker not stated"}
+{"patient": "E12", "nct": "NCT07486089", "rel": 1, "elig": null, "why": ""}
+{"patient": "E12", "nct": "NCT07647016", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E12", "nct": "NCT07671092", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E13", "nct": "NCT05035745", "rel": 1, "elig": null, "why": ""}
+{"patient": "E13", "nct": "NCT05576389", "rel": 2, "elig": "unknown", "why": "germline BRCA result pending"}
+{"patient": "E13", "nct": "NCT06072612", "rel": 1, "elig": "ineligible", "why": "requires metastatic/unresectable disease"}
+{"patient": "E13", "nct": "NCT06121557", "rel": 1, "elig": null, "why": ""}
+{"patient": "E13", "nct": "NCT06259929", "rel": 1, "elig": null, "why": ""}
+{"patient": "E13", "nct": "NCT06301438", "rel": 1, "elig": null, "why": ""}
+{"patient": "E13", "nct": "NCT06342037", "rel": 1, "elig": null, "why": ""}
+{"patient": "E13", "nct": "NCT06435351", "rel": 1, "elig": null, "why": ""}
+{"patient": "E13", "nct": "NCT06462092", "rel": 1, "elig": "ineligible", "why": "requires leptomeningeal metastases"}
+{"patient": "E13", "nct": "NCT06503783", "rel": 1, "elig": null, "why": ""}
+{"patient": "E13", "nct": "NCT06880029", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E13", "nct": "NCT06909604", "rel": 1, "elig": null, "why": ""}
+{"patient": "E13", "nct": "NCT06974604", "rel": 1, "elig": null, "why": ""}
+{"patient": "E13", "nct": "NCT07066189", "rel": 2, "elig": "unknown", "why": "scheduled neoadjuvant chemo-immunotherapy not stated"}
+{"patient": "E13", "nct": "NCT07074106", "rel": 2, "elig": "ineligible", "why": "node-positive T2 exceeds T1cN0/T2N0"}
+{"patient": "E13", "nct": "NCT07486089", "rel": 1, "elig": null, "why": ""}
+{"patient": "E13", "nct": "NCT07671092", "rel": 1, "elig": "ineligible", "why": "requires metastatic disease"}
+{"patient": "E13", "nct": "NCT07731477", "rel": 2, "elig": "unknown", "why": "chemotherapy regimen/schedule not stated"}
+{"patient": "E13", "nct": "NCT07899892", "rel": 2, "elig": "unknown", "why": "planned neoadjuvant chemotherapy not stated"}
+{"patient": "E14", "nct": "NCT05228951", "rel": 1, "elig": null, "why": ""}
+{"patient": "E14", "nct": "NCT05576389", "rel": 1, "elig": null, "why": ""}
+{"patient": "E14", "nct": "NCT06033287", "rel": 1, "elig": null, "why": ""}
+{"patient": "E14", "nct": "NCT06072612", "rel": 1, "elig": "ineligible", "why": "requires metastatic/unresectable disease"}
+{"patient": "E14", "nct": "NCT06121557", "rel": 1, "elig": null, "why": ""}
+{"patient": "E14", "nct": "NCT06259929", "rel": 1, "elig": null, "why": ""}
+{"patient": "E14", "nct": "NCT06301438", "rel": 1, "elig": "ineligible", "why": "requires advanced disease"}
+{"patient": "E14", "nct": "NCT06342037", "rel": 1, "elig": null, "why": ""}
+{"patient": "E14", "nct": "NCT06462092", "rel": 1, "elig": "ineligible", "why": "requires leptomeningeal metastases"}
+{"patient": "E14", "nct": "NCT06909604", "rel": 1, "elig": null, "why": ""}
+{"patient": "E14", "nct": "NCT06914440", "rel": 1, "elig": null, "why": ""}
+{"patient": "E14", "nct": "NCT06974604", "rel": 1, "elig": null, "why": ""}
+{"patient": "E14", "nct": "NCT07174336", "rel": 1, "elig": null, "why": ""}
+{"patient": "E14", "nct": "NCT07205822", "rel": 1, "elig": null, "why": ""}
+{"patient": "E14", "nct": "NCT07281833", "rel": 1, "elig": null, "why": ""}
+{"patient": "E14", "nct": "NCT07426822", "rel": 1, "elig": null, "why": ""}
+{"patient": "E14", "nct": "NCT07647016", "rel": 1, "elig": null, "why": ""}
+{"patient": "E14", "nct": "NCT07671092", "rel": 1, "elig": "ineligible", "why": "requires metastatic disease"}
+{"patient": "E15", "nct": "NCT04363164", "rel": 2, "elig": "ineligible", "why": "prior enzalutamide and docetaxel prohibited"}
+{"patient": "E15", "nct": "NCT05113537", "rel": 2, "elig": "unknown", "why": "PSMA PET positivity not stated"}
+{"patient": "E15", "nct": "NCT05796973", "rel": 1, "elig": "unknown", "why": "requires starting first docetaxel/antiandrogen course"}
+{"patient": "E15", "nct": "NCT06139575", "rel": 2, "elig": null, "why": ""}
+{"patient": "E15", "nct": "NCT06343038", "rel": 2, "elig": null, "why": ""}
+{"patient": "E15", "nct": "NCT06450548", "rel": 2, "elig": "unknown", "why": "planned Lu-PSMA work-up not stated"}
+{"patient": "E15", "nct": "NCT06600802", "rel": 2, "elig": "unknown", "why": "must stop second-generation hormone therapy"}
+{"patient": "E15", "nct": "NCT06609005", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E15", "nct": "NCT06654336", "rel": 1, "elig": null, "why": ""}
+{"patient": "E15", "nct": "NCT06783127", "rel": 1, "elig": "ineligible", "why": "requires BRCA-mutant on olaparib"}
+{"patient": "E15", "nct": "NCT06801236", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E15", "nct": "NCT07115446", "rel": 2, "elig": null, "why": ""}
+{"patient": "E15", "nct": "NCT07244393", "rel": 2, "elig": "unknown", "why": "timing of prior docetaxel (taxane for mCRPC excluded)"}
+{"patient": "E15", "nct": "NCT07333066", "rel": 1, "elig": null, "why": ""}
+{"patient": "E15", "nct": "NCT07414940", "rel": 1, "elig": null, "why": ""}
+{"patient": "E15", "nct": "NCT07649122", "rel": 1, "elig": null, "why": ""}
+{"patient": "E15", "nct": "NCT07953049", "rel": 2, "elig": "unknown", "why": "PSMA PET positivity not stated"}
+{"patient": "E16", "nct": "NCT00949819", "rel": 1, "elig": null, "why": ""}
+{"patient": "E16", "nct": "NCT03294889", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E16", "nct": "NCT04896801", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E16", "nct": "NCT05045066", "rel": 1, "elig": "unknown", "why": "African American ancestry required, not stated"}
+{"patient": "E16", "nct": "NCT05478694", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E16", "nct": "NCT05767307", "rel": 1, "elig": null, "why": ""}
+{"patient": "E16", "nct": "NCT06325995", "rel": 1, "elig": null, "why": ""}
+{"patient": "E16", "nct": "NCT06330805", "rel": 1, "elig": null, "why": ""}
+{"patient": "E16", "nct": "NCT06461793", "rel": 1, "elig": null, "why": ""}
+{"patient": "E16", "nct": "NCT06491056", "rel": 1, "elig": null, "why": ""}
+{"patient": "E16", "nct": "NCT06600802", "rel": 1, "elig": null, "why": ""}
+{"patient": "E16", "nct": "NCT06654336", "rel": 1, "elig": null, "why": ""}
+{"patient": "E16", "nct": "NCT06856694", "rel": 2, "elig": null, "why": ""}
+{"patient": "E16", "nct": "NCT07131956", "rel": 2, "elig": null, "why": ""}
+{"patient": "E16", "nct": "NCT07208240", "rel": 1, "elig": null, "why": ""}
+{"patient": "E16", "nct": "NCT07333066", "rel": 1, "elig": null, "why": ""}
+{"patient": "E16", "nct": "NCT07339943", "rel": 2, "elig": "unknown", "why": "MRI lesion size/laterality not stated"}
+{"patient": "E16", "nct": "NCT07615101", "rel": 2, "elig": "unknown", "why": "requires electing prostatectomy with PLND"}
+{"patient": "E16", "nct": "NCT07617272", "rel": 1, "elig": null, "why": ""}
+{"patient": "E16", "nct": "NCT07649122", "rel": 1, "elig": null, "why": ""}
+{"patient": "E17", "nct": "NCT04363164", "rel": 1, "elig": null, "why": ""}
+{"patient": "E17", "nct": "NCT05113537", "rel": 1, "elig": null, "why": ""}
+{"patient": "E17", "nct": "NCT05767307", "rel": 1, "elig": null, "why": ""}
+{"patient": "E17", "nct": "NCT05796973", "rel": 1, "elig": null, "why": ""}
+{"patient": "E17", "nct": "NCT06139575", "rel": 1, "elig": null, "why": ""}
+{"patient": "E17", "nct": "NCT06202248", "rel": 1, "elig": null, "why": ""}
+{"patient": "E17", "nct": "NCT06325995", "rel": 1, "elig": null, "why": ""}
+{"patient": "E17", "nct": "NCT06330805", "rel": 2, "elig": null, "why": ""}
+{"patient": "E17", "nct": "NCT06450548", "rel": 1, "elig": null, "why": ""}
+{"patient": "E17", "nct": "NCT06461793", "rel": 1, "elig": "ineligible", "why": "distant metastasis excluded"}
+{"patient": "E17", "nct": "NCT06600802", "rel": 1, "elig": null, "why": ""}
+{"patient": "E17", "nct": "NCT06609005", "rel": 1, "elig": null, "why": ""}
+{"patient": "E17", "nct": "NCT06654336", "rel": 1, "elig": null, "why": ""}
+{"patient": "E17", "nct": "NCT06801236", "rel": 1, "elig": null, "why": ""}
+{"patient": "E17", "nct": "NCT07131956", "rel": 1, "elig": null, "why": ""}
+{"patient": "E17", "nct": "NCT07223372", "rel": 2, "elig": "unknown", "why": "ARPI dispensing not stated"}
+{"patient": "E17", "nct": "NCT07244393", "rel": 1, "elig": null, "why": ""}
+{"patient": "E17", "nct": "NCT07333066", "rel": 2, "elig": "ineligible", "why": "requires 24-30 weeks of apalutamide"}
+{"patient": "E17", "nct": "NCT07414940", "rel": 1, "elig": null, "why": ""}
+{"patient": "E17", "nct": "NCT07649122", "rel": 1, "elig": null, "why": ""}
+{"patient": "E17", "nct": "NCT07953049", "rel": 1, "elig": null, "why": ""}
+{"patient": "E18", "nct": "NCT00682032", "rel": 1, "elig": null, "why": ""}
+{"patient": "E18", "nct": "NCT01994057", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E18", "nct": "NCT04585477", "rel": 1, "elig": null, "why": ""}
+{"patient": "E18", "nct": "NCT04849481", "rel": 1, "elig": null, "why": ""}
+{"patient": "E18", "nct": "NCT05099172", "rel": 2, "elig": null, "why": ""}
+{"patient": "E18", "nct": "NCT05234307", "rel": 1, "elig": null, "why": ""}
+{"patient": "E18", "nct": "NCT05477979", "rel": 1, "elig": null, "why": ""}
+{"patient": "E18", "nct": "NCT06020430", "rel": 1, "elig": null, "why": ""}
+{"patient": "E18", "nct": "NCT06053099", "rel": 2, "elig": "ineligible", "why": "resected stage IB-IIIA adjuvant setting"}
+{"patient": "E18", "nct": "NCT06180005", "rel": 1, "elig": null, "why": ""}
+{"patient": "E18", "nct": "NCT06472245", "rel": 1, "elig": null, "why": ""}
+{"patient": "E18", "nct": "NCT06573073", "rel": 1, "elig": "eligible", "why": ""}
+{"patient": "E18", "nct": "NCT06617416", "rel": 1, "elig": null, "why": ""}
+{"patient": "E18", "nct": "NCT06709859", "rel": 1, "elig": null, "why": ""}
+{"patient": "E18", "nct": "NCT06754644", "rel": 1, "elig": "ineligible", "why": "requires non-squamous without EGFR mutation"}
+{"patient": "E18", "nct": "NCT06862869", "rel": 1, "elig": "ineligible", "why": "resected ALK-positive"}
+{"patient": "E18", "nct": "NCT06946927", "rel": 1, "elig": null, "why": ""}
+{"patient": "E18", "nct": "NCT06962865", "rel": 1, "elig": null, "why": ""}
+{"patient": "E18", "nct": "NCT06975410", "rel": 2, "elig": null, "why": ""}
+{"patient": "E18", "nct": "NCT07057102", "rel": 1, "elig": "unknown", "why": "prior antitumour drug exposure may exclude"}
+{"patient": "E18", "nct": "NCT07087223", "rel": 2, "elig": "unknown", "why": "c-Met amplification not stated"}
+{"patient": "E18", "nct": "NCT07186699", "rel": 1, "elig": null, "why": ""}
+{"patient": "E18", "nct": "NCT07376512", "rel": 1, "elig": "ineligible", "why": "EGFR mutation excluded"}
+{"patient": "E18", "nct": "NCT07578571", "rel": 1, "elig": null, "why": ""}
+{"patient": "E18", "nct": "NCT07671092", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E19", "nct": "NCT00682032", "rel": 1, "elig": "ineligible", "why": "requires resectable NSCLC"}
+{"patient": "E19", "nct": "NCT01994057", "rel": 1, "elig": "ineligible", "why": "requires EGFR-TKI treatment"}
+{"patient": "E19", "nct": "NCT04585477", "rel": 1, "elig": null, "why": ""}
+{"patient": "E19", "nct": "NCT04849481", "rel": 1, "elig": null, "why": ""}
+{"patient": "E19", "nct": "NCT05234307", "rel": 1, "elig": null, "why": ""}
+{"patient": "E19", "nct": "NCT05477979", "rel": 2, "elig": "unknown", "why": "PD-(L)1 therapy start / measurable disease not stated"}
+{"patient": "E19", "nct": "NCT05654454", "rel": 1, "elig": null, "why": ""}
+{"patient": "E19", "nct": "NCT06020430", "rel": 1, "elig": null, "why": ""}
+{"patient": "E19", "nct": "NCT06180005", "rel": 1, "elig": null, "why": ""}
+{"patient": "E19", "nct": "NCT06472245", "rel": 1, "elig": null, "why": ""}
+{"patient": "E19", "nct": "NCT06573073", "rel": 1, "elig": "ineligible", "why": "requires EGFR mutation"}
+{"patient": "E19", "nct": "NCT06617416", "rel": 1, "elig": null, "why": ""}
+{"patient": "E19", "nct": "NCT06709859", "rel": 1, "elig": null, "why": ""}
+{"patient": "E19", "nct": "NCT06754644", "rel": 2, "elig": "ineligible", "why": "requires non-squamous histology"}
+{"patient": "E19", "nct": "NCT06862869", "rel": 1, "elig": "ineligible", "why": "resected ALK-positive"}
+{"patient": "E19", "nct": "NCT06946927", "rel": 1, "elig": null, "why": ""}
+{"patient": "E19", "nct": "NCT06962865", "rel": 1, "elig": null, "why": ""}
+{"patient": "E19", "nct": "NCT06975410", "rel": 1, "elig": null, "why": ""}
+{"patient": "E19", "nct": "NCT07057102", "rel": 1, "elig": "eligible", "why": ""}
+{"patient": "E19", "nct": "NCT07087223", "rel": 1, "elig": null, "why": ""}
+{"patient": "E19", "nct": "NCT07186699", "rel": 1, "elig": "unknown", "why": "alcohol/substance use history not stated"}
+{"patient": "E19", "nct": "NCT07225036", "rel": 1, "elig": null, "why": ""}
+{"patient": "E19", "nct": "NCT07288034", "rel": 2, "elig": null, "why": ""}
+{"patient": "E19", "nct": "NCT07376512", "rel": 2, "elig": "unknown", "why": "scheduled anti-PD-(L)1 start not stated"}
+{"patient": "E19", "nct": "NCT07408635", "rel": 1, "elig": null, "why": ""}
+{"patient": "E20", "nct": "NCT00682032", "rel": 1, "elig": null, "why": ""}
+{"patient": "E20", "nct": "NCT01994057", "rel": 1, "elig": "ineligible", "why": "requires EGFR-TKI treatment"}
+{"patient": "E20", "nct": "NCT04585477", "rel": 1, "elig": null, "why": ""}
+{"patient": "E20", "nct": "NCT05136846", "rel": 1, "elig": null, "why": ""}
+{"patient": "E20", "nct": "NCT05477979", "rel": 2, "elig": "ineligible", "why": "requires systemic-treatment-naive"}
+{"patient": "E20", "nct": "NCT05654454", "rel": 1, "elig": null, "why": ""}
+{"patient": "E20", "nct": "NCT06020430", "rel": 1, "elig": null, "why": ""}
+{"patient": "E20", "nct": "NCT06057766", "rel": 1, "elig": null, "why": ""}
+{"patient": "E20", "nct": "NCT06180005", "rel": 1, "elig": "eligible", "why": ""}
+{"patient": "E20", "nct": "NCT06379087", "rel": 1, "elig": null, "why": ""}
+{"patient": "E20", "nct": "NCT06573073", "rel": 1, "elig": "ineligible", "why": "requires EGFR mutation"}
+{"patient": "E20", "nct": "NCT06617416", "rel": 2, "elig": "unknown", "why": "ROS1 status and CRT completion window not stated"}
+{"patient": "E20", "nct": "NCT06709859", "rel": 1, "elig": null, "why": ""}
+{"patient": "E20", "nct": "NCT06754644", "rel": 1, "elig": null, "why": ""}
+{"patient": "E20", "nct": "NCT06810609", "rel": 1, "elig": null, "why": ""}
+{"patient": "E20", "nct": "NCT06862869", "rel": 1, "elig": null, "why": ""}
+{"patient": "E20", "nct": "NCT06946927", "rel": 1, "elig": null, "why": ""}
+{"patient": "E20", "nct": "NCT06962865", "rel": 1, "elig": null, "why": ""}
+{"patient": "E20", "nct": "NCT07057102", "rel": 1, "elig": "ineligible", "why": "prior chemotherapy excluded"}
+{"patient": "E20", "nct": "NCT07131163", "rel": 1, "elig": null, "why": ""}
+{"patient": "E20", "nct": "NCT07186699", "rel": 1, "elig": "unknown", "why": "alcohol/substance use history not stated"}
+{"patient": "E20", "nct": "NCT07408635", "rel": 1, "elig": null, "why": ""}
+{"patient": "E20", "nct": "NCT07436598", "rel": 1, "elig": null, "why": ""}
+{"patient": "E20", "nct": "NCT07538947", "rel": 1, "elig": null, "why": ""}
+{"patient": "E21", "nct": "NCT02327897", "rel": 2, "elig": null, "why": ""}
+{"patient": "E21", "nct": "NCT03762395", "rel": 1, "elig": null, "why": ""}
+{"patient": "E21", "nct": "NCT04395937", "rel": 2, "elig": "unknown", "why": "ACQ score not stated"}
+{"patient": "E21", "nct": "NCT05776927", "rel": 1, "elig": null, "why": ""}
+{"patient": "E21", "nct": "NCT06441812", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E21", "nct": "NCT06472310", "rel": 2, "elig": null, "why": ""}
+{"patient": "E21", "nct": "NCT06705764", "rel": 1, "elig": "unknown", "why": "emergency-room presentation context not stated"}
+{"patient": "E21", "nct": "NCT06932263", "rel": 2, "elig": "unknown", "why": "ACQ-6 score not stated"}
+{"patient": "E21", "nct": "NCT06961214", "rel": 0, "elig": null, "why": ""}
+{"patient": "E21", "nct": "NCT07030881", "rel": 1, "elig": null, "why": ""}
+{"patient": "E21", "nct": "NCT07138027", "rel": 1, "elig": null, "why": ""}
+{"patient": "E21", "nct": "NCT07292805", "rel": 2, "elig": "unknown", "why": "prior biologic trial / biologic ineligibility not stated"}
+{"patient": "E21", "nct": "NCT07363642", "rel": 1, "elig": null, "why": ""}
+{"patient": "E21", "nct": "NCT07489911", "rel": 2, "elig": "unknown", "why": "switch to Trimbow not stated"}
+{"patient": "E21", "nct": "NCT07746687", "rel": 2, "elig": "unknown", "why": "ACQ-5 / variable airflow documentation not stated"}
+{"patient": "E21", "nct": "NCT07768891", "rel": 1, "elig": null, "why": ""}
+{"patient": "E21", "nct": "NCT07772921", "rel": 2, "elig": "unknown", "why": "bronchodilator responsiveness not stated"}
+{"patient": "E21", "nct": "NCT07874815", "rel": 0, "elig": null, "why": ""}
+{"patient": "E22", "nct": "NCT02327897", "rel": 1, "elig": null, "why": ""}
+{"patient": "E22", "nct": "NCT03762395", "rel": 1, "elig": null, "why": ""}
+{"patient": "E22", "nct": "NCT05734261", "rel": 2, "elig": null, "why": ""}
+{"patient": "E22", "nct": "NCT05776927", "rel": 2, "elig": "ineligible", "why": "requires medium/high-dose ICS+LABA, on ICS alone"}
+{"patient": "E22", "nct": "NCT06136091", "rel": 2, "elig": null, "why": ""}
+{"patient": "E22", "nct": "NCT06239844", "rel": 1, "elig": null, "why": ""}
+{"patient": "E22", "nct": "NCT06429475", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E22", "nct": "NCT06441812", "rel": 1, "elig": null, "why": ""}
+{"patient": "E22", "nct": "NCT06932263", "rel": 1, "elig": null, "why": ""}
+{"patient": "E22", "nct": "NCT07138027", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E22", "nct": "NCT07292805", "rel": 1, "elig": null, "why": ""}
+{"patient": "E22", "nct": "NCT07330778", "rel": 1, "elig": null, "why": ""}
+{"patient": "E22", "nct": "NCT07363642", "rel": 1, "elig": null, "why": ""}
+{"patient": "E22", "nct": "NCT07489911", "rel": 1, "elig": null, "why": ""}
+{"patient": "E22", "nct": "NCT07500532", "rel": 1, "elig": null, "why": ""}
+{"patient": "E22", "nct": "NCT07746687", "rel": 1, "elig": null, "why": ""}
+{"patient": "E22", "nct": "NCT07768891", "rel": 1, "elig": null, "why": ""}
+{"patient": "E22", "nct": "NCT07772921", "rel": 1, "elig": null, "why": ""}
+{"patient": "E22", "nct": "NCT07874815", "rel": 0, "elig": null, "why": ""}
+{"patient": "E23", "nct": "NCT03331302", "rel": 2, "elig": null, "why": ""}
+{"patient": "E23", "nct": "NCT03799354", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E23", "nct": "NCT04890938", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E23", "nct": "NCT05008081", "rel": 1, "elig": "ineligible", "why": "requires current AECOPD hospitalisation"}
+{"patient": "E23", "nct": "NCT05061368", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E23", "nct": "NCT05922202", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E23", "nct": "NCT05958563", "rel": 1, "elig": null, "why": ""}
+{"patient": "E23", "nct": "NCT06198309", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E23", "nct": "NCT06335992", "rel": 2, "elig": null, "why": ""}
+{"patient": "E23", "nct": "NCT06474039", "rel": 2, "elig": "ineligible", "why": "GOLD B allows <=1 exacerbation"}
+{"patient": "E23", "nct": "NCT06751537", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E23", "nct": "NCT06825013", "rel": 2, "elig": "unknown", "why": "reversibility / hyperinflation criteria not stated"}
+{"patient": "E23", "nct": "NCT06935825", "rel": 1, "elig": null, "why": ""}
+{"patient": "E23", "nct": "NCT06961214", "rel": 2, "elig": "unknown", "why": "CAT score not stated"}
+{"patient": "E23", "nct": "NCT07051707", "rel": 2, "elig": null, "why": ""}
+{"patient": "E23", "nct": "NCT07059091", "rel": 1, "elig": null, "why": ""}
+{"patient": "E23", "nct": "NCT07482475", "rel": 1, "elig": null, "why": ""}
+{"patient": "E23", "nct": "NCT07567872", "rel": 2, "elig": null, "why": ""}
+{"patient": "E23", "nct": "NCT07583849", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E23", "nct": "NCT07666841", "rel": 2, "elig": null, "why": ""}
+{"patient": "E23", "nct": "NCT07816835", "rel": 2, "elig": null, "why": ""}
+{"patient": "E23", "nct": "NCT07874815", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E24", "nct": "NCT03331302", "rel": 2, "elig": null, "why": ""}
+{"patient": "E24", "nct": "NCT03799354", "rel": 2, "elig": null, "why": ""}
+{"patient": "E24", "nct": "NCT03890224", "rel": 1, "elig": null, "why": ""}
+{"patient": "E24", "nct": "NCT04890938", "rel": 2, "elig": "unknown", "why": "only one exacerbation documented"}
+{"patient": "E24", "nct": "NCT05008081", "rel": 2, "elig": "ineligible", "why": "requires inclusion within 48h of AECOPD admission"}
+{"patient": "E24", "nct": "NCT05061368", "rel": 2, "elig": null, "why": ""}
+{"patient": "E24", "nct": "NCT05703919", "rel": 1, "elig": null, "why": ""}
+{"patient": "E24", "nct": "NCT05922202", "rel": 2, "elig": "unknown", "why": "stability after recent exacerbation unclear"}
+{"patient": "E24", "nct": "NCT06198309", "rel": 2, "elig": "unknown", "why": "stable >4 weeks unclear after recent admission"}
+{"patient": "E24", "nct": "NCT06235502", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E24", "nct": "NCT06253013", "rel": 2, "elig": null, "why": ""}
+{"patient": "E24", "nct": "NCT06474039", "rel": 2, "elig": "ineligible", "why": "hospitalised exacerbation is not GOLD B"}
+{"patient": "E24", "nct": "NCT06751537", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E24", "nct": "NCT06825013", "rel": 2, "elig": null, "why": ""}
+{"patient": "E24", "nct": "NCT06961214", "rel": 2, "elig": null, "why": ""}
+{"patient": "E24", "nct": "NCT07059091", "rel": 1, "elig": null, "why": ""}
+{"patient": "E24", "nct": "NCT07065799", "rel": 1, "elig": null, "why": ""}
+{"patient": "E24", "nct": "NCT07125053", "rel": 2, "elig": null, "why": ""}
+{"patient": "E24", "nct": "NCT07253883", "rel": 1, "elig": null, "why": ""}
+{"patient": "E24", "nct": "NCT07655011", "rel": 2, "elig": null, "why": ""}
+{"patient": "E24", "nct": "NCT07816835", "rel": 2, "elig": "ineligible", "why": "requires FEV1 < 50% predicted"}
+{"patient": "E24", "nct": "NCT07874815", "rel": 2, "elig": null, "why": ""}
+{"patient": "E24", "nct": "NCT07875036", "rel": 2, "elig": null, "why": ""}
+{"patient": "E25", "nct": "NCT03953014", "rel": 1, "elig": null, "why": ""}
+{"patient": "E25", "nct": "NCT04581902", "rel": 2, "elig": null, "why": ""}
+{"patient": "E25", "nct": "NCT04748276", "rel": 1, "elig": "eligible", "why": ""}
+{"patient": "E25", "nct": "NCT05051618", "rel": 1, "elig": null, "why": ""}
+{"patient": "E25", "nct": "NCT05813093", "rel": 1, "elig": null, "why": ""}
+{"patient": "E25", "nct": "NCT06076317", "rel": 2, "elig": null, "why": ""}
+{"patient": "E25", "nct": "NCT06633016", "rel": 2, "elig": "unknown", "why": "current SSRI/SNRI use and HAM-A not stated"}
+{"patient": "E25", "nct": "NCT06668571", "rel": 2, "elig": null, "why": ""}
+{"patient": "E25", "nct": "NCT06820723", "rel": 2, "elig": null, "why": ""}
+{"patient": "E25", "nct": "NCT07050355", "rel": 1, "elig": null, "why": ""}
+{"patient": "E25", "nct": "NCT07088380", "rel": 1, "elig": "unknown", "why": "ECT indication not stated"}
+{"patient": "E25", "nct": "NCT07284667", "rel": 2, "elig": "unknown", "why": "current stable antidepressant / CGI-S / QIDS not stated"}
+{"patient": "E25", "nct": "NCT07300969", "rel": 2, "elig": "unknown", "why": "recurrent episode not stated"}
+{"patient": "E25", "nct": "NCT07324070", "rel": 1, "elig": "unknown", "why": "ECT indication not stated"}
+{"patient": "E25", "nct": "NCT07388004", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E25", "nct": "NCT07462013", "rel": 1, "elig": null, "why": ""}
+{"patient": "E25", "nct": "NCT07484217", "rel": 1, "elig": "unknown", "why": "excessive daytime sleepiness not stated"}
+{"patient": "E25", "nct": "NCT07572526", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E25", "nct": "NCT07633080", "rel": 2, "elig": "unknown", "why": "current SSRI/SNRI monotherapy not stated"}
+{"patient": "E25", "nct": "NCT07645157", "rel": 1, "elig": null, "why": ""}
+{"patient": "E25", "nct": "NCT07785102", "rel": 2, "elig": null, "why": ""}
+{"patient": "E25", "nct": "NCT07804459", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E25", "nct": "NCT07901179", "rel": 2, "elig": "unknown", "why": "current antidepressant / BMI not stated"}
+{"patient": "E26", "nct": "NCT03953014", "rel": 1, "elig": null, "why": ""}
+{"patient": "E26", "nct": "NCT04004169", "rel": 1, "elig": null, "why": ""}
+{"patient": "E26", "nct": "NCT04576182", "rel": 2, "elig": "unknown", "why": "medication stability not stated"}
+{"patient": "E26", "nct": "NCT04581902", "rel": 2, "elig": "ineligible", "why": "breastfeeding excluded"}
+{"patient": "E26", "nct": "NCT04748276", "rel": 1, "elig": null, "why": ""}
+{"patient": "E26", "nct": "NCT05051618", "rel": 1, "elig": null, "why": ""}
+{"patient": "E26", "nct": "NCT05813093", "rel": 1, "elig": null, "why": ""}
+{"patient": "E26", "nct": "NCT06076317", "rel": 2, "elig": null, "why": ""}
+{"patient": "E26", "nct": "NCT06633016", "rel": 2, "elig": "unknown", "why": "breastfeeding status vs drug-trial exclusions unclear"}
+{"patient": "E26", "nct": "NCT06820723", "rel": 2, "elig": null, "why": ""}
+{"patient": "E26", "nct": "NCT06828887", "rel": 2, "elig": null, "why": ""}
+{"patient": "E26", "nct": "NCT06835855", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E26", "nct": "NCT06972368", "rel": 1, "elig": null, "why": ""}
+{"patient": "E26", "nct": "NCT07284667", "rel": 2, "elig": "ineligible", "why": "MADRS 26 below 28"}
+{"patient": "E26", "nct": "NCT07300969", "rel": 2, "elig": null, "why": ""}
+{"patient": "E26", "nct": "NCT07324070", "rel": 1, "elig": "ineligible", "why": "lactation excluded"}
+{"patient": "E26", "nct": "NCT07388004", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E26", "nct": "NCT07462013", "rel": 1, "elig": null, "why": ""}
+{"patient": "E26", "nct": "NCT07484217", "rel": 1, "elig": null, "why": ""}
+{"patient": "E26", "nct": "NCT07572526", "rel": 2, "elig": "ineligible", "why": "breastfeeding excluded"}
+{"patient": "E26", "nct": "NCT07633080", "rel": 2, "elig": "ineligible", "why": "lactation excluded"}
+{"patient": "E26", "nct": "NCT07804459", "rel": 2, "elig": null, "why": ""}
+{"patient": "E26", "nct": "NCT07901179", "rel": 2, "elig": "unknown", "why": "breastfeeding status vs drug-trial exclusions unclear"}
+{"patient": "E27", "nct": "NCT03761381", "rel": 2, "elig": null, "why": ""}
+{"patient": "E27", "nct": "NCT04360200", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E27", "nct": "NCT04576793", "rel": 2, "elig": null, "why": ""}
+{"patient": "E27", "nct": "NCT04601038", "rel": 2, "elig": "unknown", "why": "BMI / smoking status not stated"}
+{"patient": "E27", "nct": "NCT04906863", "rel": 1, "elig": "eligible", "why": ""}
+{"patient": "E27", "nct": "NCT05534607", "rel": 1, "elig": null, "why": ""}
+{"patient": "E27", "nct": "NCT06092125", "rel": 1, "elig": null, "why": ""}
+{"patient": "E27", "nct": "NCT06215274", "rel": 1, "elig": "eligible", "why": ""}
+{"patient": "E27", "nct": "NCT06448403", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E27", "nct": "NCT06529744", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E27", "nct": "NCT06618807", "rel": 2, "elig": "unknown", "why": "MoCA not stated"}
+{"patient": "E27", "nct": "NCT07083089", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E27", "nct": "NCT07294885", "rel": 2, "elig": "unknown", "why": "tau biomarker / conservative-treatment duration not stated"}
+{"patient": "E27", "nct": "NCT07457125", "rel": 1, "elig": null, "why": ""}
+{"patient": "E27", "nct": "NCT07636811", "rel": 1, "elig": null, "why": ""}
+{"patient": "E27", "nct": "NCT07717567", "rel": 2, "elig": "unknown", "why": "requires CSF biomarkers within 6 months"}
+{"patient": "E27", "nct": "NCT07721467", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E27", "nct": "NCT07741071", "rel": 2, "elig": "unknown", "why": "CSF biomarkers / diagnosis within 2 years not stated"}
+{"patient": "E27", "nct": "NCT07758595", "rel": 2, "elig": null, "why": ""}
+{"patient": "E27", "nct": "NCT07863011", "rel": 2, "elig": null, "why": ""}
+{"patient": "E28", "nct": "NCT00064870", "rel": 2, "elig": null, "why": ""}
+{"patient": "E28", "nct": "NCT03638583", "rel": 1, "elig": null, "why": ""}
+{"patient": "E28", "nct": "NCT03761381", "rel": 2, "elig": null, "why": ""}
+{"patient": "E28", "nct": "NCT04360200", "rel": 2, "elig": "ineligible", "why": "dementia excluded (requires CDR 0.5, no dementia)"}
+{"patient": "E28", "nct": "NCT04576793", "rel": 2, "elig": "unknown", "why": "CDR not stated"}
+{"patient": "E28", "nct": "NCT04601038", "rel": 1, "elig": null, "why": ""}
+{"patient": "E28", "nct": "NCT04906863", "rel": 1, "elig": null, "why": ""}
+{"patient": "E28", "nct": "NCT05020106", "rel": 1, "elig": null, "why": ""}
+{"patient": "E28", "nct": "NCT05048966", "rel": 1, "elig": null, "why": ""}
+{"patient": "E28", "nct": "NCT05509387", "rel": 2, "elig": null, "why": ""}
+{"patient": "E28", "nct": "NCT05534607", "rel": 1, "elig": null, "why": ""}
+{"patient": "E28", "nct": "NCT05655650", "rel": 2, "elig": "unknown", "why": "Chinese ethnicity required"}
+{"patient": "E28", "nct": "NCT06529744", "rel": 2, "elig": "unknown", "why": "MMSE 18 may exceed early dementia"}
+{"patient": "E28", "nct": "NCT06585384", "rel": 2, "elig": null, "why": ""}
+{"patient": "E28", "nct": "NCT06597942", "rel": 2, "elig": "unknown", "why": "biomarker confirmation / MoCA not stated"}
+{"patient": "E28", "nct": "NCT06618807", "rel": 1, "elig": null, "why": ""}
+{"patient": "E28", "nct": "NCT06775028", "rel": 1, "elig": null, "why": ""}
+{"patient": "E28", "nct": "NCT06803823", "rel": 1, "elig": null, "why": ""}
+{"patient": "E28", "nct": "NCT06862960", "rel": 2, "elig": "unknown", "why": "CDR-SB / biomarker diagnosis not stated"}
+{"patient": "E28", "nct": "NCT07284472", "rel": 1, "elig": null, "why": ""}
+{"patient": "E28", "nct": "NCT07294885", "rel": 2, "elig": "unknown", "why": "biomarker confirmation not stated"}
+{"patient": "E28", "nct": "NCT07717567", "rel": 2, "elig": "unknown", "why": "requires CSF biomarkers within 6 months"}
+{"patient": "E28", "nct": "NCT07741071", "rel": 2, "elig": null, "why": ""}
+{"patient": "E28", "nct": "NCT07863011", "rel": 2, "elig": null, "why": ""}
+{"patient": "E29", "nct": "NCT00512239", "rel": 1, "elig": "unknown", "why": "disease duration not stated"}
+{"patient": "E29", "nct": "NCT00748254", "rel": 2, "elig": "unknown", "why": "RA duration > 2 years not stated"}
+{"patient": "E29", "nct": "NCT03192267", "rel": 1, "elig": null, "why": ""}
+{"patient": "E29", "nct": "NCT04692493", "rel": 2, "elig": null, "why": ""}
+{"patient": "E29", "nct": "NCT05062421", "rel": 2, "elig": null, "why": ""}
+{"patient": "E29", "nct": "NCT06003283", "rel": 1, "elig": null, "why": ""}
+{"patient": "E29", "nct": "NCT06016517", "rel": 2, "elig": null, "why": ""}
+{"patient": "E29", "nct": "NCT06503224", "rel": 1, "elig": null, "why": ""}
+{"patient": "E29", "nct": "NCT06570798", "rel": 1, "elig": null, "why": ""}
+{"patient": "E29", "nct": "NCT06841562", "rel": 2, "elig": "unknown", "why": "duration <= 6 months not stated"}
+{"patient": "E29", "nct": "NCT06965322", "rel": 2, "elig": null, "why": ""}
+{"patient": "E29", "nct": "NCT06977035", "rel": 1, "elig": null, "why": ""}
+{"patient": "E29", "nct": "NCT06998628", "rel": 2, "elig": "unknown", "why": "current csDMARD vs biologic status unclear"}
+{"patient": "E29", "nct": "NCT07052565", "rel": 1, "elig": null, "why": ""}
+{"patient": "E29", "nct": "NCT07230353", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E29", "nct": "NCT07245992", "rel": 2, "elig": null, "why": ""}
+{"patient": "E29", "nct": "NCT07381296", "rel": 1, "elig": "ineligible", "why": "requires remission/low disease activity"}
+{"patient": "E29", "nct": "NCT07401732", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E29", "nct": "NCT07438652", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E29", "nct": "NCT07463937", "rel": 1, "elig": null, "why": ""}
+{"patient": "E29", "nct": "NCT07607964", "rel": 2, "elig": "unknown", "why": "RA-cohort criteria not visible (SLE criteria listed)"}
+{"patient": "E29", "nct": "NCT07632872", "rel": 2, "elig": "unknown", "why": "current methotrexate / biologic status unclear"}
+{"patient": "E29", "nct": "NCT07660029", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E29", "nct": "NCT07730723", "rel": 2, "elig": null, "why": ""}
+{"patient": "E30", "nct": "NCT00512239", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E30", "nct": "NCT00748254", "rel": 2, "elig": null, "why": ""}
+{"patient": "E30", "nct": "NCT03192267", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E30", "nct": "NCT04692493", "rel": 1, "elig": null, "why": ""}
+{"patient": "E30", "nct": "NCT05062421", "rel": 1, "elig": null, "why": ""}
+{"patient": "E30", "nct": "NCT05657847", "rel": 2, "elig": null, "why": ""}
+{"patient": "E30", "nct": "NCT06003283", "rel": 1, "elig": null, "why": ""}
+{"patient": "E30", "nct": "NCT06769386", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E30", "nct": "NCT06838884", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "E30", "nct": "NCT06841562", "rel": 2, "elig": "unknown", "why": "seropositivity/erosions not stated"}
+{"patient": "E30", "nct": "NCT06965322", "rel": 2, "elig": null, "why": ""}
+{"patient": "E30", "nct": "NCT06977035", "rel": 1, "elig": null, "why": ""}
+{"patient": "E30", "nct": "NCT06998628", "rel": 2, "elig": "ineligible", "why": "requires current conventional DMARD"}
+{"patient": "E30", "nct": "NCT07052565", "rel": 1, "elig": null, "why": ""}
+{"patient": "E30", "nct": "NCT07230353", "rel": 1, "elig": "ineligible", "why": "requires inadequate response to RA therapies"}
+{"patient": "E30", "nct": "NCT07381296", "rel": 1, "elig": null, "why": ""}
+{"patient": "E30", "nct": "NCT07401732", "rel": 2, "elig": null, "why": ""}
+{"patient": "E30", "nct": "NCT07438652", "rel": 1, "elig": null, "why": ""}
+{"patient": "E30", "nct": "NCT07463937", "rel": 1, "elig": null, "why": ""}
+{"patient": "E30", "nct": "NCT07571993", "rel": 2, "elig": "ineligible", "why": "requires >= 24 months csDMARD and remission"}
+{"patient": "E30", "nct": "NCT07607964", "rel": 1, "elig": null, "why": ""}
+{"patient": "E30", "nct": "NCT07632872", "rel": 1, "elig": null, "why": ""}
+{"patient": "E30", "nct": "NCT07730723", "rel": 2, "elig": null, "why": ""}
+{"patient": "E30", "nct": "NCT07914907", "rel": 2, "elig": "unknown", "why": "requires inpatient admission"}

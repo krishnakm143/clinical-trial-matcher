@@ -1,0 +1,200 @@
+{"patient": "H01", "nct": "NCT06863532", "rel": 1, "elig": "ineligible", "why": "metformin 2000 mg/day exceeds required 500-1000 mg/day"}
+{"patient": "H01", "nct": "NCT06399835", "rel": 1, "elig": "ineligible", "why": "on empagliflozin; other oral agents excluded"}
+{"patient": "H01", "nct": "NCT07653477", "rel": 1, "elig": "ineligible", "why": "on SGLT2 inhibitor; other antidiabetics within 3 months excluded"}
+{"patient": "H01", "nct": "NCT07053319", "rel": 1, "elig": "ineligible", "why": "on empagliflozin; only SU/metformin/GLP-1/DPP-4 allowed"}
+{"patient": "H01", "nct": "NCT07693036", "rel": 2, "elig": "unknown", "why": "C-peptide, GAD antibodies and intensive regimen not documented"}
+{"patient": "H01", "nct": "NCT06838416", "rel": 2, "elig": "unknown", "why": "requires CKD with UACR >=30; no CKD or UACR in note"}
+{"patient": "H01", "nct": "NCT07329231", "rel": 1, "elig": "ineligible", "why": "diabetes duration 6 years; requires <5 years"}
+{"patient": "H01", "nct": "NCT07532863", "rel": 1, "elig": "ineligible", "why": "requires newly diagnosed T2D 2022-2023"}
+{"patient": "H01", "nct": "NCT07690163", "rel": 1, "elig": "ineligible", "why": "requires diagnosis within 3 months"}
+{"patient": "H01", "nct": "NCT04024631", "rel": 1, "elig": "ineligible", "why": "prior T2D diagnosis excluded"}
+{"patient": "H02", "nct": "NCT04455867", "rel": 2, "elig": "unknown", "why": "inclusion truncated: prediabetes or recent diagnosis window unclear"}
+{"patient": "H02", "nct": "NCT07690163", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H02", "nct": "NCT06814171", "rel": 1, "elig": "ineligible", "why": "requires stable medication >=3 months; on none"}
+{"patient": "H02", "nct": "NCT07532863", "rel": 1, "elig": "ineligible", "why": "requires diagnosis and treatment start in 2022-2023"}
+{"patient": "H02", "nct": "NCT06863532", "rel": 1, "elig": "ineligible", "why": "requires SGLT2i plus metformin background"}
+{"patient": "H02", "nct": "NCT00837122", "rel": 2, "elig": "unknown", "why": "West African ancestry not documented"}
+{"patient": "H02", "nct": "NCT06399835", "rel": 1, "elig": "ineligible", "why": "requires background metformin"}
+{"patient": "H02", "nct": "NCT07329231", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H02", "nct": "NCT04024631", "rel": 1, "elig": "ineligible", "why": "prior T2D diagnosis excluded"}
+{"patient": "H02", "nct": "NCT07272343", "rel": 1, "elig": "ineligible", "why": "HbA1c 9.2% above <=8.5% limit"}
+{"patient": "H03", "nct": "NCT06264427", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H03", "nct": "NCT06562907", "rel": 1, "elig": "ineligible", "why": "diabetic with BMI 44: fits neither nondiabetic-obese nor non-obese T2DM cohort"}
+{"patient": "H03", "nct": "NCT07693036", "rel": 1, "elig": "ineligible", "why": "BMI 44 above 35 limit"}
+{"patient": "H03", "nct": "NCT07690163", "rel": 2, "elig": "unknown", "why": "diabetes duration not documented; requires <=3 months"}
+{"patient": "H03", "nct": "NCT05975541", "rel": 1, "elig": "ineligible", "why": "BMI 44 above 30-40 range"}
+{"patient": "H03", "nct": "NCT07053319", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H03", "nct": "NCT07948928", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H03", "nct": "NCT06065930", "rel": 1, "elig": "ineligible", "why": "T2D excluded"}
+{"patient": "H03", "nct": "NCT04455867", "rel": 2, "elig": "unknown", "why": "inclusion truncated: prediabetes or recent diagnosis window unclear"}
+{"patient": "H03", "nct": "NCT04024631", "rel": 1, "elig": "ineligible", "why": "prior T2D diagnosis excluded"}
+{"patient": "H04", "nct": "NCT07081152", "rel": 1, "elig": "ineligible", "why": "structured filter: age 15 outside 18-35"}
+{"patient": "H04", "nct": "NCT06065930", "rel": 1, "elig": "ineligible", "why": "structured filter: age 15 outside 40-70"}
+{"patient": "H04", "nct": "NCT06983431", "rel": 1, "elig": "ineligible", "why": "structured filter: age 15 outside 25-65"}
+{"patient": "H04", "nct": "NCT07209202", "rel": 1, "elig": "ineligible", "why": "structured filter: age 15 outside 20-55"}
+{"patient": "H04", "nct": "NCT06745570", "rel": 2, "elig": "unknown", "why": "requires a documented sleep disturbance"}
+{"patient": "H04", "nct": "NCT05028205", "rel": 1, "elig": "ineligible", "why": "structured filter: age 15 outside 4-10"}
+{"patient": "H04", "nct": "NCT05703347", "rel": 1, "elig": "ineligible", "why": "structured filter: age 15 outside 8-12"}
+{"patient": "H04", "nct": "NCT07732426", "rel": 1, "elig": "ineligible", "why": "structured filter: age 15 outside 19-50"}
+{"patient": "H04", "nct": "NCT06153056", "rel": 1, "elig": "ineligible", "why": "structured filter: age 15 outside 18-120"}
+{"patient": "H04", "nct": "NCT06578091", "rel": 1, "elig": "ineligible", "why": "structured filter: age 15 outside 18-65"}
+{"patient": "H05", "nct": "NCT05942053", "rel": 2, "elig": "unknown", "why": "requires newly diagnosed hypertension; timing not documented"}
+{"patient": "H05", "nct": "NCT04819217", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H05", "nct": "NCT07851454", "rel": 2, "elig": "unknown", "why": "requires BMI 25-40; BMI not documented"}
+{"patient": "H05", "nct": "NCT06923709", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H05", "nct": "NCT06927024", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H05", "nct": "NCT07312981", "rel": 1, "elig": "ineligible", "why": "eGFR 38; requires <30"}
+{"patient": "H05", "nct": "NCT07835828", "rel": 2, "elig": "unknown", "why": "requires established cardiovascular disease; not documented"}
+{"patient": "H05", "nct": "NCT07572890", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H05", "nct": "NCT07487727", "rel": 2, "elig": "unknown", "why": "requires anemia of CKD; hemoglobin not documented"}
+{"patient": "H05", "nct": "NCT06194591", "rel": 2, "elig": "unknown", "why": "requires hypertension with SBP >=135; BP not documented"}
+{"patient": "H06", "nct": "NCT07059962", "rel": 2, "elig": "unknown", "why": "automated PD modality, remote platform and transplant timing not documented"}
+{"patient": "H06", "nct": "NCT03573089", "rel": 2, "elig": "unknown", "why": "phosphate-lowering medication not documented"}
+{"patient": "H06", "nct": "NCT06597201", "rel": 2, "elig": "unknown", "why": "CAPD modality, albumin range and HbA1c not documented"}
+{"patient": "H06", "nct": "NCT07224763", "rel": 1, "elig": "ineligible", "why": "requires hemodialysis dependence; patient on peritoneal dialysis"}
+{"patient": "H06", "nct": "NCT06327750", "rel": 1, "elig": "ineligible", "why": "requires HD/HDF; patient on peritoneal dialysis"}
+{"patient": "H06", "nct": "NCT06933472", "rel": 1, "elig": "ineligible", "why": "planned kidney transplantation excluded; patient awaiting transplant"}
+{"patient": "H06", "nct": "NCT07339709", "rel": 1, "elig": "ineligible", "why": "enrols healthcare professionals, not patients"}
+{"patient": "H06", "nct": "NCT05738330", "rel": 1, "elig": "ineligible", "why": "requires hemodialysis; patient on peritoneal dialysis"}
+{"patient": "H06", "nct": "NCT04330729", "rel": 2, "elig": "unknown", "why": "ESA indication and menopausal status not documented"}
+{"patient": "H06", "nct": "NCT07487727", "rel": 1, "elig": "ineligible", "why": "requires non-dialysis CKD; patient on dialysis"}
+{"patient": "H07", "nct": "NCT07465653", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H07", "nct": "NCT03523416", "rel": 2, "elig": "unknown", "why": "requires HF hospitalisation or escalation in past 12 months; 6MWT not documented"}
+{"patient": "H07", "nct": "NCT07595809", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H07", "nct": "NCT06939985", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H07", "nct": "NCT07154758", "rel": 2, "elig": "unknown", "why": "SwedeHF registry registration not documented"}
+{"patient": "H07", "nct": "NCT07631156", "rel": 1, "elig": "ineligible", "why": "requires recovered LVEF >=50%; LVEF 35%"}
+{"patient": "H07", "nct": "NCT03895541", "rel": 1, "elig": "ineligible", "why": "requires current hospitalisation and LVEF >=40%"}
+{"patient": "H07", "nct": "NCT07399587", "rel": 1, "elig": "ineligible", "why": "requires LVEF <35% (35%) and implanted CardioMEMS/BaroStim"}
+{"patient": "H07", "nct": "NCT04237701", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H07", "nct": "NCT05609097", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H08", "nct": "NCT06678841", "rel": 2, "elig": "unknown", "why": "worsening-HF event or objective HFpEF criteria not documented"}
+{"patient": "H08", "nct": "NCT06939985", "rel": 2, "elig": "unknown", "why": "objective structural/functional HFpEF evidence not documented"}
+{"patient": "H08", "nct": "NCT07465653", "rel": 1, "elig": "ineligible", "why": "structured filter: trial targets hfref; note says hfpef"}
+{"patient": "H08", "nct": "NCT07320014", "rel": 1, "elig": "ineligible", "why": "requires hospitalisation for decompensated HF"}
+{"patient": "H08", "nct": "NCT04237701", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H08", "nct": "NCT03895541", "rel": 1, "elig": "ineligible", "why": "requires current cardiology hospitalisation"}
+{"patient": "H08", "nct": "NCT07530029", "rel": 1, "elig": "ineligible", "why": "requires hospitalisation for acute HF"}
+{"patient": "H08", "nct": "NCT03876223", "rel": 2, "elig": "unknown", "why": "requires invasive coronary angiography for suspected ischaemia"}
+{"patient": "H08", "nct": "NCT07835828", "rel": 2, "elig": "unknown", "why": "requires established CKD; not documented"}
+{"patient": "H08", "nct": "NCT04603404", "rel": 2, "elig": "unknown", "why": "NT-proBNP and structural criteria not documented"}
+{"patient": "H09", "nct": "NCT06121557", "rel": 1, "elig": "ineligible", "why": "structured filter: trial targets her2 negative; note says her2 positive"}
+{"patient": "H09", "nct": "NCT06909604", "rel": 2, "elig": "unknown", "why": "neoadjuvant therapy plan not documented"}
+{"patient": "H09", "nct": "NCT06301438", "rel": 1, "elig": "ineligible", "why": "structured filter: trial targets her2 negative; note says her2 positive"}
+{"patient": "H09", "nct": "NCT07205822", "rel": 1, "elig": "ineligible", "why": "requires inoperable/metastatic HR+ HER2 IHC 0 disease"}
+{"patient": "H09", "nct": "NCT05576389", "rel": 1, "elig": "ineligible", "why": "structured filter: trial targets her2 negative; note says her2 positive"}
+{"patient": "H09", "nct": "NCT07647016", "rel": 1, "elig": "ineligible", "why": "structured filter: trial targets her2 negative; note says her2 positive"}
+{"patient": "H09", "nct": "NCT06914440", "rel": 1, "elig": "ineligible", "why": "structured filter: trial targets her2 negative; note says her2 positive"}
+{"patient": "H09", "nct": "NCT05228951", "rel": 1, "elig": "ineligible", "why": "requires postmenopausal status; patient premenopausal"}
+{"patient": "H09", "nct": "NCT06462092", "rel": 1, "elig": "ineligible", "why": "structured filter: trial targets her2 negative; note says her2 positive"}
+{"patient": "H09", "nct": "NCT07671092", "rel": 1, "elig": "ineligible", "why": "structured filter: trial targets her2 negative; note says her2 positive"}
+{"patient": "H10", "nct": "NCT06342037", "rel": 2, "elig": "unknown", "why": "biopsy-accessible lesion and disease-free interval >1 year not documented"}
+{"patient": "H10", "nct": "NCT07671092", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H10", "nct": "NCT06974604", "rel": 2, "elig": "unknown", "why": "planned Dato-DXd therapy and LVEF not documented"}
+{"patient": "H10", "nct": "NCT05576389", "rel": 1, "elig": "ineligible", "why": "requires early disease and germline BRCA mutation; metastatic and BRCA negative"}
+{"patient": "H10", "nct": "NCT06462092", "rel": 1, "elig": "ineligible", "why": "requires leptomeningeal metastases; no CNS disease"}
+{"patient": "H10", "nct": "NCT06072612", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H10", "nct": "NCT06121557", "rel": 2, "elig": "unknown", "why": "surgically accessible tumour-draining lymph nodes not documented"}
+{"patient": "H10", "nct": "NCT07074106", "rel": 1, "elig": "ineligible", "why": "requires stage I-II without distant metastases"}
+{"patient": "H10", "nct": "NCT07647016", "rel": 1, "elig": "ineligible", "why": "structured filter: trial targets hormone receptor positive; note says triple negative"}
+{"patient": "H10", "nct": "NCT06880029", "rel": 1, "elig": "ineligible", "why": "requires stage II-III for neoadjuvant therapy"}
+{"patient": "H11", "nct": "NCT04896801", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H11", "nct": "NCT06330805", "rel": 1, "elig": "ineligible", "why": "requires unfavourable intermediate risk; patient high risk"}
+{"patient": "H11", "nct": "NCT06325995", "rel": 1, "elig": "ineligible", "why": "requires completed radical prostatectomy"}
+{"patient": "H11", "nct": "NCT06461793", "rel": 2, "elig": "unknown", "why": "diagnosis within 6 months not documented"}
+{"patient": "H11", "nct": "NCT07208240", "rel": 2, "elig": "unknown", "why": "PSMA expression grade and prostatectomy candidacy not documented"}
+{"patient": "H11", "nct": "NCT06654336", "rel": 1, "elig": "ineligible", "why": "requires recurrent oligometastatic disease after definitive therapy"}
+{"patient": "H11", "nct": "NCT03294889", "rel": 1, "elig": "ineligible", "why": "requires cT1c-2c, Gleason <=3+4, PSA <=15"}
+{"patient": "H11", "nct": "NCT06491056", "rel": 1, "elig": "ineligible", "why": "PSA 24 above 15 and cT3a above T2c"}
+{"patient": "H11", "nct": "NCT07333066", "rel": 1, "elig": "ineligible", "why": "requires metastatic hormone-sensitive disease"}
+{"patient": "H11", "nct": "NCT07339943", "rel": 1, "elig": "ineligible", "why": "requires intermediate risk Gleason 7, PSA <15"}
+{"patient": "H12", "nct": "NCT06801236", "rel": 1, "elig": "ineligible", "why": "requires prior taxane; patient docetaxel-naive"}
+{"patient": "H12", "nct": "NCT07953049", "rel": 2, "elig": "unknown", "why": "PSMA PET status and chemotherapy suitability not documented"}
+{"patient": "H12", "nct": "NCT06609005", "rel": 1, "elig": "ineligible", "why": "requires prior taxane chemotherapy"}
+{"patient": "H12", "nct": "NCT06600802", "rel": 1, "elig": "ineligible", "why": "requires prior taxane line"}
+{"patient": "H12", "nct": "NCT06783127", "rel": 2, "elig": "unknown", "why": "olaparib treatment not documented"}
+{"patient": "H12", "nct": "NCT07414940", "rel": 1, "elig": "ineligible", "why": "requires prior 177Lu-PSMA therapy"}
+{"patient": "H12", "nct": "NCT07244393", "rel": 2, "elig": "unknown", "why": "PSMA SUVmax >=20 not documented"}
+{"patient": "H12", "nct": "NCT04363164", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H12", "nct": "NCT06450548", "rel": 1, "elig": "ineligible", "why": "requires prior taxane chemotherapy"}
+{"patient": "H12", "nct": "NCT05113537", "rel": 2, "elig": "unknown", "why": "PSMA-positive PET not documented"}
+{"patient": "H13", "nct": "NCT06946927", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H13", "nct": "NCT06472245", "rel": 1, "elig": "ineligible", "why": "requires secondary resistance to immune checkpoint inhibitors; treatment-naive"}
+{"patient": "H13", "nct": "NCT06754644", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H13", "nct": "NCT01994057", "rel": 1, "elig": "ineligible", "why": "EGFR-TKI-treated population; EGFR negative"}
+{"patient": "H13", "nct": "NCT05477979", "rel": 2, "elig": "unknown", "why": "planned PD-1/PD-L1 inhibitor therapy not documented"}
+{"patient": "H13", "nct": "NCT06709859", "rel": 1, "elig": "ineligible", "why": "requires unresectable stage III EGFR-mutant disease"}
+{"patient": "H13", "nct": "NCT04849481", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H13", "nct": "NCT05654454", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H13", "nct": "NCT07288034", "rel": 2, "elig": "unknown", "why": "scheduled PD-1/PD-L1 therapy and ROS1 status not documented"}
+{"patient": "H13", "nct": "NCT06573073", "rel": 1, "elig": "ineligible", "why": "requires EGFR mutation"}
+{"patient": "H14", "nct": "NCT06946927", "rel": 1, "elig": "ineligible", "why": "requires advanced KRAS G12C disease"}
+{"patient": "H14", "nct": "NCT06709859", "rel": 1, "elig": "ineligible", "why": "requires unresectable stage III EGFR-mutant disease"}
+{"patient": "H14", "nct": "NCT06862869", "rel": 1, "elig": "ineligible", "why": "requires resected stage II-IIIB ALK-positive on alectinib"}
+{"patient": "H14", "nct": "NCT07436598", "rel": 1, "elig": "ineligible", "why": "requires upcoming VATS resection; already resected"}
+{"patient": "H14", "nct": "NCT06617416", "rel": 1, "elig": "ineligible", "why": "requires unresectable stage III after chemoradiation"}
+{"patient": "H14", "nct": "NCT01994057", "rel": 1, "elig": "ineligible", "why": "EGFR-TKI-treated population; EGFR wild-type"}
+{"patient": "H14", "nct": "NCT06379087", "rel": 1, "elig": "ineligible", "why": "requires untreated resectable stage II-IIIA"}
+{"patient": "H14", "nct": "NCT06053099", "rel": 1, "elig": "ineligible", "why": "requires common EGFR mutation; EGFR wild-type"}
+{"patient": "H14", "nct": "NCT06754644", "rel": 1, "elig": "ineligible", "why": "requires metastatic stage IV disease"}
+{"patient": "H14", "nct": "NCT00682032", "rel": 1, "elig": "ineligible", "why": "requires resectable treatment-naive disease; already resected"}
+{"patient": "H15", "nct": "NCT06932263", "rel": 2, "elig": "unknown", "why": "ACQ-6 score not documented"}
+{"patient": "H15", "nct": "NCT07772921", "rel": 2, "elig": "unknown", "why": "bronchodilator reversibility and asthma duration not documented"}
+{"patient": "H15", "nct": "NCT07746687", "rel": 2, "elig": "unknown", "why": "ACQ-5 score and variable airflow not documented"}
+{"patient": "H15", "nct": "NCT07292805", "rel": 2, "elig": "unknown", "why": "ACQ score and biologic history not documented"}
+{"patient": "H15", "nct": "NCT06705764", "rel": 2, "elig": "unknown", "why": "emergency-room presentation (trial population) not documented"}
+{"patient": "H15", "nct": "NCT07363642", "rel": 2, "elig": "unknown", "why": "tezepelumab treatment (trial population) not documented"}
+{"patient": "H15", "nct": "NCT05776927", "rel": 1, "elig": "ineligible", "why": "structured filter: age 45 outside 12-17"}
+{"patient": "H15", "nct": "NCT07489911", "rel": 2, "elig": "unknown", "why": "switch to Trimbow and asthma duration not documented"}
+{"patient": "H15", "nct": "NCT06441812", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H15", "nct": "NCT07768891", "rel": 1, "elig": "ineligible", "why": "requires ICS monotherapy with as-needed SABA; on high-dose ICS/LABA"}
+{"patient": "H16", "nct": "NCT06751537", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H16", "nct": "NCT05061368", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H16", "nct": "NCT03799354", "rel": 1, "elig": "ineligible", "why": "requires FEV1 <50% predicted; FEV1 60%"}
+{"patient": "H16", "nct": "NCT04890938", "rel": 1, "elig": "ineligible", "why": "requires >=2 exacerbations in 12 months; none"}
+{"patient": "H16", "nct": "NCT06825013", "rel": 2, "elig": "unknown", "why": "FVC reversibility, FRC and mMRC not documented"}
+{"patient": "H16", "nct": "NCT06935825", "rel": 1, "elig": "ineligible", "why": "requires GOLD III-IV and lung-transplant listing"}
+{"patient": "H16", "nct": "NCT05922202", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H16", "nct": "NCT05008081", "rel": 1, "elig": "ineligible", "why": "requires current hospitalisation for AECOPD"}
+{"patient": "H16", "nct": "NCT07583849", "rel": 2, "elig": "unknown", "why": "inclusion text truncated (BMI range and further criteria)"}
+{"patient": "H16", "nct": "NCT07482475", "rel": 2, "elig": "unknown", "why": "University of Michigan lung-cancer-screening CT not documented"}
+{"patient": "H17", "nct": "NCT07901179", "rel": 1, "elig": "ineligible", "why": "adjunctive study requires current antidepressant with inadequate response"}
+{"patient": "H17", "nct": "NCT07284667", "rel": 1, "elig": "ineligible", "why": "requires current antidepressant and >=2 failed antidepressants"}
+{"patient": "H17", "nct": "NCT04748276", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H17", "nct": "NCT03953014", "rel": 1, "elig": "ineligible", "why": "structured filter: age 35 outside 6-17"}
+{"patient": "H17", "nct": "NCT07633080", "rel": 1, "elig": "ineligible", "why": "requires current SSRI/SNRI monotherapy"}
+{"patient": "H17", "nct": "NCT05813093", "rel": 2, "elig": "unknown", "why": "failed antidepressant trials (treatment resistance) not documented"}
+{"patient": "H17", "nct": "NCT07572526", "rel": 2, "elig": "unknown", "why": "self-rated MADRS-S not documented"}
+{"patient": "H17", "nct": "NCT06633016", "rel": 1, "elig": "ineligible", "why": "requires current SSRI/SNRI for >=6 weeks"}
+{"patient": "H17", "nct": "NCT04581902", "rel": 2, "elig": "unknown", "why": "failed medication trials in current episode not documented"}
+{"patient": "H17", "nct": "NCT07324070", "rel": 2, "elig": "unknown", "why": "treatment resistance (trial population) not documented"}
+{"patient": "H18", "nct": "NCT06618807", "rel": 2, "elig": "unknown", "why": "MoCA 19-25 not documented"}
+{"patient": "H18", "nct": "NCT04360200", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H18", "nct": "NCT07721467", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H18", "nct": "NCT07083089", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H18", "nct": "NCT04906863", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H18", "nct": "NCT07636811", "rel": 1, "elig": "ineligible", "why": "structured filter: age 68 outside 40-55"}
+{"patient": "H18", "nct": "NCT04601038", "rel": 2, "elig": "unknown", "why": "BMI and smoking status not documented"}
+{"patient": "H18", "nct": "NCT06448403", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H18", "nct": "NCT07741071", "rel": 2, "elig": "unknown", "why": "CSF biomarkers and diagnosis within 2 years not documented"}
+{"patient": "H18", "nct": "NCT06215274", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H19", "nct": "NCT06803823", "rel": 2, "elig": "unknown", "why": "agitation not documented"}
+{"patient": "H19", "nct": "NCT06862960", "rel": 1, "elig": "ineligible", "why": "structured filter: age 84 outside 55-80"}
+{"patient": "H19", "nct": "NCT05592366", "rel": 1, "elig": "ineligible", "why": "enrols care partners, not patients"}
+{"patient": "H19", "nct": "NCT07284472", "rel": 2, "elig": "unknown", "why": "agitation not documented"}
+{"patient": "H19", "nct": "NCT06618807", "rel": 1, "elig": "ineligible", "why": "requires MCI; patient has severe dementia"}
+{"patient": "H19", "nct": "NCT00064870", "rel": 2, "elig": "unknown", "why": "two affected living family members not documented"}
+{"patient": "H19", "nct": "NCT03638583", "rel": 1, "elig": "ineligible", "why": "requires no dementia"}
+{"patient": "H19", "nct": "NCT03761381", "rel": 1, "elig": "ineligible", "why": "requires mild dementia MMSE >=20; MMSE 9"}
+{"patient": "H19", "nct": "NCT07863011", "rel": 1, "elig": "ineligible", "why": "requires mild dementia K-MMSE 20-26; MMSE 9"}
+{"patient": "H19", "nct": "NCT07075770", "rel": 1, "elig": "ineligible", "why": "requires MMSE 20-28; MMSE 9"}
+{"patient": "H20", "nct": "NCT06841562", "rel": 1, "elig": "ineligible", "why": "requires early active RA <=6 months off biologics"}
+{"patient": "H20", "nct": "NCT06998628", "rel": 1, "elig": "ineligible", "why": "requires active RA; biologics excluded"}
+{"patient": "H20", "nct": "NCT07632872", "rel": 1, "elig": "ineligible", "why": "requires DAS28 >2.6; biologics excluded"}
+{"patient": "H20", "nct": "NCT06977035", "rel": 1, "elig": "ineligible", "why": "population on JAK inhibitors; patient on etanercept"}
+{"patient": "H20", "nct": "NCT07381296", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H20", "nct": "NCT07571993", "rel": 1, "elig": "ineligible", "why": "no prior biologic DMARD allowed"}
+{"patient": "H20", "nct": "NCT07401732", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H20", "nct": "NCT07438652", "rel": 2, "elig": "eligible", "why": ""}
+{"patient": "H20", "nct": "NCT06003283", "rel": 1, "elig": "ineligible", "why": "requires current rituximab"}
+{"patient": "H20", "nct": "NCT07463937", "rel": 2, "elig": "unknown", "why": "planned subcutaneous methotrexate start not documented"}

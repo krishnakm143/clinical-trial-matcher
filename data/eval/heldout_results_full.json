@@ -1,0 +1,71 @@
+{
+  "corpus": "ctgov",
+  "patients": 20,
+  "trials": 684,
+  "judged_pairs": 245,
+  "relevance_counts": {
+    "1": 122,
+    "2": 123
+  },
+  "eligibility_counts": {
+    "ineligible": 122,
+    "unknown": 71,
+    "eligible": 52
+  },
+  "mode": "offline-heuristic",
+  "dense_backend": "lsa",
+  "retrieval": {
+    "bm25": {
+      "ndcg@10": 0.713,
+      "recall@10": 0.633,
+      "recall@10_grade2": 0.606,
+      "p@5": 0.86
+    },
+    "dense": {
+      "ndcg@10": 0.78,
+      "recall@10": 0.7,
+      "recall@10_grade2": 0.716,
+      "p@5": 0.95
+    },
+    "hybrid": {
+      "ndcg@10": 0.871,
+      "recall@10": 0.833,
+      "recall@10_grade2": 0.737,
+      "p@5": 1.0
+    }
+  },
+  "recall@10_ceiling": 0.833,
+  "eligibility": {
+    "recommended": 60,
+    "recommended_by_label": {
+      "unknown": 21,
+      "eligible": 30,
+      "ineligible": 9
+    },
+    "precision_eligible": 0.5,
+    "precision_eligible_or_unknown": 0.85,
+    "unsafe_rate": 0.15,
+    "gold_ineligible_recommended_rate": 0.074,
+    "gold_eligible_recall": 0.577,
+    "by_status": {
+      "eligible": {
+        "n": 7,
+        "precision_eligible": 0.571,
+        "unsafe_rate": 0.0
+      },
+      "likely_eligible": {
+        "n": 53,
+        "precision_eligible": 0.491,
+        "unsafe_rate": 0.17
+      }
+    },
+    "status_counts": {
+      "likely_eligible": 53,
+      "needs_review": 71,
+      "eligible": 7,
+      "ineligible": 69
+    },
+    "unjudged_recommendations": 0
+  },
+  "ms_per_patient": 202.1
+}
