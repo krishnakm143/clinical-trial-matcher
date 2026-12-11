@@ -78,3 +78,11 @@ class TrialMatch(BaseModel):
     phase: str | None = None
     source: Literal["teaching", "ctgov"] = "teaching"
     url: str | None = None
+
+
+class MatchReport(BaseModel):
+    """Everything `TrialMatcher.match_report` returns: the profile, ranked trials and what the parser noticed."""
+    patient: PatientProfile
+    matches: list[TrialMatch]
+    conflicts: list[str] = Field(default_factory=list, description="The note contradicts itself; nothing is auto-recommended")
+    warnings: list[str] = Field(default_factory=list, description="Values ignored as implausible, relatives' history, ...")

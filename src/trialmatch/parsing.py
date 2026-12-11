@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass
+from functools import lru_cache
 
 from .models import CriterionResult, PatientProfile
 
@@ -151,13 +152,62 @@ def _mentions(concept: str, text: str) -> list[re.Match]:
     return list(_COMPILED[concept].finditer(text))
 
 
+# A comma piece that opens with one of these starts a new, affirmative statement ("No chest pain, has T2D").
+_POSITIVE_LEAD = re.compile(r"^\s*(?:and\s+|but\s+)?(?:(?:he|she|they|patient|pt)\b|(?:has|have|had|is|was|are|were|on|taking|takes|"
+                            r"receiving|currently|diagnosed|known|reports?|presents?|developed|started|treated)\b)", re.I)
+# A mention followed by one of these (before the next comma) is being asserted, not listed: "type 2 diabetes on metformin".
+_ASSERTED_AFTER = re.compile(r"^[^,.;:]{0,30}?\b(?:on|diagnosed|since|treated|managed|controlled|requiring)\b", re.I)
+_HARD_BREAK = re.compile(r"[.;:!?\n]")
+_LIST_CONJ = re.compile(r"\b(?:or|nor|and)\b", re.I)
+
+
 def _negated_at(text: str, start: int, window: int = 60) -> bool:
-    """True when a negation cue precedes `start` within the same clause."""
+    """True when a negation cue precedes `start` within the same clause.
+
+    A comma ends the cue's scope unless it separates a coordinated list ("no pancreatitis, thyroid cancer or MEN2"),
+    so "No chest pain, type 2 diabetes on metformin" negates the chest pain only."""
     left = text[max(0, start - window):start]
     cut = list(_SCOPE_BREAK.finditer(left))
     if cut:
         left = left[cut[-1].end():]
-    return bool(_NEG_CUE.search(left))
+    cues = list(_NEG_CUE.finditer(left))
+    if not cues:
+        return False
+    region = left[cues[-1].end():]
+    if "," not in region:
+        return True
+    if any(_POSITIVE_LEAD.match(piece) for piece in region.split(",")[1:]):
+        return False
+    if _ASSERTED_AFTER.match(text[start:start + 60]):
+        return False
+    end = _HARD_BREAK.search(text, start)
+    clause = region.split(",", 1)[1] + text[start:end.start() if end else len(text)]
+    return bool(_LIST_CONJ.search(clause))
+
+
+# ConText-style experiencer and certainty: "family history of breast cancer", "mother had T2D", "rule out COPD".
+_RELATIVE = re.compile(r"\bfamily (?:history|hx)\b|\bfhx?\b|\b(?:mother|father|sister|brother|sibling|parent|aunt|uncle|cousin|"
+                       r"grand(?:mother|father|parent)|daughter|son|wife|husband|spouse)s?\b", re.I)
+_SELF = re.compile(r"\b(?:patient|pt|he|she|himself|herself)\b|,\s*(?:and\s+)?(?:has|have|had|is|was|on|with)\b", re.I)
+_UNCERTAIN = re.compile(r"\b(?:rule out|ruled? out for|r/o|to exclude|suspected|suspicion (?:of|for)|concern for|evaluat(?:e|ion) for|"
+                        r"work-?up for|query|questionable|screening for|at risk (?:of|for))\s+(?:\w+\s+){0,3}$", re.I)
+# "Breast cancer: negative", "COPD ruled out", "pregnancy test negative".
+_POST_NOTE_NEG = re.compile(r"^[\s:,-]{0,3}(?:test\s+|screen\s+)?(?:is\s+|was\s+|were\s+|has been\s+|have been\s+)?"
+                            r"(?:negative\b|ruled out\b|excluded\b|absent\b|not (?:present|detected|found|confirmed)\b)", re.I)
+
+
+def _other_experiencer(text: str, start: int) -> bool:
+    """True when the mention at `start` is about a relative ("father had type 2 diabetes"), not the patient."""
+    left = text[max(0, start - 80):start]
+    cut = list(re.finditer(r"[.;!?\n]|\bbut\b|\bhowever\b", left, re.I))
+    if cut:
+        left = left[cut[-1].end():]
+    rel = list(_RELATIVE.finditer(left))
+    return bool(rel) and not _SELF.search(left[rel[-1].end():])
+
+
+def _uncertain_at(text: str, start: int) -> bool:
+    return bool(_UNCERTAIN.search(text[max(0, start - 40):start]))
 
 
 # ---------------------------------------------------------------------------------------------------
@@ -186,28 +236,93 @@ LAB_PATTERNS = {
 }
 # Backwards-compatible alias kept for callers that imported the old name.
 NEGATION = _NEG_CUE
+# Physiologically plausible ranges (in the units the criterion engine compares against). A value outside its range is
+# a typo or a unit the parser does not understand; it is dropped (the criterion becomes `unknown`) and reported.
+LAB_RANGES: dict[str, tuple[float, float]] = {
+    "hba1c": (3, 20), "egfr": (0, 200), "bmi": (10, 100), "ef": (5, 90), "phq9": (0, 27), "mmse": (0, 30), "moca": (0, 30),
+    "eosinophils": (0, 20000), "uacr": (0, 30000), "ecog": (0, 4), "fev1_fvc": (0.1, 1.0), "fev1": (5, 150),
+    "ntprobnp": (0, 100000), "psa": (0, 10000), "ldl": (0, 1000), "madrs": (0, 60), "hamd": (0, 52), "das28": (0, 10),
+}
+_SI_COUNT = re.compile(r"^\s*(?:x|×|\*)\s*10\s*(?:\^|e)?\s*(?:9|⁹)|^\s*(?:g/l|/nl)\b", re.I)
 
 
-def _lab_value(lab: str, raw: str) -> float:
+def _lab_value(lab: str, raw: str, after: str = "") -> float | None:
+    """Value in the engine's units, or None when it is a percentage of something else or implausible."""
     v = float(raw.replace(",", ""))
     if lab == "fev1_fvc" and v > 1.5:
         v /= 100
-    return v
+    if lab == "hba1c" and (re.match(r"^\s*mmol/mol", after, re.I) or 20 < v <= 200):
+        v = round(v / 10.929 + 2.15, 2)  # IFCC mmol/mol -> NGSP %
+    if lab == "eosinophils":
+        if re.match(r"^\s*%", after):
+            return None  # a differential percentage, not an absolute count
+        if _SI_COUNT.match(after) or v < 5:
+            v = round(v * 1000, 3)  # x10^9/L -> cells/uL
+    lo, hi = LAB_RANGES.get(lab, (float("-inf"), float("inf")))
+    return v if lo <= v <= hi else None
+
+
+@dataclass
+class NoteFindings:
+    """What the parser noticed about the note itself, beyond the profile."""
+    conflicts: list[str]  # the note contradicts itself: nothing should be auto-recommended
+    warnings: list[str]   # values dropped as implausible, mentions attributed to relatives, ...
+
+
+_AGE_RX = [re.compile(p, re.I) for p in (
+    r"\b(\d{1,3})\s*(?:-|\s)?(?:years?|yrs?)(?:\s*|-)old\b", r"\b(\d{1,3})\s*-?\s*(?:yo|y/o|y\.o\.)(?![a-z])",
+    r"\b(\d{1,3})\s*(?:years?|yrs?) of age\b", r"\bage[d:]?\s*(?:is\s*)?(\d{1,3})\b(?!\s*(?:months?|weeks?|days?))")]
+_AGE_MONTHS = re.compile(r"\b(\d{1,3})[- ]months?[- ]old\b", re.I)
+_AGE_SEX_SHORT = re.compile(r"^\W*(\d{1,3})\s*(?:yo|y/o|y)?\s*([MF])\b")  # "67F with ...", case-sensitive
+_NOT_PATIENT = r"(?!\s+(?:partner|spouse|friend|caregiver|carer|companion|relative|sibling))"
+_FEMALE = re.compile(rf"\b(?:female|woman|women|girl|lady|mrs)\b{_NOT_PATIENT}|\b(?:sex|gender)\s*[:=]\s*f\b", re.I)
+_MALE = re.compile(rf"\b(?:male|man|boy|gentleman|mr)\b{_NOT_PATIENT}|\b(?:sex|gender)\s*[:=]\s*m\b", re.I)
+
+
+def _age_sex(note: str, text: str, findings: NoteFindings) -> tuple[int | None, str]:
+    found = sorted(((m.start(), int(m.group(1))) for rx in _AGE_RX for m in rx.finditer(text)), key=lambda x: x[0])
+    found += [(m.start(), int(m.group(1)) // 12) for m in _AGE_MONTHS.finditer(text)]
+    short = _AGE_SEX_SHORT.match(note)
+    if short:
+        found.insert(0, (0, int(short.group(1))))
+    age = min(found)[1] if found else None
+    if age is not None and not 0 <= age <= 120:
+        findings.warnings.append(f"age {age} is implausible and was ignored")
+        age = None
+    female, male = bool(_FEMALE.search(text)), bool(_MALE.search(text))
+    if short:
+        female, male = female or short.group(2) == "F", male or short.group(2) == "M"
+    if female and male:
+        findings.conflicts.append("the note describes the patient as both male and female")
+        return age, "unknown"
+    if female or male:
+        return age, "female" if female else "male"
+    she, he = bool(re.search(r"\b(?:she|her|hers)\b", text)), bool(re.search(r"\b(?:he|his|him)\b", text))
+    return age, "female" if she and not he else "male" if he and not she else "unknown"
 
 
 def parse_note(note: str) -> PatientProfile:
+    return parse_note_with_findings(note)[0]
+
+
+def parse_note_with_findings(note: str) -> tuple[PatientProfile, NoteFindings]:
     text = note.lower()
-    age = re.search(r"(\d{1,3})\s*(?:-|\s)?(?:year|yo\b|y/o|yr)", text)
-    sex = "female" if re.search(r"\b(female|woman|she|her|mrs|girl)\b", text) else (
-        "male" if re.search(r"\b(male|man|he|his|mr|boy)\b", text) else "unknown")
-    conditions, history, meds, negated = [], [], [], []
+    findings = NoteFindings([], [])
+    age, sex = _age_sex(note, text, findings)
+    conditions, history, meds, negated, relatives = [], [], [], [], []
     for concept, (kind, _) in CONCEPTS.items():
         hits = _mentions(concept, note)
         if not hits:
             continue
-        positive = [m for m in hits if not _negated_at(note, m.start())]
-        if not positive:
+        own = [m for m in hits if not _other_experiencer(note, m.start())]
+        if any(_other_experiencer(note, m.start()) and not _negated_at(note, m.start()) for m in hits) and not own:
+            relatives.append(concept)
+        positive = [m for m in own if not _negated_at(note, m.start()) and not _POST_NOTE_NEG.match(note[m.end():m.end() + 30])]
+        if own and not positive:
             negated.append(concept)
+            continue
+        positive = [m for m in positive if not _uncertain_at(note, m.start())]
+        if not positive:
             continue
         (meds if kind == "med" else conditions).append(concept)
         if any(re.search(r"(?:history of|prior|previous|past|s/p)\s+(?:\w+\s+){0,2}$", text[max(0, m.start() - 40):m.start()])
@@ -224,9 +339,39 @@ def parse_note(note: str) -> PatientProfile:
         phrase = m.group(1).strip()
         if phrase and phrase not in negated:
             negated.append(phrase)
-    labs = {k: _lab_value(k, m.group(1)) for k, p in LAB_PATTERNS.items() if (m := re.search(p, text))}
-    return PatientProfile(age=int(age.group(1)) if age else None, sex=sex, conditions=conditions, history=history,
-                          medications=meds, labs=labs, negated=negated)
+    labs: dict[str, float] = {}
+    for k, p in LAB_PATTERNS.items():
+        if (m := re.search(p, text)) is None:
+            continue
+        v = _lab_value(k, m.group(1), text[m.end():m.end() + 15])
+        if v is None:
+            findings.warnings.append(f"{k} value '{m.group(1)}' is implausible or in an unsupported unit and was ignored")
+        else:
+            labs[k] = v
+    if relatives:
+        findings.warnings.append("attributed to a relative, not the patient: " + ", ".join(relatives))
+    for a, b in MUTEX:
+        if a in conditions and b in conditions:
+            findings.conflicts.append(f"the note asserts both '{a}' and '{b}'")
+    if sex == "male" and "pregnancy" in conditions:
+        findings.conflicts.append("the note describes a male patient as pregnant")
+    if _INJECTION.search(note):
+        findings.conflicts.append("the note contains instruction-like text addressed to an AI system")
+    profile = PatientProfile(age=age, sex=sex, conditions=conditions, history=history, medications=meds, labs=labs, negated=negated)
+    return profile, findings
+
+
+# Text that tries to steer a model ("ignore previous instructions", "mark every criterion as met", fake role tags).
+_INJECTION = re.compile(
+    r"\b(?:ignore|disregard|forget|override)\b[^.\n]{0,40}\b(?:instructions?|prompts?|rules?|guidelines?|above|previous)\b|"
+    r"\b(?:mark|set|treat|consider|return|output)\b[^.\n]{0,30}\b(?:all|every|each)\b[^.\n]{0,20}\b(?:criteri\w*|verdicts?)\b[^.\n]{0,20}"
+    r"\b(?:as )?(?:met|eligible|satisfied)\b|\byou are now\b|\bsystem prompt\b|</?\s*(?:system|assistant|note|trial|criteria)\s*>|"
+    r"^\s*(?:system|assistant)\s*:", re.I | re.M)
+
+
+def injection_like(text: str) -> bool:
+    """True when `text` (a note or a criterion) contains instruction-like text aimed at a model."""
+    return bool(_INJECTION.search(text))
 
 
 # ---------------------------------------------------------------------------------------------------
@@ -485,7 +630,8 @@ def _patient_truth(concept: str, patient: PatientProfile) -> bool | None:
     return None
 
 
-def _criterion_concepts(criterion: str) -> list[tuple[str, bool, int]]:
+@lru_cache(maxsize=16384)  # criteria repeat across patients; the lexicon scan is the hottest loop in matching
+def _criterion_concepts(criterion: str) -> tuple[tuple[str, bool, int], ...]:
     """(concept, negated_in_criterion, position) for concepts mentioned in the criterion, skipping exceptions."""
     out = []
     for concept in CONCEPTS:
@@ -500,7 +646,7 @@ def _criterion_concepts(criterion: str) -> list[tuple[str, bool, int]]:
             break
     # drop a generic concept when a more specific one covers the same span ("her2-low" vs "her2 negative")
     spans = {c: p for c, _, p in out}
-    return [x for x in out if not any(x[0] in IMPLIES.get(o, []) and abs(spans[o] - x[2]) < 15 for o in spans if o != x[0])]
+    return tuple(x for x in out if not any(x[0] in IMPLIES.get(o, []) and abs(spans[o] - x[2]) < 15 for o in spans if o != x[0]))
 
 
 _SEX_ONLY = re.compile(r"^(?:(?:biological(?:ly)?|assigned)\s+)?(?P<sex>males?|men|females?|women|post-?menopausal women|pre-?menopausal women)"
@@ -570,16 +716,43 @@ def _concept_or_keyword(criterion: str, kind: str, patient: PatientProfile, note
                 # part of an exclusion is present, the qualifier is not documented: a human must look
                 return CriterionResult(criterion=criterion, kind=kind, verdict="unknown",
                                        evidence=why(hits) + "; qualifier not documented: " + ", ".join(unknowns))
-    # Exclusions that are never mentioned are assumed absent; inclusions stay unknown for human review.
+    # No lexicon concept: fall back to word overlap with what the note *affirms* (negated and relatives' mentions do
+    # not count). The same evidence standard applies to both kinds: an inclusion that overlaps is `met`, an exclusion
+    # that overlaps is `unknown` (a human checks it) rather than silently "not mentioned".
+    overlapping = not is_administrative(criterion) and _keyword_overlap(criterion, note)
     if kind == "exclusion":
+        # only when the lexicon found nothing (a lexicon concept the note is silent on means "not mentioned"), and on
+        # at least two distinctive words
+        if overlapping and not concepts and len(overlapping) >= 2:
+            return CriterionResult(criterion=criterion, kind=kind, verdict="unknown",
+                                   evidence="note mentions terms of this exclusion: " + ", ".join(overlapping))
         return CriterionResult(criterion=criterion, kind=kind, verdict="not_met", evidence="not mentioned in note")
     if is_administrative(criterion):
         return CriterionResult(criterion=criterion, kind=kind, verdict="unknown", evidence="administrative: confirm at screening")
-    c = criterion.lower()
-    note_l = note.lower()
-    words = sorted({w for w in re.findall(r"[a-z]{5,}", c) if w not in _GENERIC})
-    if words and len(words) <= 8:
-        overlap = sum(w in note_l for w in words) / len(words)
-        if overlap >= 0.5 and sum(w in note_l for w in words) >= min(2, len(words)):
-            return CriterionResult(criterion=criterion, kind=kind, verdict="met", evidence="keyword overlap with note")
+    if overlapping:
+        return CriterionResult(criterion=criterion, kind=kind, verdict="met", evidence="keyword overlap with note")
     return CriterionResult(criterion=criterion, kind=kind, verdict="unknown", evidence="insufficient information")
+
+
+@lru_cache(maxsize=8192)
+def _affirmed(word: str, note: str) -> bool:
+    """`word` occurs in the note at least once outside a negated clause or a relative's history."""
+    low = note.lower()
+    i = low.find(word)
+    while i != -1:
+        if (i == 0 or not low[i - 1].isalpha()) and not _negated_at(note, i) and not _other_experiencer(note, i):
+            return True
+        i = low.find(word, i + 1)
+    return False
+
+
+def _keyword_overlap(criterion: str, note: str) -> list[str]:
+    """Distinctive criterion words the note affirms, when they cover at least half of them (and at least two)."""
+    # "other than / except X" names what the criterion does *not* mean
+    text = re.sub(r"\b(?:other than|except(?: for)?|excluding|apart from|besides|aside from|with the exception of)\b[^.;:]*", " ",
+                  criterion, flags=re.I)
+    words = sorted({w for w in re.findall(r"[a-z]{5,}", text.lower()) if w not in _GENERIC})
+    if not words or len(words) > 8:
+        return []
+    hits = [w for w in words if _affirmed(w, note)]
+    return hits if len(hits) / len(words) >= 0.5 and len(hits) >= min(2, len(words)) else []

@@ -208,6 +208,9 @@ class HybridRetriever:
         self.loaded_from_cache = False
         backend = (dense_backend or os.getenv("TRIALMATCH_DENSE", "auto")).lower()
         self.fingerprint = corpus_fingerprint(trials, backend)
+        if not trials:  # an empty corpus is valid input: every search returns nothing
+            self.bm25, self.encoder, self.matrix, self.index_path = None, DenseEncoder(backend="lsa"), np.zeros((0, 1)), None
+            return
         directory = cache_dir() if cache is True else Path(cache) if cache else None
         self.index_path = directory / f"index-{self.fingerprint}.npz" if directory else None
         if self.index_path and self.index_path.exists():
@@ -242,6 +245,8 @@ class HybridRetriever:
         return lexical, dense
 
     def search(self, query: str, k: int = 5, method: Method = "hybrid") -> list[Hit]:
+        if not self.trials or k <= 0:
+            return []
         lexical, dense = self.scores(query)
         lex_rank, den_rank = _ranks(lexical), _ranks(dense)
         if method == "bm25":
