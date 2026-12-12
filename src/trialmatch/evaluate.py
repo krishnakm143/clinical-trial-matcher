@@ -126,6 +126,7 @@ def evaluate_ctgov(matcher: TrialMatcher | None = None, qrels: dict | None = Non
     rec_labels: Counter = Counter()
     gold_inel = gold_inel_rec = gold_elig = gold_elig_rec = 0
     unjudged_recs = 0
+    scored: list[tuple[float, str]] = []  # (score, gold label) of every recommendation, for the risk-coverage table
     start = time.perf_counter()
     for p in patients:
         judged = qrels[p["id"]]
@@ -153,6 +154,7 @@ def evaluate_ctgov(matcher: TrialMatcher | None = None, qrels: dict | None = Non
                 unjudged_recs += 1
                 label = "unjudged"
             rec_labels[label] += 1
+            scored.append((x.score, label))
             by_status[x.status][label] += 1
         for nct, row in judged.items():
             if row.get("elig") == "ineligible":
@@ -191,9 +193,24 @@ def evaluate_ctgov(matcher: TrialMatcher | None = None, qrels: dict | None = Non
                                "unsafe_rate": round(c["ineligible"] / sum(c.values()), 3) if c else None} for st, c in by_status.items()},
             "status_counts": dict(statuses),
             "unjudged_recommendations": unjudged_recs,
+            "risk_coverage": risk_coverage(scored),
         },
         "ms_per_patient": round(1000 * elapsed / max(len(patients), 1), 1),
     }
+
+
+def risk_coverage(scored: list[tuple[float, str]], thresholds=(0.0, 0.5, 0.6, 0.7, 0.8, 0.9)) -> list[dict]:
+    """Selective-prediction view: keep only recommendations with score >= t and report what is left.
+
+    A diagnostic, not a tuned operating point: the matcher's default is unchanged (every eligible/likely_eligible)."""
+    rows = []
+    for t in thresholds:
+        kept = [label for s, label in scored if s >= t]
+        n = len(kept)
+        rows.append({"min_score": t, "recommended": n,
+                     "unsafe_rate": round(kept.count("ineligible") / n, 3) if n else None,
+                     "precision_eligible": round(kept.count("eligible") / n, 3) if n else None})
+    return rows
 
 
 def evaluate_heldout(matcher: TrialMatcher | None = None) -> dict:

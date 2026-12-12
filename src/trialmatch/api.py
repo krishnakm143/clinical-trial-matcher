@@ -2,14 +2,18 @@
 from __future__ import annotations
 
 from functools import lru_cache
+from pathlib import Path
 from typing import Literal
 
 from fastapi import FastAPI, HTTPException, Query
-from pydantic import BaseModel, Field
+from fastapi.responses import HTMLResponse
+from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 from . import __version__
-from .matcher import TrialMatcher, corpus_trials, ctgov_meta, trial_concepts
+from .matcher import MAX_NOTE_CHARS, TrialMatcher, corpus_trials, ctgov_meta, trial_concepts
 from .models import PatientProfile, Trial, TrialMatch
+
+DEMO_PAGE = Path(__file__).parent / "static" / "index.html"
 
 app = FastAPI(title="TrialMatch", version=__version__,
               description="Clinical trial matching with hybrid retrieval and LLM criterion reasoning.")
@@ -29,9 +33,18 @@ def _corpus(corpus: CorpusName) -> tuple[Trial, ...]:
 
 
 class MatchRequest(BaseModel):
-    note: str = Field(..., min_length=20, description="Free-text clinical note (de-identified)")
+    model_config = ConfigDict(extra="forbid")
+    note: str = Field(..., min_length=20, max_length=MAX_NOTE_CHARS, description="Free-text clinical note (de-identified)")
     k: int = Field(5, ge=1, le=20)
     corpus: CorpusName = Field("ctgov", description="ctgov = ClinicalTrials.gov snapshot, teaching = 12 hand-written trials")
+
+    @field_validator("note")
+    @classmethod
+    def _not_blank(cls, v: str) -> str:
+        v = v.strip()
+        if len(v) < 20:
+            raise ValueError("note must contain at least 20 non-blank characters")
+        return v
 
 
 class MatchResponse(BaseModel):
@@ -39,6 +52,9 @@ class MatchResponse(BaseModel):
     corpus: CorpusName
     patient: PatientProfile
     matches: list[TrialMatch]
+    conflicts: list[str] = Field(default_factory=list, description="The note contradicts itself; nothing is auto-recommended")
+    warnings: list[str] = Field(default_factory=list, description="Values ignored as implausible, relatives' history, ...")
+    disclaimer: str = "Not a medical device. Research and demonstration only; every match needs review by a qualified person."
 
 
 class TrialSummary(BaseModel):
@@ -59,6 +75,12 @@ def _summary(t: Trial) -> TrialSummary:
     return TrialSummary(id=t.id, title=t.title, condition=t.condition, phase=t.phase, status=t.status, min_age=t.min_age,
                         max_age=t.max_age, sex=t.sex, n_inclusion=len(t.inclusion), n_exclusion=len(t.exclusion),
                         url=f"https://clinicaltrials.gov/study/{t.id}" if t.source == "ctgov" else None)
+
+
+@app.get("/", response_class=HTMLResponse, include_in_schema=False)
+def demo() -> HTMLResponse:
+    """Single-page demo: paste a note, see the parsed profile, ranked trials and per-criterion evidence."""
+    return HTMLResponse(DEMO_PAGE.read_text(encoding="utf-8"))
 
 
 @app.get("/health")
@@ -105,5 +127,9 @@ def trial(trial_id: str) -> Trial:
 def match(req: MatchRequest) -> MatchResponse:
     _corpus(req.corpus)
     m = get_matcher(req.corpus)
-    patient, matches = m.match(req.note, k=req.k)
-    return MatchResponse(mode=m.llm.mode, corpus=req.corpus, patient=patient, matches=matches)
+    try:
+        report = m.match_report(req.note, k=req.k)
+    except ValueError as exc:
+        raise HTTPException(422, str(exc)) from exc
+    return MatchResponse(mode=m.llm.mode, corpus=req.corpus, patient=report.patient, matches=report.matches,
+                         conflicts=report.conflicts, warnings=report.warnings)

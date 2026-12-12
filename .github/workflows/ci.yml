@@ -1,11 +1,15 @@
 name: CI
 on: [push, pull_request]
+permissions:
+  contents: read
 jobs:
   test:
     runs-on: ubuntu-latest
     strategy:
       matrix:
         python-version: ["3.11", "3.12"]
+    env:
+      LLM_OFFLINE: "1"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -14,5 +18,17 @@ jobs:
       - run: pip install -e ".[dev]"
       - run: ruff check src tests
       - run: pytest -q
-        env:
-          LLM_OFFLINE: "1"
+      - name: Eval smoke (offline, regression guard)
+        if: matrix.python-version == '3.12'
+        run: |
+          trialmatch eval --out eval.json > /dev/null
+          python - <<'PY'
+          import json
+          d = json.load(open("eval.json"))
+          assert d["teaching"]["safety"] == 1.0, d["teaching"]
+          # guards against regressions, not targets: dev 0.00 and held-out 0.15 when this was written
+          for split, cap in (("ctgov", 0.05), ("heldout", 0.20)):
+              rate = d[split]["eligibility"]["unsafe_rate"]
+              print(split, "unsafe_rate", rate, "recommended", d[split]["eligibility"]["recommended"])
+              assert rate is not None and rate <= cap, (split, rate)
+          PY
